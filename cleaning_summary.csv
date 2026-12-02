@@ -1,0 +1,4 @@
+action,reason,images,% of dataset
+drop,model_confident,2302,3.84
+drop,dup_label_conflict,16,0.03
+keep,,57682,96.14
