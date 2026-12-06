@@ -1,0 +1,2 @@
+run_id,change,motivation,accuracy,top5_accuracy,macro_f1,weighted_f1,params,best_epoch,train_accuracy,train_val_gap
+E1,baseline CNN,reference point,0.1621,0.3546,0.1018,0.1386,2242056.0,3.0,0.1828,0.0207
