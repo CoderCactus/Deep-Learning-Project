@@ -6,3 +6,4 @@ E2c,"depth=2 (32, 64 filters)",less capacity: does the baseline need 3 blocks?,0
 E2d,"depth=4 (32, 64, 128, 256 filters)",more hierarchical features and a smaller Flatten->Dense head,0.177,0.3785,0.1124,0.1489,1488648.0,4.0,0.1985,0.0215,3.7996,4.0362
 E3,BatchNorm + Dropout 0.5 + depth=4,combine regularisation (dropout) and optimisation (BN) with the best depth (E2d); effects target different problems,0.0093,0.0456,0.0001,0.0002,1490568.0,20.0,0.0093,0.0,5.1614,5.1581
 E3b,depth=4 + Dropout 0.5 (no BatchNorm),BatchNorm hurt in E2a and collapsed in E3,0.1752,0.3716,0.1093,0.1492,1488648.0,10.0,0.2156,0.0404,3.5791,4.0889
+Emn1,baseline MN,reference point,0.4444,0.6358,0.3949,0.4405,2514184.0,3.0,0.4923,0.0479,,
