@@ -1,2 +1,7 @@
-run_id,change,motivation,accuracy,top5_accuracy,macro_f1,weighted_f1,params,best_epoch,train_accuracy,train_val_gap
-E1,baseline CNN,reference point,0.1621,0.3546,0.1018,0.1386,2242056.0,3.0,0.1828,0.0207
+run_id,change,motivation,accuracy,top5_accuracy,macro_f1,weighted_f1,params,best_epoch,train_accuracy,train_val_gap,train_loss,val_loss
+E1,baseline CNN,reference point,0.1636,0.3559,0.1009,0.1369,2242056.0,3.0,0.1942,0.0306,,
+E2a,BatchNorm after each Conv (batchnorm=True),"stabilise activations, faster and smoother optimisation than E1",0.099,0.2669,0.036,0.0578,2242952.0,8.0,0.1021,0.0031,4.3022,4.3914
+E2b,Dropout 0.5 on the Dense(256) layer (dropout=0.5),reduce overfitting in the largest layer of the baseline,0.1691,0.3642,0.1012,0.1394,2242056.0,7.0,0.1863,0.0172,3.7847,4.1087
+E2c,"depth=2 (32, 64 filters)",less capacity: does the baseline need 3 blocks?,0.1419,0.3276,0.0883,0.1199,4265352.0,3.0,0.2187,0.0768,3.6843,4.3389
+E2d,"depth=4 (32, 64, 128, 256 filters)",more hierarchical features and a smaller Flatten->Dense head,0.177,0.3785,0.1124,0.1489,1488648.0,4.0,0.1985,0.0215,3.7996,4.0362
+E3,BatchNorm + Dropout 0.5 + depth=4,combine regularisation (dropout) and optimisation (BN) with the best depth (E2d); effects target different problems,0.0093,0.0456,0.0001,0.0002,1490568.0,20.0,0.0093,0.0,5.1614,5.1581
