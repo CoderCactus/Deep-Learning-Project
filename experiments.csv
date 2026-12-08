@@ -9,3 +9,5 @@ E3b,depth=4 + Dropout 0.5 (no BatchNorm),BatchNorm hurt in E2a and collapsed in 
 Emn1,baseline MN,reference point,0.4376,0.6366,0.3914,0.4362,2514184.0,2.0,0.4461,0.0085,,
 E5b,Unfreeze last 20 layers of MN,increase performance,0.4629,0.6604,0.408,0.4536,2514184.0,6.0,0.5838,0.1208,1.8794,2.6459
 E5a,Unfreeze last 10 layers of MN,increase performance,0.4673,0.6633,0.4123,0.4579,2514184.0,2.0,0.6018,0.1345,1.7895,2.6439
+E5c,Unfreeze last 40 layers of MN,increase performance,0.4746,0.6716,0.4217,0.4668,2514184.0,4.0,0.6363,0.1618,1.6141,2.6358
+E5d,Unfreeze last 60 layers of MN,increase performance,0.479,0.6766,0.4236,0.4705,2514184.0,2.0,0.6578,0.1788,1.5089,2.6073
