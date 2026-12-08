@@ -1,0 +1,2 @@
+run_id,change,motivation,accuracy,top5_accuracy,macro_f1,weighted_f1,params,best_epoch,train_accuracy,train_val_gap,train_loss,val_loss
+E3b,depth=4 + Dropout 0.5 (no BatchNorm),BatchNorm hurt in E2a and collapsed in E3a,0.1752,0.3716,0.1093,0.1492,1488648.0,10.0,0.2156,0.0404,3.5791,4.0889
