@@ -589,7 +589,7 @@ image_000587.JPEG,n07749582,lemon,keep,,n07749582,0,0.012,lemon,0.988,0.988
 image_000588.JPEG,n07749582,lemon,keep,,n07749582,0,0.022,lemon,0.978,0.978
 image_000589.JPEG,n07749582,lemon,keep,,n07749582,0,0.67,orange,0.664,0.33
 image_000590.JPEG,n07749582,lemon,keep,,n07749582,1,0.992,teapot,0.763,0.008
-image_000591.JPEG,n07749582,lemon,drop,model_confident,n07749582,2,1.444,orange,0.941,0.056
+image_000591.JPEG,n07749582,lemon,keep,,n07749582,2,1.444,orange,0.941,0.056
 image_000592.JPEG,n04074963,remote control,keep,,n04074963,1,1.0,lemon,0.685,0.0
 image_000593.JPEG,n07749582,lemon,keep,,n07749582,0,0.003,lemon,0.997,0.997
 image_000594.JPEG,n03891332,parking meter,drop,dup_label_conflict,n03891332,3,2.5,orange,0.979,0.0
@@ -612,7 +612,7 @@ image_000610.JPEG,n07749582,lemon,keep,,n07749582,0,0.221,lemon,0.779,0.779
 image_000611.JPEG,n07749582,lemon,keep,,n07749582,0,0.004,lemon,0.996,0.996
 image_000612.JPEG,n07749582,lemon,keep,,n07749582,0,0.109,lemon,0.891,0.891
 image_000613.JPEG,n07749582,lemon,keep,,n07749582,0,0.055,lemon,0.945,0.945
-image_000614.JPEG,n07749582,lemon,drop,model_confident,n07749582,2,1.478,bell pepper,0.954,0.022
+image_000614.JPEG,n07749582,lemon,keep,,n07749582,2,1.478,bell pepper,0.954,0.022
 image_000615.JPEG,n07749582,lemon,keep,,n07749582,0,0.468,lemon,0.532,0.532
 image_000616.JPEG,n07749582,lemon,keep,,n07749582,1,0.966,orange,0.312,0.034
 image_000617.JPEG,n07749582,lemon,keep,,n07749582,0,0.588,lemon,0.412,0.412
@@ -895,7 +895,7 @@ image_000893.JPEG,n07749582,lemon,keep,,n07749582,0,0.857,goldfish,0.174,0.143
 image_000894.JPEG,n07749582,lemon,keep,,n07749582,0,0.055,lemon,0.945,0.945
 image_000895.JPEG,n07749582,lemon,keep,,n07749582,0,0.896,spider web,0.223,0.104
 image_000896.JPEG,n07749582,lemon,keep,,n07749582,0,0.049,lemon,0.951,0.951
-image_000897.JPEG,n07749582,lemon,drop,model_confident,n07749582,2,1.471,orange,0.963,0.029
+image_000897.JPEG,n07749582,lemon,keep,,n07749582,2,1.471,orange,0.963,0.029
 image_000898.JPEG,n07749582,lemon,keep,,n07749582,0,0.32,lemon,0.68,0.68
 image_000899.JPEG,n03424325,gasmask,keep,,n03424325,1,1.0,lemon,0.628,0.0
 image_000900.JPEG,n07749582,lemon,keep,,n07749582,0,0.11,lemon,0.89,0.89
@@ -915,7 +915,7 @@ image_000913.JPEG,n07749582,lemon,keep,,n07749582,0,0.162,lemon,0.838,0.838
 image_000914.JPEG,n04259630,sombrero,drop,model_confident,n04259630,2,1.5,orange,0.953,0.0
 image_000915.JPEG,n07749582,lemon,keep,,n07749582,1,0.904,orange,0.299,0.096
 image_000916.JPEG,n07749582,lemon,keep,,n07749582,0,0.835,lemon,0.165,0.165
-image_000917.JPEG,n07749582,lemon,drop,model_confident,n07749582,2,1.455,orange,0.947,0.045
+image_000917.JPEG,n07749582,lemon,keep,,n07749582,2,1.455,orange,0.947,0.045
 image_000918.JPEG,n07749582,lemon,keep,,n07749582,0,0.105,lemon,0.895,0.895
 image_000919.JPEG,n07749582,lemon,keep,,n07749582,0,0.874,sulphur butterfly,0.358,0.126
 image_000920.JPEG,n07749582,lemon,keep,,n07749582,0,0.549,lemon,0.451,0.451
@@ -923,7 +923,7 @@ image_000921.JPEG,n07749582,lemon,keep,,n07749582,0,0.037,lemon,0.963,0.963
 image_000922.JPEG,n07749582,lemon,keep,,n07749582,0,0.428,lemon,0.572,0.572
 image_000923.JPEG,n07749582,lemon,keep,,n07749582,1,1.0,water jug,0.216,0.0
 image_000924.JPEG,n07749582,lemon,keep,,n07749582,0,0.008,lemon,0.992,0.992
-image_000925.JPEG,n07749582,lemon,drop,model_confident,n07749582,2,1.46,acorn,0.919,0.04
+image_000925.JPEG,n07749582,lemon,keep,,n07749582,2,1.46,acorn,0.919,0.04
 image_000926.JPEG,n07749582,lemon,keep,,n07749582,0,0.817,bell pepper,0.236,0.183
 image_000927.JPEG,n07749582,lemon,keep,,n07749582,0,0.045,lemon,0.955,0.955
 image_000928.JPEG,n07749582,lemon,keep,,n07749582,0,0.099,lemon,0.901,0.901
@@ -974,7 +974,7 @@ image_000972.JPEG,n07749582,lemon,keep,,n07749582,0,0.112,lemon,0.888,0.888
 image_000973.JPEG,n07749582,lemon,keep,,n07749582,0,0.328,lemon,0.672,0.672
 image_000974.JPEG,n07749582,lemon,keep,,n07749582,0,0.084,lemon,0.916,0.916
 image_000975.JPEG,n07749582,lemon,keep,,n07749582,1,0.995,bell pepper,0.109,0.005
-image_000976.JPEG,n07749582,lemon,drop,model_confident,n07749582,2,1.48,orange,0.966,0.02
+image_000976.JPEG,n07749582,lemon,keep,,n07749582,2,1.48,orange,0.966,0.02
 image_000977.JPEG,n07749582,lemon,keep,,n07749582,1,0.985,ladybug,0.144,0.015
 image_000978.JPEG,n02883205,bow tie,keep,,n02883205,1,1.0,lemon,0.874,0.0
 image_000979.JPEG,n07749582,lemon,keep,,n07749582,0,0.187,lemon,0.813,0.813
@@ -1174,7 +1174,7 @@ image_001172.JPEG,n03355925,flagpole,keep,,n03355925,1,0.92,mantis,0.432,0.08
 image_001173.JPEG,n03355925,flagpole,drop,model_confident,n03355925,2,1.495,pole,0.984,0.005
 image_001174.JPEG,n03355925,flagpole,keep,,n03355925,0,0.0,flagpole,1.0,1.0
 image_001175.JPEG,n03355925,flagpole,keep,,n03355925,1,0.976,crane,0.138,0.024
-image_001176.JPEG,n03355925,flagpole,drop,model_confident,n03355925,2,1.473,bannister,0.927,0.027
+image_001176.JPEG,n03355925,flagpole,keep,,n03355925,2,1.473,bannister,0.927,0.027
 image_001177.JPEG,n03355925,flagpole,keep,,n03355925,0,0.543,flagpole,0.457,0.457
 image_001178.JPEG,n03355925,flagpole,keep,,n03355925,1,0.999,swimming trunks,0.231,0.001
 image_001179.JPEG,n03355925,flagpole,keep,,n03355925,0,0.007,flagpole,0.993,0.993
@@ -1624,7 +1624,7 @@ image_001622.JPEG,n03355925,flagpole,keep,,n03355925,0,0.585,flagpole,0.415,0.41
 image_001623.JPEG,n07734744,mushroom,keep,,n07734744,1,1.0,flagpole,0.876,0.0
 image_001624.JPEG,n03355925,flagpole,keep,,n03355925,0,0.866,suspension bridge,0.243,0.134
 image_001625.JPEG,n03355925,flagpole,keep,,n03355925,0,0.006,flagpole,0.994,0.994
-image_001626.JPEG,n03355925,flagpole,drop,model_confident,n03355925,2,1.457,bannister,0.915,0.043
+image_001626.JPEG,n03355925,flagpole,keep,,n03355925,2,1.457,bannister,0.915,0.043
 image_001627.JPEG,n03355925,flagpole,keep,,n03355925,0,0.015,flagpole,0.985,0.985
 image_001628.JPEG,n03355925,flagpole,keep,,n03355925,0,0.001,flagpole,0.999,0.999
 image_001629.JPEG,n03355925,flagpole,keep,,n03355925,0,0.116,flagpole,0.884,0.884
@@ -2083,7 +2083,7 @@ image_002081.JPEG,n07920052,espresso,keep,,n07920052,1,0.994,turnstile,0.454,0.0
 image_002082.JPEG,n07920052,espresso,keep,,n07920052,1,0.997,ice cream,0.766,0.003
 image_002083.JPEG,n07920052,espresso,keep,,n07920052,1,0.997,snail,0.162,0.003
 image_002084.JPEG,n07920052,espresso,keep,,n07920052,0,0.529,espresso,0.471,0.471
-image_002085.JPEG,n07920052,espresso,drop,model_confident,n07920052,2,1.476,potpie,0.926,0.024
+image_002085.JPEG,n07920052,espresso,keep,,n07920052,2,1.476,potpie,0.926,0.024
 image_002086.JPEG,n02666196,abacus,drop,model_confident,n02666196,2,1.5,espresso,0.918,0.0
 image_002087.JPEG,n07920052,espresso,keep,,n07920052,0,0.104,espresso,0.896,0.896
 image_002088.JPEG,n07920052,espresso,keep,,n07920052,0,0.007,espresso,0.993,0.993
@@ -2757,7 +2757,7 @@ image_002755.JPEG,n03796401,moving van,keep,,n03796401,0,0.247,moving van,0.753,
 image_002756.JPEG,n03796401,moving van,keep,,n03796401,0,0.1,moving van,0.9,0.9
 image_002757.JPEG,n03796401,moving van,keep,,n03796401,1,0.946,cliff,0.206,0.054
 image_002758.JPEG,n03796401,moving van,keep,,n03796401,0,0.016,moving van,0.984,0.984
-image_002759.JPEG,n03796401,moving van,drop,model_confident,n03796401,2,1.438,police van,0.933,0.062
+image_002759.JPEG,n03796401,moving van,keep,,n03796401,2,1.438,police van,0.933,0.062
 image_002760.JPEG,n03796401,moving van,keep,,n03796401,1,0.934,turnstile,0.437,0.066
 image_002761.JPEG,n03796401,moving van,keep,,n03796401,0,0.005,moving van,0.995,0.995
 image_002762.JPEG,n03796401,moving van,drop,model_confident,n03796401,2,1.493,police van,0.993,0.007
@@ -2842,7 +2842,7 @@ image_002840.JPEG,n03796401,moving van,keep,,n03796401,0,0.004,moving van,0.996,
 image_002841.JPEG,n04371430,swimming trunks,keep,,n04371430,1,1.0,neck brace,0.394,0.0
 image_002842.JPEG,n03796401,moving van,keep,,n03796401,1,0.998,crane,0.196,0.002
 image_002843.JPEG,n03796401,moving van,keep,,n03796401,0,0.259,moving van,0.741,0.741
-image_002844.JPEG,n03796401,moving van,drop,model_confident,n03796401,2,1.454,police van,0.909,0.046
+image_002844.JPEG,n03796401,moving van,keep,,n03796401,2,1.454,police van,0.909,0.046
 image_002845.JPEG,n03796401,moving van,keep,,n03796401,1,0.919,volleyball,0.195,0.081
 image_002846.JPEG,n03796401,moving van,keep,,n03796401,0,0.249,moving van,0.751,0.751
 image_002847.JPEG,n03796401,moving van,keep,,n03796401,0,0.72,moving van,0.28,0.28
@@ -3268,7 +3268,7 @@ image_003266.JPEG,n03796401,moving van,keep,,n03796401,0,0.131,moving van,0.869,
 image_003267.JPEG,n03796401,moving van,keep,,n03796401,0,0.002,moving van,0.998,0.998
 image_003268.JPEG,n03796401,moving van,keep,,n03796401,0,0.671,moving van,0.329,0.329
 image_003269.JPEG,n03796401,moving van,keep,,n03796401,1,0.981,convertible,0.101,0.019
-image_003270.JPEG,n03796401,moving van,drop,model_confident,n03796401,2,1.458,police van,0.936,0.042
+image_003270.JPEG,n03796401,moving van,keep,,n03796401,2,1.458,police van,0.936,0.042
 image_003271.JPEG,n04251144,snorkel,keep,,n04251144,1,1.0,moving van,0.508,0.0
 image_003272.JPEG,n03796401,moving van,keep,,n03796401,0,0.218,moving van,0.782,0.782
 image_003273.JPEG,n03983396,pop bottle,keep,,n03983396,1,1.0,trolleybus,0.612,0.0
@@ -3279,7 +3279,7 @@ image_003277.JPEG,n03796401,moving van,keep,,n03796401,0,0.743,police van,0.441,
 image_003278.JPEG,n03649909,lawn mower,keep,,n03649909,1,1.0,moving van,0.819,0.0
 image_003279.JPEG,n03796401,moving van,keep,,n03796401,1,0.965,cash machine,0.07,0.035
 image_003280.JPEG,n07720875,bell pepper,keep,,n07720875,1,1.0,moving van,0.876,0.0
-image_003281.JPEG,n03796401,moving van,drop,model_confident,n03796401,2,1.473,police van,0.904,0.027
+image_003281.JPEG,n03796401,moving van,keep,,n03796401,2,1.473,police van,0.904,0.027
 image_003282.JPEG,n03796401,moving van,keep,,n03796401,0,0.024,moving van,0.976,0.976
 image_003283.JPEG,n03796401,moving van,keep,,n03796401,1,0.992,boa constrictor,0.065,0.008
 image_003284.JPEG,n03796401,moving van,keep,,n03796401,0,0.01,moving van,0.99,0.99
@@ -3542,7 +3542,7 @@ image_003540.JPEG,n01910747,jellyfish,keep,,n01910747,0,0.85,koala,0.232,0.15
 image_003541.JPEG,n01910747,jellyfish,keep,,n01910747,1,0.958,ox,0.202,0.042
 image_003542.JPEG,n01910747,jellyfish,keep,,n01910747,0,0.066,jellyfish,0.934,0.934
 image_003543.JPEG,n02669723,academic gown,keep,,n02669723,1,1.0,jellyfish,0.782,0.0
-image_003544.JPEG,n01910747,jellyfish,drop,model_confident,n01910747,2,1.46,goldfish,0.933,0.04
+image_003544.JPEG,n01910747,jellyfish,keep,,n01910747,2,1.46,goldfish,0.933,0.04
 image_003545.JPEG,n01910747,jellyfish,keep,,n01910747,0,0.057,jellyfish,0.943,0.943
 image_003546.JPEG,n01910747,jellyfish,keep,,n01910747,0,0.747,dugong,0.565,0.253
 image_003547.JPEG,n01910747,jellyfish,keep,,n01910747,0,0.028,jellyfish,0.972,0.972
@@ -3939,7 +3939,7 @@ image_003937.JPEG,n01641577,bullfrog,keep,,n01641577,1,0.999,banana,0.368,0.001
 image_003938.JPEG,n01641577,bullfrog,keep,,n01641577,1,0.986,fly,0.073,0.014
 image_003939.JPEG,n01774750,tarantula,keep,,n01774750,1,1.0,tailed frog,0.787,0.0
 image_003940.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.055,bullfrog,0.945,0.945
-image_003941.JPEG,n01641577,bullfrog,drop,model_confident,n01641577,2,1.442,tailed frog,0.936,0.058
+image_003941.JPEG,n01641577,bullfrog,keep,,n01641577,2,1.442,tailed frog,0.936,0.058
 image_003942.JPEG,n02002724,black stork,keep,,n02002724,1,1.0,coral reef,0.326,0.0
 image_003943.JPEG,n01641577,bullfrog,keep,,n01641577,1,1.0,swimming trunks,0.637,0.0
 image_003944.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.712,bullfrog,0.288,0.288
@@ -4144,7 +4144,7 @@ image_004142.JPEG,n01641577,bullfrog,keep,,n01641577,1,0.994,potpie,0.067,0.006
 image_004143.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.799,bullfrog,0.201,0.201
 image_004144.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.875,tailed frog,0.869,0.125
 image_004145.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.576,bullfrog,0.424,0.424
-image_004146.JPEG,n01641577,bullfrog,drop,model_confident,n01641577,2,1.479,tailed frog,0.91,0.021
+image_004146.JPEG,n01641577,bullfrog,keep,,n01641577,2,1.479,tailed frog,0.91,0.021
 image_004147.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.825,snail,0.281,0.175
 image_004148.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.015,bullfrog,0.985,0.985
 image_004149.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.547,bullfrog,0.453,0.453
@@ -4350,7 +4350,7 @@ image_004348.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.695,walking stick,0.349
 image_004349.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.602,bullfrog,0.398,0.398
 image_004350.JPEG,n01917289,brain coral,keep,,n01917289,1,1.0,dragonfly,0.199,0.0
 image_004351.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.5,bullfrog,0.999,0.0
-image_004352.JPEG,n01641577,bullfrog,drop,model_confident,n01641577,2,1.48,tailed frog,0.942,0.02
+image_004352.JPEG,n01641577,bullfrog,keep,,n01641577,2,1.48,tailed frog,0.942,0.02
 image_004353.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.078,bullfrog,0.922,0.922
 image_004354.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.887,sulphur butterfly,0.454,0.113
 image_004355.JPEG,n01641577,bullfrog,keep,,n01641577,0,0.007,bullfrog,0.993,0.993
@@ -4697,7 +4697,7 @@ image_004695.JPEG,n02788148,bannister,keep,,n02788148,1,0.999,centipede,0.805,0.
 image_004696.JPEG,n02788148,bannister,keep,,n02788148,1,1.0,slug,0.661,0.0
 image_004697.JPEG,n02788148,bannister,keep,,n02788148,1,0.999,snail,0.143,0.001
 image_004698.JPEG,n02788148,bannister,keep,,n02788148,1,0.992,bullet train,0.353,0.008
-image_004699.JPEG,n02788148,bannister,drop,model_confident,n02788148,2,1.472,steel arch bridge,0.945,0.028
+image_004699.JPEG,n02788148,bannister,keep,,n02788148,2,1.472,steel arch bridge,0.945,0.028
 image_004700.JPEG,n02788148,bannister,keep,,n02788148,1,0.996,gasmask,0.143,0.004
 image_004701.JPEG,n02788148,bannister,keep,,n02788148,0,0.079,bannister,0.921,0.921
 image_004702.JPEG,n02788148,bannister,keep,,n02788148,0,0.097,bannister,0.903,0.903
@@ -5061,7 +5061,7 @@ image_005059.JPEG,n02279972,monarch,keep,,n02279972,0,0.348,monarch,0.652,0.652
 image_005060.JPEG,n02279972,monarch,keep,,n02279972,0,0.0,monarch,1.0,1.0
 image_005061.JPEG,n02279972,monarch,keep,,n02279972,1,0.968,sulphur butterfly,0.714,0.032
 image_005062.JPEG,n02279972,monarch,keep,,n02279972,0,0.025,monarch,0.975,0.975
-image_005063.JPEG,n02279972,monarch,drop,model_confident,n02279972,2,1.475,lampshade,0.925,0.025
+image_005063.JPEG,n02279972,monarch,keep,,n02279972,2,1.475,lampshade,0.925,0.025
 image_005064.JPEG,n02279972,monarch,keep,,n02279972,0,0.545,monarch,0.455,0.455
 image_005065.JPEG,n02279972,monarch,keep,,n02279972,0,0.896,fly,0.267,0.104
 image_005066.JPEG,n02279972,monarch,keep,,n02279972,0,0.697,monarch,0.303,0.303
@@ -5214,7 +5214,7 @@ image_005212.JPEG,n02279972,monarch,keep,,n02279972,0,0.006,monarch,0.994,0.994
 image_005213.JPEG,n02279972,monarch,keep,,n02279972,0,0.767,sulphur butterfly,0.403,0.233
 image_005214.JPEG,n02279972,monarch,keep,,n02279972,0,0.14,monarch,0.86,0.86
 image_005215.JPEG,n02279972,monarch,keep,,n02279972,1,0.928,sulphur butterfly,0.208,0.072
-image_005216.JPEG,n02279972,monarch,drop,model_confident,n02279972,2,1.458,comic book,0.931,0.042
+image_005216.JPEG,n02279972,monarch,keep,,n02279972,2,1.458,comic book,0.931,0.042
 image_005217.JPEG,n02279972,monarch,keep,,n02279972,1,0.978,fly,0.37,0.022
 image_005218.JPEG,n02279972,monarch,keep,,n02279972,0,0.011,monarch,0.989,0.989
 image_005219.JPEG,n02279972,monarch,keep,,n02279972,1,0.994,dragonfly,0.68,0.006
@@ -5430,7 +5430,7 @@ image_005428.JPEG,n02279972,monarch,keep,,n02279972,0,0.004,monarch,0.996,0.996
 image_005429.JPEG,n02279972,monarch,keep,,n02279972,0,0.023,monarch,0.977,0.977
 image_005430.JPEG,n02279972,monarch,keep,,n02279972,0,0.034,monarch,0.966,0.966
 image_005431.JPEG,n02403003,ox,drop,model_confident,n02403003,2,1.5,monarch,0.999,0.0
-image_005432.JPEG,n02279972,monarch,drop,model_confident,n02279972,2,1.453,coral reef,0.902,0.047
+image_005432.JPEG,n02279972,monarch,keep,,n02279972,2,1.453,coral reef,0.902,0.047
 image_005433.JPEG,n02480495,orangutan,drop,model_confident,n02480495,2,1.5,monarch,1.0,0.0
 image_005434.JPEG,n04486054,triumphal arch,keep,,n04486054,1,1.0,monarch,0.668,0.0
 image_005435.JPEG,n02279972,monarch,keep,,n02279972,0,0.038,monarch,0.962,0.962
@@ -5448,7 +5448,7 @@ image_005446.JPEG,n02279972,monarch,keep,,n02279972,0,0.389,monarch,0.611,0.611
 image_005447.JPEG,n02279972,monarch,keep,,n02279972,0,0.034,monarch,0.966,0.966
 image_005448.JPEG,n02279972,monarch,keep,,n02279972,0,0.043,monarch,0.957,0.957
 image_005449.JPEG,n02841315,binoculars,drop,model_confident,n02841315,2,1.5,monarch,0.917,0.0
-image_005450.JPEG,n02279972,monarch,drop,model_confident,n02279972,2,1.444,goldfish,0.929,0.056
+image_005450.JPEG,n02279972,monarch,keep,,n02279972,2,1.444,goldfish,0.929,0.056
 image_005451.JPEG,n02917067,bullet train,drop,model_confident,n02917067,2,1.5,monarch,0.976,0.0
 image_005452.JPEG,n02279972,monarch,keep,,n02279972,0,0.0,monarch,1.0,1.0
 image_005453.JPEG,n02279972,monarch,keep,,n02279972,0,0.0,monarch,1.0,1.0
@@ -5728,7 +5728,7 @@ image_005726.JPEG,n03992509,potter's wheel,keep,,n03992509,1,0.988,jinrikisha,0.
 image_005727.JPEG,n03992509,potter's wheel,keep,,n03992509,1,0.983,plate,0.181,0.017
 image_005728.JPEG,n03992509,potter's wheel,keep,,n03992509,0,0.821,ice cream,0.629,0.179
 image_005729.JPEG,n03992509,potter's wheel,keep,,n03992509,0,0.086,potter's wheel,0.914,0.914
-image_005730.JPEG,n03992509,potter's wheel,drop,model_confident,n03992509,2,1.465,water jug,0.946,0.035
+image_005730.JPEG,n03992509,potter's wheel,keep,,n03992509,2,1.465,water jug,0.946,0.035
 image_005731.JPEG,n03992509,potter's wheel,keep,,n03992509,1,0.994,ice lolly,0.194,0.006
 image_005732.JPEG,n03992509,potter's wheel,keep,,n03992509,0,0.502,potter's wheel,0.498,0.498
 image_005733.JPEG,n03992509,potter's wheel,keep,,n03992509,1,0.999,sewing machine,0.194,0.001
@@ -6003,7 +6003,7 @@ image_006001.JPEG,n03992509,potter's wheel,keep,,n03992509,0,0.573,potter's whee
 image_006002.JPEG,n04118538,rugby ball,keep,,n04118538,1,1.0,potter's wheel,0.38,0.0
 image_006003.JPEG,n04146614,school bus,keep,,n04146614,1,1.0,sunglasses,0.17,0.0
 image_006004.JPEG,n03992509,potter's wheel,keep,,n03992509,0,0.0,potter's wheel,1.0,1.0
-image_006005.JPEG,n03992509,potter's wheel,drop,model_confident,n03992509,2,1.472,volleyball,0.909,0.028
+image_006005.JPEG,n03992509,potter's wheel,keep,,n03992509,2,1.472,volleyball,0.909,0.028
 image_006006.JPEG,n03992509,potter's wheel,keep,,n03992509,1,0.922,kimono,0.136,0.078
 image_006007.JPEG,n03992509,potter's wheel,keep,,n03992509,0,0.044,potter's wheel,0.956,0.956
 image_006008.JPEG,n03992509,potter's wheel,keep,,n03992509,1,0.911,frying pan,0.199,0.089
@@ -6941,7 +6941,7 @@ image_006939.JPEG,n03902125,pay-phone,keep,,n03902125,0,0.132,pay-phone,0.868,0.
 image_006940.JPEG,n03902125,pay-phone,keep,,n03902125,0,0.139,pay-phone,0.861,0.861
 image_006941.JPEG,n03902125,pay-phone,keep,,n03902125,0,0.79,iPod,0.324,0.21
 image_006942.JPEG,n02226429,grasshopper,drop,model_confident,n02226429,2,1.5,pay-phone,0.997,0.0
-image_006943.JPEG,n03902125,pay-phone,drop,model_confident,n03902125,2,1.433,space heater,0.91,0.067
+image_006943.JPEG,n03902125,pay-phone,keep,,n03902125,2,1.433,space heater,0.91,0.067
 image_006944.JPEG,n03902125,pay-phone,keep,,n03902125,0,0.086,pay-phone,0.914,0.914
 image_006945.JPEG,n03902125,pay-phone,keep,,n03902125,1,0.913,turnstile,0.792,0.087
 image_006946.JPEG,n03902125,pay-phone,keep,,n03902125,0,0.671,iPod,0.538,0.329
@@ -7341,7 +7341,7 @@ image_007339.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.412,birdhouse,0.588,0.
 image_007340.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.004,birdhouse,0.996,0.996
 image_007341.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.078,birdhouse,0.922,0.922
 image_007342.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.763,chest,0.568,0.237
-image_007343.JPEG,n02843684,birdhouse,drop,model_confident,n02843684,2,1.478,guinea pig,0.975,0.022
+image_007343.JPEG,n02843684,birdhouse,keep,,n02843684,2,1.478,guinea pig,0.975,0.022
 image_007344.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.011,birdhouse,0.989,0.989
 image_007345.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.255,birdhouse,0.745,0.745
 image_007346.JPEG,n02843684,birdhouse,keep,,n02843684,1,0.932,teddy,0.169,0.068
@@ -7647,7 +7647,7 @@ image_007645.JPEG,n02843684,birdhouse,keep,,n02843684,1,1.0,spider web,0.691,0.0
 image_007646.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.516,birdhouse,0.484,0.484
 image_007647.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.737,nail,0.582,0.263
 image_007648.JPEG,n02843684,birdhouse,keep,,n02843684,1,0.998,comic book,0.282,0.002
-image_007649.JPEG,n02843684,birdhouse,drop,model_confident,n02843684,2,1.475,thatch,0.968,0.025
+image_007649.JPEG,n02843684,birdhouse,keep,,n02843684,2,1.475,thatch,0.968,0.025
 image_007650.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.0,birdhouse,1.0,1.0
 image_007651.JPEG,n02843684,birdhouse,keep,,n02843684,0,0.114,birdhouse,0.886,0.886
 image_007652.JPEG,n03649909,lawn mower,keep,,n03649909,1,1.0,orangutan,0.695,0.0
@@ -7921,7 +7921,7 @@ image_007919.JPEG,n02814533,beach wagon,keep,,n02814533,1,0.969,king penguin,0.0
 image_007920.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.017,swimming trunks,0.983,0.983
 image_007921.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.045,swimming trunks,0.955,0.955
 image_007922.JPEG,n02814860,beacon,keep,,n02814860,1,0.998,binoculars,0.392,0.002
-image_007923.JPEG,n04371430,swimming trunks,drop,model_confident,n04371430,2,1.468,kimono,0.904,0.032
+image_007923.JPEG,n04371430,swimming trunks,keep,,n04371430,2,1.468,kimono,0.904,0.032
 image_007924.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.517,bikini,0.485,0.483
 image_007925.JPEG,n04371430,swimming trunks,keep,,n04371430,1,1.0,birdhouse,0.231,0.0
 image_007926.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.664,butcher shop,0.392,0.336
@@ -7972,7 +7972,7 @@ image_007970.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.174,swimming tru
 image_007971.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.134,swimming trunks,0.866,0.866
 image_007972.JPEG,n04376876,syringe,keep,,n04376876,1,0.999,pole,0.186,0.001
 image_007973.JPEG,n04371430,swimming trunks,keep,,n04371430,1,1.0,beer bottle,0.175,0.0
-image_007974.JPEG,n04371430,swimming trunks,drop,model_confident,n04371430,2,1.463,bikini,0.933,0.037
+image_007974.JPEG,n04371430,swimming trunks,keep,,n04371430,2,1.463,bikini,0.933,0.037
 image_007975.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.015,swimming trunks,0.985,0.985
 image_007976.JPEG,n04371430,swimming trunks,drop,model_confident,n04371430,2,1.5,gazelle,0.979,0.0
 image_007977.JPEG,n04371430,swimming trunks,keep,,n04371430,1,1.0,backpack,0.741,0.0
@@ -8228,7 +8228,7 @@ image_008226.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.013,swimming tru
 image_008227.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.482,swimming trunks,0.518,0.518
 image_008228.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.512,swimming trunks,0.488,0.488
 image_008229.JPEG,n04371430,swimming trunks,keep,,n04371430,1,0.999,syringe,0.346,0.001
-image_008230.JPEG,n04371430,swimming trunks,drop,model_confident,n04371430,2,1.472,flagpole,0.912,0.028
+image_008230.JPEG,n04371430,swimming trunks,keep,,n04371430,2,1.472,flagpole,0.912,0.028
 image_008231.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.301,swimming trunks,0.699,0.699
 image_008232.JPEG,n04371430,swimming trunks,drop,model_confident,n04371430,2,1.5,snorkel,0.983,0.0
 image_008233.JPEG,n04371430,swimming trunks,keep,,n04371430,0,0.007,swimming trunks,0.993,0.993
@@ -8433,7 +8433,7 @@ image_008431.JPEG,n04501370,turnstile,keep,,n04501370,0,0.16,turnstile,0.84,0.84
 image_008432.JPEG,n04501370,turnstile,keep,,n04501370,1,0.906,maypole,0.264,0.094
 image_008433.JPEG,n04501370,turnstile,keep,,n04501370,1,0.999,kimono,0.516,0.001
 image_008434.JPEG,n04501370,turnstile,keep,,n04501370,1,0.958,altar,0.513,0.042
-image_008435.JPEG,n04501370,turnstile,drop,model_confident,n04501370,2,1.454,pay-phone,0.942,0.046
+image_008435.JPEG,n04501370,turnstile,keep,,n04501370,2,1.454,pay-phone,0.942,0.046
 image_008436.JPEG,n04501370,turnstile,keep,,n04501370,1,0.95,scoreboard,0.832,0.05
 image_008437.JPEG,n02002724,black stork,keep,,n02002724,1,1.0,neck brace,0.183,0.0
 image_008438.JPEG,n04501370,turnstile,keep,,n04501370,1,0.988,maypole,0.139,0.012
@@ -8481,7 +8481,7 @@ image_008479.JPEG,n04501370,turnstile,keep,,n04501370,1,0.999,beaker,0.113,0.001
 image_008480.JPEG,n04501370,turnstile,keep,,n04501370,0,0.686,brass,0.449,0.314
 image_008481.JPEG,n04501370,turnstile,keep,,n04501370,1,0.909,birdhouse,0.424,0.091
 image_008482.JPEG,n04501370,turnstile,keep,,n04501370,0,0.788,turnstile,0.212,0.212
-image_008483.JPEG,n04501370,turnstile,drop,model_confident,n04501370,2,1.461,academic gown,0.945,0.039
+image_008483.JPEG,n04501370,turnstile,keep,,n04501370,2,1.461,academic gown,0.945,0.039
 image_008484.JPEG,n04501370,turnstile,keep,,n04501370,0,0.004,turnstile,0.996,0.996
 image_008485.JPEG,n04501370,turnstile,keep,,n04501370,0,0.267,turnstile,0.733,0.733
 image_008486.JPEG,n02883205,bow tie,keep,,n02883205,1,1.0,turnstile,0.685,0.0
@@ -8567,7 +8567,7 @@ image_008565.JPEG,n04501370,turnstile,keep,,n04501370,0,0.189,turnstile,0.811,0.
 image_008566.JPEG,n04501370,turnstile,keep,,n04501370,0,0.003,turnstile,0.997,0.997
 image_008567.JPEG,n04501370,turnstile,keep,,n04501370,1,0.94,water jug,0.157,0.06
 image_008568.JPEG,n04501370,turnstile,keep,,n04501370,0,0.096,turnstile,0.904,0.904
-image_008569.JPEG,n04501370,turnstile,drop,model_confident,n04501370,2,1.478,bannister,0.978,0.022
+image_008569.JPEG,n04501370,turnstile,keep,,n04501370,2,1.478,bannister,0.978,0.022
 image_008570.JPEG,n04501370,turnstile,keep,,n04501370,1,0.996,parking meter,0.823,0.004
 image_008571.JPEG,n04501370,turnstile,keep,,n04501370,1,0.999,slug,0.094,0.001
 image_008572.JPEG,n04501370,turnstile,keep,,n04501370,0,0.087,turnstile,0.913,0.913
@@ -8847,7 +8847,7 @@ image_008845.JPEG,n02281406,sulphur butterfly,keep,,n02281406,0,0.235,sulphur bu
 image_008846.JPEG,n02281406,sulphur butterfly,keep,,n02281406,1,0.993,pill bottle,0.158,0.007
 image_008847.JPEG,n02281406,sulphur butterfly,keep,,n02281406,0,0.708,bee,0.476,0.292
 image_008848.JPEG,n02281406,sulphur butterfly,keep,,n02281406,0,0.636,sulphur butterfly,0.364,0.364
-image_008849.JPEG,n02281406,sulphur butterfly,drop,model_confident,n02281406,2,1.459,bee,0.909,0.041
+image_008849.JPEG,n02281406,sulphur butterfly,keep,,n02281406,2,1.459,bee,0.909,0.041
 image_008850.JPEG,n02281406,sulphur butterfly,keep,,n02281406,0,0.001,sulphur butterfly,0.999,0.999
 image_008851.JPEG,n02281406,sulphur butterfly,keep,,n02281406,0,0.405,sulphur butterfly,0.595,0.595
 image_008852.JPEG,n02281406,sulphur butterfly,keep,,n02281406,1,0.994,fly,0.587,0.006
@@ -9394,7 +9394,7 @@ image_009392.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.964,candle,0.286,0.0
 image_009393.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.14,pill bottle,0.86,0.86
 image_009394.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.999,syringe,0.445,0.001
 image_009395.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.135,pill bottle,0.865,0.865
-image_009396.JPEG,n03937543,pill bottle,drop,model_confident,n03937543,2,1.457,American lobster,0.916,0.043
+image_009396.JPEG,n03937543,pill bottle,keep,,n03937543,2,1.457,American lobster,0.916,0.043
 image_009397.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.863,wooden spoon,0.432,0.137
 image_009398.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.515,pill bottle,0.485,0.485
 image_009399.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.734,water jug,0.512,0.266
@@ -9429,7 +9429,7 @@ image_009427.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.019,pill bottle,0.98
 image_009428.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.989,espresso,0.736,0.011
 image_009429.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.125,pill bottle,0.875,0.875
 image_009430.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.936,rocking chair,0.119,0.064
-image_009431.JPEG,n03937543,pill bottle,drop,model_confident,n03937543,2,1.474,iPod,0.905,0.026
+image_009431.JPEG,n03937543,pill bottle,keep,,n03937543,2,1.474,iPod,0.905,0.026
 image_009432.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.508,pill bottle,0.492,0.492
 image_009433.JPEG,n03937543,pill bottle,keep,,n03937543,1,1.0,Chihuahua,0.703,0.0
 image_009434.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.999,bucket,0.533,0.001
@@ -9873,7 +9873,7 @@ image_009871.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.621,pill bottle,0.37
 image_009872.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.995,ice lolly,0.414,0.005
 image_009873.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.339,pill bottle,0.661,0.661
 image_009874.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.968,espresso,0.426,0.032
-image_009875.JPEG,n03937543,pill bottle,drop,model_confident,n03937543,2,1.473,syringe,0.909,0.027
+image_009875.JPEG,n03937543,pill bottle,keep,,n03937543,2,1.473,syringe,0.909,0.027
 image_009876.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.961,gasmask,0.465,0.039
 image_009877.JPEG,n03937543,pill bottle,keep,,n03937543,0,0.895,tabby,0.278,0.105
 image_009878.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.997,pay-phone,0.4,0.003
@@ -9917,7 +9917,7 @@ image_009915.JPEG,n02123045,tabby,keep,,n02123045,1,0.976,tractor,0.069,0.024
 image_009916.JPEG,n02123045,tabby,keep,,n02123045,1,0.99,American alligator,0.383,0.01
 image_009917.JPEG,n02123045,tabby,keep,,n02123045,1,0.937,goose,0.089,0.063
 image_009918.JPEG,n02123045,tabby,keep,,n02123045,1,0.956,orangutan,0.068,0.044
-image_009919.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.404,Egyptian cat,0.901,0.096
+image_009919.JPEG,n02123045,tabby,keep,,n02123045,2,1.404,Egyptian cat,0.901,0.096
 image_009920.JPEG,n02123045,tabby,keep,,n02123045,0,0.178,tabby,0.822,0.822
 image_009921.JPEG,n02123045,tabby,keep,,n02123045,0,0.63,Egyptian cat,0.615,0.37
 image_009922.JPEG,n02123045,tabby,keep,,n02123045,1,0.918,water jug,0.299,0.082
@@ -10047,14 +10047,14 @@ image_010045.JPEG,n02123045,tabby,keep,,n02123045,1,0.99,dining table,0.14,0.01
 image_010046.JPEG,n02125311,cougar,keep,,n02125311,1,0.907,tabby,0.096,0.093
 image_010047.JPEG,n02123045,tabby,keep,,n02123045,1,0.966,potter's wheel,0.205,0.034
 image_010048.JPEG,n02480495,orangutan,drop,model_confident,n02480495,2,1.5,tabby,0.915,0.0
-image_010049.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.423,Egyptian cat,0.916,0.077
+image_010049.JPEG,n02123045,tabby,keep,,n02123045,2,1.423,Egyptian cat,0.916,0.077
 image_010050.JPEG,n02123045,tabby,keep,,n02123045,0,0.309,tabby,0.691,0.691
 image_010051.JPEG,n02123045,tabby,keep,,n02123045,0,0.102,tabby,0.898,0.898
 image_010052.JPEG,n02123045,tabby,keep,,n02123045,0,0.891,Egyptian cat,0.516,0.109
 image_010053.JPEG,n02123045,tabby,keep,,n02123045,0,0.288,tabby,0.712,0.712
 image_010054.JPEG,n02123045,tabby,keep,,n02123045,0,0.05,tabby,0.95,0.95
 image_010055.JPEG,n02123045,tabby,keep,,n02123045,0,0.569,tabby,0.431,0.431
-image_010056.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.476,Egyptian cat,0.945,0.024
+image_010056.JPEG,n02123045,tabby,keep,,n02123045,2,1.476,Egyptian cat,0.945,0.024
 image_010057.JPEG,n02123045,tabby,keep,,n02123045,1,0.991,gazelle,0.1,0.009
 image_010058.JPEG,n02123045,tabby,keep,,n02123045,0,0.755,tabby,0.245,0.245
 image_010059.JPEG,n02123045,tabby,keep,,n02123045,0,0.729,tabby,0.271,0.271
@@ -10075,7 +10075,7 @@ image_010073.JPEG,n02123045,tabby,keep,,n02123045,0,0.531,Egyptian cat,0.509,0.4
 image_010074.JPEG,n02123045,tabby,keep,,n02123045,0,0.248,tabby,0.752,0.752
 image_010075.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.496,fur coat,0.9,0.004
 image_010076.JPEG,n02123045,tabby,keep,,n02123045,0,0.372,tabby,0.628,0.628
-image_010077.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.464,Egyptian cat,0.902,0.036
+image_010077.JPEG,n02123045,tabby,keep,,n02123045,2,1.464,Egyptian cat,0.902,0.036
 image_010078.JPEG,n02123045,tabby,keep,,n02123045,0,0.898,chimpanzee,0.363,0.102
 image_010079.JPEG,n02123045,tabby,keep,,n02123045,1,0.997,Persian cat,0.863,0.003
 image_010080.JPEG,n02123045,tabby,keep,,n02123045,0,0.899,thatch,0.429,0.101
@@ -10126,19 +10126,19 @@ image_010124.JPEG,n02793495,barn,keep,,n02793495,1,1.0,Egyptian cat,0.502,0.0
 image_010125.JPEG,n02123045,tabby,keep,,n02123045,0,0.879,koala,0.125,0.121
 image_010126.JPEG,n02123045,tabby,keep,,n02123045,1,0.987,Egyptian cat,0.133,0.013
 image_010127.JPEG,n02123045,tabby,keep,,n02123045,0,0.555,tabby,0.445,0.445
-image_010128.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.475,Egyptian cat,0.945,0.025
+image_010128.JPEG,n02123045,tabby,keep,,n02123045,2,1.475,Egyptian cat,0.945,0.025
 image_010129.JPEG,n02123045,tabby,keep,,n02123045,0,0.013,tabby,0.987,0.987
 image_010130.JPEG,n02123045,tabby,keep,,n02123045,1,1.0,Labrador retriever,0.562,0.0
 image_010131.JPEG,n02123045,tabby,keep,,n02123045,0,0.215,tabby,0.785,0.785
 image_010132.JPEG,n02123045,tabby,keep,,n02123045,1,0.917,Egyptian cat,0.859,0.083
 image_010133.JPEG,n02892201,brass,keep,,n02892201,1,1.0,cougar,0.363,0.0
 image_010134.JPEG,n02123045,tabby,keep,,n02123045,1,0.993,Yorkshire terrier,0.064,0.007
-image_010135.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.432,Egyptian cat,0.926,0.068
+image_010135.JPEG,n02123045,tabby,keep,,n02123045,2,1.432,Egyptian cat,0.926,0.068
 image_010136.JPEG,n02123045,tabby,keep,,n02123045,1,0.989,plunger,0.082,0.011
 image_010137.JPEG,n02123045,tabby,keep,,n02123045,0,0.177,tabby,0.823,0.823
 image_010138.JPEG,n02123045,tabby,keep,,n02123045,1,0.973,sandal,0.293,0.027
 image_010139.JPEG,n02123045,tabby,keep,,n02123045,0,0.003,tabby,0.997,0.997
-image_010140.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.45,Egyptian cat,0.935,0.05
+image_010140.JPEG,n02123045,tabby,keep,,n02123045,2,1.45,Egyptian cat,0.935,0.05
 image_010141.JPEG,n02123045,tabby,keep,,n02123045,0,0.848,koala,0.248,0.152
 image_010142.JPEG,n02123045,tabby,keep,,n02123045,0,0.07,tabby,0.93,0.93
 image_010143.JPEG,n02123045,tabby,keep,,n02123045,0,0.53,Egyptian cat,0.524,0.47
@@ -10224,7 +10224,7 @@ image_010222.JPEG,n02123045,tabby,keep,,n02123045,0,0.535,Egyptian cat,0.509,0.4
 image_010223.JPEG,n02123045,tabby,keep,,n02123045,1,0.995,koala,0.662,0.005
 image_010224.JPEG,n02123045,tabby,keep,,n02123045,1,0.999,dragonfly,0.093,0.001
 image_010225.JPEG,n02123045,tabby,keep,,n02123045,0,0.217,tabby,0.783,0.783
-image_010226.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.474,Egyptian cat,0.928,0.026
+image_010226.JPEG,n02123045,tabby,keep,,n02123045,2,1.474,Egyptian cat,0.928,0.026
 image_010227.JPEG,n02123045,tabby,keep,,n02123045,0,0.187,tabby,0.813,0.813
 image_010228.JPEG,n02123045,tabby,keep,,n02123045,1,0.991,bison,0.531,0.009
 image_010229.JPEG,n02123045,tabby,keep,,n02123045,0,0.476,tabby,0.524,0.524
@@ -10418,7 +10418,7 @@ image_010416.JPEG,n02123045,tabby,keep,,n02123045,1,0.987,fly,0.083,0.013
 image_010417.JPEG,n02123045,tabby,keep,,n02123045,1,0.996,teapot,0.047,0.004
 image_010418.JPEG,n02123045,tabby,keep,,n02123045,1,0.998,bullfrog,0.078,0.002
 image_010419.JPEG,n02123045,tabby,keep,,n02123045,1,0.992,Labrador retriever,0.856,0.008
-image_010420.JPEG,n02123045,tabby,drop,model_confident,n02123045,2,1.421,Egyptian cat,0.918,0.079
+image_010420.JPEG,n02123045,tabby,keep,,n02123045,2,1.421,Egyptian cat,0.918,0.079
 image_010421.JPEG,n02123045,tabby,keep,,n02123045,0,0.273,tabby,0.727,0.727
 image_010422.JPEG,n02123045,tabby,keep,,n02123045,1,0.988,dumbbell,0.089,0.012
 image_010423.JPEG,n02123045,tabby,keep,,n02123045,1,0.969,guinea pig,0.104,0.031
@@ -10533,7 +10533,7 @@ image_010531.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.947,boa constrictor,
 image_010532.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.984,fly,0.371,0.016
 image_010533.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.99,bullfrog,0.515,0.01
 image_010534.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.008,tailed frog,0.992,0.992
-image_010535.JPEG,n01644900,tailed frog,drop,model_confident,n01644900,2,1.474,goldfish,0.943,0.026
+image_010535.JPEG,n01644900,tailed frog,keep,,n01644900,2,1.474,goldfish,0.943,0.026
 image_010536.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.963,koala,0.167,0.037
 image_010537.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.529,tailed frog,0.471,0.471
 image_010538.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.34,tailed frog,0.66,0.66
@@ -10550,7 +10550,7 @@ image_010548.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.999,American lobster
 image_010549.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.99,sandal,0.236,0.01
 image_010550.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.112,tailed frog,0.888,0.888
 image_010551.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.475,tailed frog,0.525,0.525
-image_010552.JPEG,n01644900,tailed frog,drop,model_confident,n01644900,2,1.45,bullfrog,0.947,0.05
+image_010552.JPEG,n01644900,tailed frog,keep,,n01644900,2,1.45,bullfrog,0.947,0.05
 image_010553.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.871,bullfrog,0.822,0.129
 image_010554.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.931,mantis,0.473,0.069
 image_010555.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.315,tailed frog,0.685,0.685
@@ -10559,7 +10559,7 @@ image_010557.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.013,tailed frog,0.98
 image_010558.JPEG,n03089624,confectionery,keep,,n03089624,1,0.995,dragonfly,0.201,0.005
 image_010559.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.877,Arabian camel,0.141,0.123
 image_010560.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.975,bullfrog,0.487,0.025
-image_010561.JPEG,n01644900,tailed frog,drop,model_confident,n01644900,2,1.469,bullfrog,0.968,0.031
+image_010561.JPEG,n01644900,tailed frog,keep,,n01644900,2,1.469,bullfrog,0.968,0.031
 image_010562.JPEG,n07715103,cauliflower,keep,,n07715103,1,1.0,cliff,0.19,0.0
 image_010563.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.926,fly,0.319,0.074
 image_010564.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.991,tabby,0.214,0.009
@@ -10628,7 +10628,7 @@ image_010626.JPEG,n02509815,lesser panda,keep,,n02509815,1,1.0,bullfrog,0.837,0.
 image_010627.JPEG,n07615774,ice lolly,keep,,n07615774,1,0.999,bighorn,0.064,0.001
 image_010628.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.793,bullfrog,0.294,0.207
 image_010629.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.078,tailed frog,0.922,0.922
-image_010630.JPEG,n01644900,tailed frog,drop,model_confident,n01644900,2,1.444,boa constrictor,0.937,0.056
+image_010630.JPEG,n01644900,tailed frog,keep,,n01644900,2,1.444,boa constrictor,0.937,0.056
 image_010631.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.929,boa constrictor,0.086,0.071
 image_010632.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.068,tailed frog,0.932,0.932
 image_010633.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.158,tailed frog,0.842,0.842
@@ -10711,7 +10711,7 @@ image_010709.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.918,tarantula,0.18,0
 image_010710.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.935,thatch,0.151,0.065
 image_010711.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.01,tailed frog,0.99,0.99
 image_010712.JPEG,n01644900,tailed frog,keep,,n01644900,0,0.016,tailed frog,0.984,0.984
-image_010713.JPEG,n01644900,tailed frog,drop,model_confident,n01644900,2,1.478,bullfrog,0.937,0.022
+image_010713.JPEG,n01644900,tailed frog,keep,,n01644900,2,1.478,bullfrog,0.937,0.022
 image_010714.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.91,hourglass,0.149,0.09
 image_010715.JPEG,n01644900,tailed frog,drop,model_confident,n01644900,2,1.499,broom,0.94,0.001
 image_010716.JPEG,n03977966,police van,drop,model_confident,n03977966,2,1.5,tailed frog,0.987,0.0
@@ -11067,7 +11067,7 @@ image_011065.JPEG,n02843684,birdhouse,keep,,n02843684,1,1.0,water jug,0.361,0.0
 image_011066.JPEG,n04376876,syringe,keep,,n04376876,0,0.057,syringe,0.943,0.943
 image_011067.JPEG,n04376876,syringe,keep,,n04376876,1,0.986,potter's wheel,0.249,0.014
 image_011068.JPEG,n04376876,syringe,keep,,n04376876,1,0.995,sewing machine,0.619,0.005
-image_011069.JPEG,n04376876,syringe,drop,model_confident,n04376876,2,1.478,oboe,0.961,0.022
+image_011069.JPEG,n04376876,syringe,keep,,n04376876,2,1.478,oboe,0.961,0.022
 image_011070.JPEG,n04376876,syringe,keep,,n04376876,1,1.0,pill bottle,0.651,0.0
 image_011071.JPEG,n04376876,syringe,keep,,n04376876,0,0.358,syringe,0.642,0.642
 image_011072.JPEG,n04376876,syringe,keep,,n04376876,0,0.039,syringe,0.961,0.961
@@ -11613,7 +11613,7 @@ image_011611.JPEG,n01944390,snail,keep,,n01944390,1,1.0,alp,0.528,0.0
 image_011612.JPEG,n01944390,snail,keep,,n01944390,1,0.992,birdhouse,0.129,0.008
 image_011613.JPEG,n01944390,snail,keep,,n01944390,1,0.993,lampshade,0.093,0.007
 image_011614.JPEG,n01944390,snail,keep,,n01944390,1,1.0,mantis,0.795,0.0
-image_011615.JPEG,n01944390,snail,drop,model_confident,n01944390,2,1.419,slug,0.905,0.081
+image_011615.JPEG,n01944390,snail,keep,,n01944390,2,1.419,slug,0.905,0.081
 image_011616.JPEG,n02795169,barrel,keep,,n02795169,1,1.0,mushroom,0.498,0.0
 image_011617.JPEG,n01944390,snail,keep,,n01944390,0,0.005,snail,0.995,0.995
 image_011618.JPEG,n01944390,snail,keep,,n01944390,0,0.402,snail,0.598,0.598
@@ -11630,7 +11630,7 @@ image_011628.JPEG,n01944390,snail,keep,,n01944390,1,0.909,guinea pig,0.163,0.091
 image_011629.JPEG,n01944390,snail,keep,,n01944390,0,0.888,fly,0.512,0.112
 image_011630.JPEG,n01944390,snail,keep,,n01944390,1,1.0,coral reef,0.603,0.0
 image_011631.JPEG,n01944390,snail,keep,,n01944390,1,0.982,Arabian camel,0.393,0.018
-image_011632.JPEG,n01944390,snail,drop,model_confident,n01944390,2,1.473,boa constrictor,0.926,0.027
+image_011632.JPEG,n01944390,snail,keep,,n01944390,2,1.473,boa constrictor,0.926,0.027
 image_011633.JPEG,n01641577,bullfrog,keep,,n01641577,1,0.999,Labrador retriever,0.382,0.001
 image_011634.JPEG,n01944390,snail,keep,,n01944390,1,0.993,nail,0.739,0.007
 image_011635.JPEG,n01944390,snail,keep,,n01944390,0,0.012,snail,0.988,0.988
@@ -11642,7 +11642,7 @@ image_011640.JPEG,n01944390,snail,keep,,n01944390,0,0.039,snail,0.961,0.961
 image_011641.JPEG,n01944390,snail,keep,,n01944390,1,0.982,bullfrog,0.181,0.018
 image_011642.JPEG,n01944390,snail,keep,,n01944390,0,0.293,snail,0.707,0.707
 image_011643.JPEG,n02730930,apron,keep,,n02730930,1,1.0,snail,0.485,0.0
-image_011644.JPEG,n01944390,snail,drop,model_confident,n01944390,2,1.474,guinea pig,0.937,0.026
+image_011644.JPEG,n01944390,snail,keep,,n01944390,2,1.474,guinea pig,0.937,0.026
 image_011645.JPEG,n01944390,snail,keep,,n01944390,1,0.943,albatross,0.128,0.057
 image_011646.JPEG,n01944390,snail,keep,,n01944390,1,0.918,goose,0.296,0.082
 image_011647.JPEG,n02841315,binoculars,keep,,n02841315,1,0.998,lion,0.198,0.002
@@ -11833,7 +11833,7 @@ image_011831.JPEG,n01944390,snail,keep,,n01944390,1,0.995,plate,0.224,0.005
 image_011832.JPEG,n01944390,snail,keep,,n01944390,0,0.016,snail,0.984,0.984
 image_011833.JPEG,n01944390,snail,keep,,n01944390,1,0.973,cockroach,0.347,0.027
 image_011834.JPEG,n01944390,snail,keep,,n01944390,0,0.399,snail,0.601,0.601
-image_011835.JPEG,n01944390,snail,drop,model_confident,n01944390,2,1.468,mantis,0.951,0.032
+image_011835.JPEG,n01944390,snail,keep,,n01944390,2,1.468,mantis,0.951,0.032
 image_011836.JPEG,n01944390,snail,keep,,n01944390,0,0.215,snail,0.785,0.785
 image_011837.JPEG,n01944390,snail,keep,,n01944390,0,0.007,snail,0.993,0.993
 image_011838.JPEG,n01944390,snail,keep,,n01944390,0,0.489,snail,0.511,0.511
@@ -12402,7 +12402,7 @@ image_012400.JPEG,n02236044,mantis,keep,,n02236044,0,0.896,bannister,0.375,0.104
 image_012401.JPEG,n02236044,mantis,keep,,n02236044,0,0.072,mantis,0.928,0.928
 image_012402.JPEG,n02236044,mantis,keep,,n02236044,1,0.966,bullfrog,0.427,0.034
 image_012403.JPEG,n02236044,mantis,keep,,n02236044,1,0.987,suspension bridge,0.122,0.013
-image_012404.JPEG,n02236044,mantis,drop,model_confident,n02236044,2,1.446,goldfish,0.9,0.054
+image_012404.JPEG,n02236044,mantis,keep,,n02236044,2,1.446,goldfish,0.9,0.054
 image_012405.JPEG,n02236044,mantis,keep,,n02236044,0,0.057,mantis,0.943,0.943
 image_012406.JPEG,n02236044,mantis,keep,,n02236044,1,0.912,bullfrog,0.147,0.088
 image_012407.JPEG,n02236044,mantis,keep,,n02236044,0,0.188,mantis,0.812,0.812
@@ -12651,7 +12651,7 @@ image_012649.JPEG,n02236044,mantis,keep,,n02236044,0,0.003,mantis,0.997,0.997
 image_012650.JPEG,n02236044,mantis,keep,,n02236044,0,0.086,mantis,0.914,0.914
 image_012651.JPEG,n03733131,maypole,keep,,n03733131,1,1.0,organ,0.896,0.0
 image_012652.JPEG,n02909870,bucket,keep,,n02909870,1,1.0,organ,0.828,0.0
-image_012653.JPEG,n03854065,organ,drop,model_confident,n03854065,2,1.478,altar,0.973,0.022
+image_012653.JPEG,n03854065,organ,keep,,n03854065,2,1.478,altar,0.973,0.022
 image_012654.JPEG,n03854065,organ,keep,,n03854065,0,0.025,organ,0.975,0.975
 image_012655.JPEG,n03854065,organ,keep,,n03854065,1,0.998,cliff,0.125,0.002
 image_012656.JPEG,n03854065,organ,keep,,n03854065,0,0.047,organ,0.953,0.953
@@ -12732,7 +12732,7 @@ image_012730.JPEG,n03854065,organ,keep,,n03854065,0,0.226,organ,0.774,0.774
 image_012731.JPEG,n03854065,organ,keep,,n03854065,0,0.49,organ,0.51,0.51
 image_012732.JPEG,n03854065,organ,keep,,n03854065,0,0.003,organ,0.997,0.997
 image_012733.JPEG,n03854065,organ,keep,,n03854065,1,0.973,tractor,0.375,0.027
-image_012734.JPEG,n03854065,organ,drop,model_confident,n03854065,2,1.42,altar,0.916,0.08
+image_012734.JPEG,n03854065,organ,keep,,n03854065,2,1.42,altar,0.916,0.08
 image_012735.JPEG,n03854065,organ,keep,,n03854065,1,0.914,altar,0.182,0.086
 image_012736.JPEG,n03854065,organ,keep,,n03854065,1,0.916,turnstile,0.099,0.084
 image_012737.JPEG,n03796401,moving van,keep,,n03796401,1,0.998,altar,0.223,0.002
@@ -12903,7 +12903,7 @@ image_012901.JPEG,n03670208,limousine,drop,model_confident,n03670208,2,1.5,organ
 image_012902.JPEG,n03854065,organ,keep,,n03854065,0,0.171,organ,0.829,0.829
 image_012903.JPEG,n03854065,organ,keep,,n03854065,0,0.066,organ,0.934,0.934
 image_012904.JPEG,n03854065,organ,keep,,n03854065,1,0.999,barbershop,0.261,0.001
-image_012905.JPEG,n03854065,organ,drop,model_confident,n03854065,2,1.466,altar,0.934,0.034
+image_012905.JPEG,n03854065,organ,keep,,n03854065,2,1.466,altar,0.934,0.034
 image_012906.JPEG,n03854065,organ,drop,model_confident,n03854065,2,1.497,computer keyboard,0.962,0.003
 image_012907.JPEG,n03854065,organ,keep,,n03854065,0,0.078,organ,0.922,0.922
 image_012908.JPEG,n03854065,organ,keep,,n03854065,0,0.057,organ,0.943,0.943
@@ -13204,7 +13204,7 @@ image_013202.JPEG,n07747607,orange,keep,,n07747607,0,0.752,lemon,0.731,0.248
 image_013203.JPEG,n07747607,orange,keep,,n07747607,0,0.152,orange,0.848,0.848
 image_013204.JPEG,n07747607,orange,keep,,n07747607,1,0.976,banana,0.485,0.024
 image_013205.JPEG,n07747607,orange,keep,,n07747607,0,0.629,orange,0.371,0.371
-image_013206.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.425,potpie,0.917,0.075
+image_013206.JPEG,n07747607,orange,keep,,n07747607,2,1.425,potpie,0.917,0.075
 image_013207.JPEG,n07747607,orange,keep,,n07747607,0,0.715,orange,0.285,0.285
 image_013208.JPEG,n07747607,orange,keep,,n07747607,1,0.989,lemon,0.855,0.011
 image_013209.JPEG,n07747607,orange,keep,,n07747607,0,0.007,orange,0.993,0.993
@@ -13280,7 +13280,7 @@ image_013278.JPEG,n07747607,orange,keep,,n07747607,1,0.903,potpie,0.856,0.097
 image_013279.JPEG,n07747607,orange,keep,,n07747607,1,0.993,cardigan,0.846,0.007
 image_013280.JPEG,n07747607,orange,keep,,n07747607,1,0.95,goldfish,0.734,0.05
 image_013281.JPEG,n07747607,orange,keep,,n07747607,0,0.099,orange,0.901,0.901
-image_013282.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.456,lemon,0.948,0.044
+image_013282.JPEG,n07747607,orange,keep,,n07747607,2,1.456,lemon,0.948,0.044
 image_013283.JPEG,n07747607,orange,keep,,n07747607,0,0.403,orange,0.597,0.597
 image_013284.JPEG,n07747607,orange,keep,,n07747607,0,0.048,orange,0.952,0.952
 image_013285.JPEG,n07747607,orange,keep,,n07747607,0,0.009,orange,0.991,0.991
@@ -13324,7 +13324,7 @@ image_013322.JPEG,n07747607,orange,keep,,n07747607,1,0.998,potpie,0.544,0.002
 image_013323.JPEG,n02226429,grasshopper,keep,,n02226429,1,1.0,nail,0.206,0.0
 image_013324.JPEG,n07747607,orange,keep,,n07747607,0,0.011,orange,0.989,0.989
 image_013325.JPEG,n04118538,rugby ball,keep,,n04118538,1,1.0,lemon,0.501,0.0
-image_013326.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.459,lemon,0.958,0.041
+image_013326.JPEG,n07747607,orange,keep,,n07747607,2,1.459,lemon,0.958,0.041
 image_013327.JPEG,n02769748,backpack,keep,,n02769748,1,1.0,orange,0.432,0.0
 image_013328.JPEG,n07747607,orange,keep,,n07747607,0,0.012,orange,0.988,0.988
 image_013329.JPEG,n07747607,orange,keep,,n07747607,0,0.192,orange,0.808,0.808
@@ -13415,7 +13415,7 @@ image_013413.JPEG,n07747607,orange,keep,,n07747607,1,0.958,lemon,0.451,0.042
 image_013414.JPEG,n07747607,orange,keep,,n07747607,0,0.538,orange,0.462,0.462
 image_013415.JPEG,n07747607,orange,keep,,n07747607,1,0.93,espresso,0.167,0.07
 image_013416.JPEG,n07747607,orange,keep,,n07747607,0,0.092,orange,0.908,0.908
-image_013417.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.456,lemon,0.935,0.044
+image_013417.JPEG,n07747607,orange,keep,,n07747607,2,1.456,lemon,0.935,0.044
 image_013418.JPEG,n07747607,orange,keep,,n07747607,1,0.999,candle,0.248,0.001
 image_013419.JPEG,n07747607,orange,keep,,n07747607,0,0.04,orange,0.96,0.96
 image_013420.JPEG,n07747607,orange,keep,,n07747607,0,0.469,orange,0.531,0.531
@@ -13511,7 +13511,7 @@ image_013509.JPEG,n07747607,orange,drop,dup_label_conflict,n07747607,1,1.828,lem
 image_013510.JPEG,n07747607,orange,keep,,n07747607,0,0.839,lemon,0.528,0.161
 image_013511.JPEG,n07747607,orange,keep,,n07747607,0,0.002,orange,0.998,0.998
 image_013512.JPEG,n07747607,orange,keep,,n07747607,0,0.733,acorn,0.613,0.267
-image_013513.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.462,lemon,0.935,0.038
+image_013513.JPEG,n07747607,orange,keep,,n07747607,2,1.462,lemon,0.935,0.038
 image_013514.JPEG,n07747607,orange,keep,,n07747607,0,0.327,orange,0.673,0.673
 image_013515.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.486,lemon,0.968,0.014
 image_013516.JPEG,n07747607,orange,keep,,n07747607,0,0.722,lemon,0.636,0.278
@@ -13527,7 +13527,7 @@ image_013525.JPEG,n07747607,orange,keep,,n07747607,1,0.988,espresso,0.271,0.012
 image_013526.JPEG,n07747607,orange,keep,,n07747607,1,1.0,confectionery,0.891,0.0
 image_013527.JPEG,n07747607,orange,keep,,n07747607,0,0.008,orange,0.992,0.992
 image_013528.JPEG,n07747607,orange,keep,,n07747607,0,0.647,orange,0.353,0.353
-image_013529.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.456,lemon,0.928,0.044
+image_013529.JPEG,n07747607,orange,keep,,n07747607,2,1.456,lemon,0.928,0.044
 image_013530.JPEG,n07747607,orange,keep,,n07747607,1,0.91,monarch,0.317,0.09
 image_013531.JPEG,n07747607,orange,keep,,n07747607,0,0.127,orange,0.873,0.873
 image_013532.JPEG,n07747607,orange,keep,,n07747607,0,0.817,orange,0.183,0.183
@@ -13639,10 +13639,10 @@ image_013637.JPEG,n07747607,orange,keep,,n07747607,0,0.047,orange,0.953,0.953
 image_013638.JPEG,n07747607,orange,keep,,n07747607,0,0.002,orange,0.998,0.998
 image_013639.JPEG,n07747607,orange,keep,,n07747607,0,0.749,lemon,0.74,0.251
 image_013640.JPEG,n07747607,orange,keep,,n07747607,0,0.101,orange,0.899,0.899
-image_013641.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.46,lemon,0.919,0.04
+image_013641.JPEG,n07747607,orange,keep,,n07747607,2,1.46,lemon,0.919,0.04
 image_013642.JPEG,n07747607,orange,keep,,n07747607,0,0.761,lemon,0.739,0.239
 image_013643.JPEG,n07747607,orange,keep,,n07747607,0,0.841,American lobster,0.792,0.159
-image_013644.JPEG,n07747607,orange,drop,model_confident,n07747607,2,1.472,snail,0.969,0.028
+image_013644.JPEG,n07747607,orange,keep,,n07747607,2,1.472,snail,0.969,0.028
 image_013645.JPEG,n07747607,orange,keep,,n07747607,1,0.978,cauliflower,0.18,0.022
 image_013646.JPEG,n07747607,orange,keep,,n07747607,1,0.915,desk,0.212,0.085
 image_013647.JPEG,n03404251,fur coat,drop,model_confident,n03404251,2,1.5,orange,0.995,0.0
@@ -13758,7 +13758,7 @@ image_013756.JPEG,n04417672,thatch,keep,,n04417672,0,0.043,thatch,0.957,0.957
 image_013757.JPEG,n04417672,thatch,keep,,n04417672,0,0.226,thatch,0.774,0.774
 image_013758.JPEG,n04417672,thatch,keep,,n04417672,0,0.025,thatch,0.975,0.975
 image_013759.JPEG,n04417672,thatch,keep,,n04417672,0,0.108,thatch,0.892,0.892
-image_013760.JPEG,n04417672,thatch,drop,model_confident,n04417672,2,1.48,birdhouse,0.96,0.02
+image_013760.JPEG,n04417672,thatch,keep,,n04417672,2,1.48,birdhouse,0.96,0.02
 image_013761.JPEG,n04417672,thatch,keep,,n04417672,0,0.351,thatch,0.649,0.649
 image_013762.JPEG,n04417672,thatch,keep,,n04417672,1,0.982,gazelle,0.114,0.018
 image_013763.JPEG,n04417672,thatch,keep,,n04417672,1,0.988,cliff,0.747,0.012
@@ -13863,7 +13863,7 @@ image_013861.JPEG,n02802426,basketball,keep,,n02802426,1,0.999,brain coral,0.276
 image_013862.JPEG,n04417672,thatch,keep,,n04417672,0,0.001,thatch,0.999,0.999
 image_013863.JPEG,n04417672,thatch,keep,,n04417672,1,0.9,triumphal arch,0.304,0.1
 image_013864.JPEG,n04417672,thatch,keep,,n04417672,0,0.065,thatch,0.935,0.935
-image_013865.JPEG,n04417672,thatch,drop,model_confident,n04417672,2,1.435,birdhouse,0.903,0.065
+image_013865.JPEG,n04417672,thatch,keep,,n04417672,2,1.435,birdhouse,0.903,0.065
 image_013866.JPEG,n04417672,thatch,keep,,n04417672,0,0.892,nail,0.689,0.108
 image_013867.JPEG,n04417672,thatch,keep,,n04417672,0,0.78,cliff,0.285,0.22
 image_013868.JPEG,n04417672,thatch,keep,,n04417672,0,0.115,thatch,0.885,0.885
@@ -13942,7 +13942,7 @@ image_013940.JPEG,n04417672,thatch,keep,,n04417672,0,0.31,thatch,0.69,0.69
 image_013941.JPEG,n04417672,thatch,keep,,n04417672,0,0.006,thatch,0.994,0.994
 image_013942.JPEG,n04417672,thatch,keep,,n04417672,0,0.205,thatch,0.795,0.795
 image_013943.JPEG,n04417672,thatch,keep,,n04417672,1,0.909,dam,0.131,0.091
-image_013944.JPEG,n04417672,thatch,drop,model_confident,n04417672,2,1.474,barn,0.93,0.026
+image_013944.JPEG,n04417672,thatch,keep,,n04417672,2,1.474,barn,0.93,0.026
 image_013945.JPEG,n04417672,thatch,keep,,n04417672,0,0.712,lakeside,0.293,0.288
 image_013946.JPEG,n04417672,thatch,keep,,n04417672,1,0.901,cliff,0.265,0.099
 image_013947.JPEG,n04149813,scoreboard,keep,,n04149813,1,1.0,thatch,0.295,0.0
@@ -15219,7 +15219,7 @@ image_015217.JPEG,n03584254,iPod,keep,,n03584254,0,0.857,lampshade,0.338,0.143
 image_015218.JPEG,n03584254,iPod,keep,,n03584254,1,0.999,syringe,0.658,0.001
 image_015219.JPEG,n02321529,sea cucumber,keep,,n02321529,1,0.999,bucket,0.37,0.001
 image_015220.JPEG,n03584254,iPod,keep,,n03584254,0,0.109,iPod,0.891,0.891
-image_015221.JPEG,n03584254,iPod,drop,model_confident,n03584254,2,1.465,teapot,0.916,0.035
+image_015221.JPEG,n03584254,iPod,keep,,n03584254,2,1.465,teapot,0.916,0.035
 image_015222.JPEG,n03584254,iPod,keep,,n03584254,0,0.728,nail,0.292,0.272
 image_015223.JPEG,n03584254,iPod,keep,,n03584254,1,0.983,trilobite,0.431,0.017
 image_015224.JPEG,n03584254,iPod,keep,,n03584254,0,0.606,computer keyboard,0.503,0.394
@@ -15553,7 +15553,7 @@ image_015551.JPEG,n01742172,boa constrictor,keep,,n01742172,1,0.946,sea cucumber
 image_015552.JPEG,n01742172,boa constrictor,keep,,n01742172,1,0.974,cauliflower,0.568,0.026
 image_015553.JPEG,n01742172,boa constrictor,keep,,n01742172,0,0.869,pretzel,0.282,0.131
 image_015554.JPEG,n01742172,boa constrictor,keep,,n01742172,1,0.998,fur coat,0.405,0.002
-image_015555.JPEG,n01742172,boa constrictor,drop,model_confident,n01742172,2,1.456,tailed frog,0.93,0.044
+image_015555.JPEG,n01742172,boa constrictor,keep,,n01742172,2,1.456,tailed frog,0.93,0.044
 image_015556.JPEG,n01742172,boa constrictor,keep,,n01742172,1,0.977,military uniform,0.233,0.023
 image_015557.JPEG,n01742172,boa constrictor,keep,,n01742172,0,0.01,boa constrictor,0.99,0.99
 image_015558.JPEG,n09193705,alp,keep,,n09193705,1,1.0,boa constrictor,0.635,0.0
@@ -15584,7 +15584,7 @@ image_015582.JPEG,n01742172,boa constrictor,keep,,n01742172,0,0.152,boa constric
 image_015583.JPEG,n01742172,boa constrictor,keep,,n01742172,1,0.998,tailed frog,0.217,0.002
 image_015584.JPEG,n01742172,boa constrictor,keep,,n01742172,1,0.908,dragonfly,0.178,0.092
 image_015585.JPEG,n07768694,pomegranate,keep,,n07768694,1,1.0,sea cucumber,0.111,0.0
-image_015586.JPEG,n01742172,boa constrictor,drop,model_confident,n01742172,2,1.445,sandal,0.941,0.055
+image_015586.JPEG,n01742172,boa constrictor,keep,,n01742172,2,1.445,sandal,0.941,0.055
 image_015587.JPEG,n03976657,pole,keep,,n03976657,1,1.0,sunglasses,0.829,0.0
 image_015588.JPEG,n07720875,bell pepper,keep,,n07720875,1,1.0,tailed frog,0.466,0.0
 image_015589.JPEG,n01742172,boa constrictor,keep,,n01742172,0,0.005,boa constrictor,0.995,0.995
@@ -16297,7 +16297,7 @@ image_016295.JPEG,n04023962,punching bag,keep,,n04023962,1,1.0,alp,0.552,0.0
 image_016296.JPEG,n09193705,alp,keep,,n09193705,1,0.976,cliff,0.551,0.024
 image_016297.JPEG,n09193705,alp,keep,,n09193705,1,0.964,seashore,0.841,0.036
 image_016298.JPEG,n09193705,alp,keep,,n09193705,0,0.736,viaduct,0.466,0.264
-image_016299.JPEG,n09193705,alp,drop,model_confident,n09193705,2,1.473,cliff,0.925,0.027
+image_016299.JPEG,n09193705,alp,keep,,n09193705,2,1.473,cliff,0.925,0.027
 image_016300.JPEG,n09193705,alp,keep,,n09193705,0,0.476,alp,0.524,0.524
 image_016301.JPEG,n09193705,alp,keep,,n09193705,1,0.998,sports car,0.277,0.002
 image_016302.JPEG,n09193705,alp,keep,,n09193705,1,0.999,moving van,0.104,0.001
@@ -16452,9 +16452,9 @@ image_016450.JPEG,n09193705,alp,keep,,n09193705,0,0.094,alp,0.906,0.906
 image_016451.JPEG,n09193705,alp,keep,,n09193705,0,0.375,alp,0.625,0.625
 image_016452.JPEG,n09193705,alp,keep,,n09193705,0,0.297,alp,0.703,0.703
 image_016453.JPEG,n09193705,alp,keep,,n09193705,0,0.357,alp,0.643,0.643
-image_016454.JPEG,n09193705,alp,drop,model_confident,n09193705,2,1.448,cannon,0.909,0.052
+image_016454.JPEG,n09193705,alp,keep,,n09193705,2,1.448,cannon,0.909,0.052
 image_016455.JPEG,n03179701,desk,keep,,n03179701,1,0.999,lakeside,0.464,0.001
-image_016456.JPEG,n09193705,alp,drop,model_confident,n09193705,2,1.479,coral reef,0.945,0.021
+image_016456.JPEG,n09193705,alp,keep,,n09193705,2,1.479,coral reef,0.945,0.021
 image_016457.JPEG,n09193705,alp,keep,,n09193705,0,0.7,alp,0.3,0.3
 image_016458.JPEG,n09193705,alp,keep,,n09193705,0,0.131,alp,0.869,0.869
 image_016459.JPEG,n09193705,alp,keep,,n09193705,1,0.967,scorpion,0.149,0.033
@@ -16642,7 +16642,7 @@ image_016640.JPEG,n02190166,fly,keep,,n02190166,0,0.453,fly,0.547,0.547
 image_016641.JPEG,n02190166,fly,keep,,n02190166,0,0.0,fly,1.0,1.0
 image_016642.JPEG,n03649909,lawn mower,drop,model_confident,n03649909,2,1.5,fly,0.991,0.0
 image_016643.JPEG,n02948072,candle,keep,,n02948072,1,0.998,orangutan,0.167,0.002
-image_016644.JPEG,n02190166,fly,drop,model_confident,n02190166,2,1.42,cockroach,0.91,0.08
+image_016644.JPEG,n02190166,fly,keep,,n02190166,2,1.42,cockroach,0.91,0.08
 image_016645.JPEG,n02190166,fly,keep,,n02190166,0,0.469,fly,0.531,0.531
 image_016646.JPEG,n02190166,fly,keep,,n02190166,0,0.071,fly,0.929,0.929
 image_016647.JPEG,n02190166,fly,keep,,n02190166,1,0.954,sulphur butterfly,0.315,0.046
@@ -16671,7 +16671,7 @@ image_016669.JPEG,n02190166,fly,keep,,n02190166,0,0.17,fly,0.83,0.83
 image_016670.JPEG,n02190166,fly,keep,,n02190166,1,0.998,pizza,0.076,0.002
 image_016671.JPEG,n02190166,fly,keep,,n02190166,0,0.803,fly,0.197,0.197
 image_016672.JPEG,n02190166,fly,keep,,n02190166,0,0.262,fly,0.738,0.738
-image_016673.JPEG,n02190166,fly,drop,model_confident,n02190166,2,1.459,bee,0.933,0.041
+image_016673.JPEG,n02190166,fly,keep,,n02190166,2,1.459,bee,0.933,0.041
 image_016674.JPEG,n02190166,fly,keep,,n02190166,1,0.994,koala,0.381,0.006
 image_016675.JPEG,n02190166,fly,keep,,n02190166,0,0.81,fly,0.19,0.19
 image_016676.JPEG,n02190166,fly,keep,,n02190166,1,0.999,mantis,0.662,0.001
@@ -16755,7 +16755,7 @@ image_016753.JPEG,n09193705,alp,keep,,n09193705,1,0.992,cannon,0.231,0.008
 image_016754.JPEG,n02190166,fly,keep,,n02190166,0,0.003,fly,0.997,0.997
 image_016755.JPEG,n02190166,fly,keep,,n02190166,0,0.069,fly,0.931,0.931
 image_016756.JPEG,n02190166,fly,keep,,n02190166,1,0.959,monarch,0.162,0.041
-image_016757.JPEG,n02190166,fly,drop,model_confident,n02190166,2,1.445,bee,0.945,0.055
+image_016757.JPEG,n02190166,fly,keep,,n02190166,2,1.445,bee,0.945,0.055
 image_016758.JPEG,n02190166,fly,keep,,n02190166,0,0.746,fly,0.254,0.254
 image_016759.JPEG,n02190166,fly,keep,,n02190166,0,0.0,fly,1.0,1.0
 image_016760.JPEG,n02190166,fly,keep,,n02190166,1,0.957,bullfrog,0.88,0.043
@@ -16863,11 +16863,11 @@ image_016861.JPEG,n02190166,fly,keep,,n02190166,0,0.341,fly,0.659,0.659
 image_016862.JPEG,n02190166,fly,keep,,n02190166,0,0.817,cockroach,0.572,0.183
 image_016863.JPEG,n02927161,butcher shop,keep,,n02927161,1,1.0,fly,0.899,0.0
 image_016864.JPEG,n02190166,fly,keep,,n02190166,0,0.795,cockroach,0.684,0.205
-image_016865.JPEG,n02190166,fly,drop,model_confident,n02190166,2,1.47,bee,0.96,0.03
+image_016865.JPEG,n02190166,fly,keep,,n02190166,2,1.47,bee,0.96,0.03
 image_016866.JPEG,n02190166,fly,keep,,n02190166,0,0.777,fly,0.223,0.223
 image_016867.JPEG,n02190166,fly,keep,,n02190166,0,0.68,fly,0.32,0.32
 image_016868.JPEG,n02190166,fly,keep,,n02190166,0,0.077,fly,0.923,0.923
-image_016869.JPEG,n02190166,fly,drop,model_confident,n02190166,2,1.428,bee,0.928,0.072
+image_016869.JPEG,n02190166,fly,keep,,n02190166,2,1.428,bee,0.928,0.072
 image_016870.JPEG,n02190166,fly,keep,,n02190166,0,0.575,fly,0.425,0.425
 image_016871.JPEG,n02190166,fly,keep,,n02190166,1,0.996,mantis,0.859,0.004
 image_016872.JPEG,n02190166,fly,keep,,n02190166,1,0.971,dragonfly,0.241,0.029
@@ -16981,7 +16981,7 @@ image_016979.JPEG,n02190166,fly,keep,,n02190166,0,0.022,fly,0.978,0.978
 image_016980.JPEG,n07734744,mushroom,keep,,n07734744,1,1.0,cockroach,0.287,0.0
 image_016981.JPEG,n02190166,fly,keep,,n02190166,0,0.215,fly,0.785,0.785
 image_016982.JPEG,n02190166,fly,keep,,n02190166,0,0.83,dining table,0.203,0.17
-image_016983.JPEG,n02190166,fly,drop,model_confident,n02190166,2,1.423,dragonfly,0.901,0.077
+image_016983.JPEG,n02190166,fly,keep,,n02190166,2,1.423,dragonfly,0.901,0.077
 image_016984.JPEG,n02190166,fly,keep,,n02190166,0,0.762,fly,0.238,0.238
 image_016985.JPEG,n02190166,fly,keep,,n02190166,0,0.157,fly,0.843,0.843
 image_016986.JPEG,n02190166,fly,keep,,n02190166,0,0.005,fly,0.995,0.995
@@ -17474,7 +17474,7 @@ image_017472.JPEG,n03804744,nail,keep,,n03804744,0,0.313,nail,0.687,0.687
 image_017473.JPEG,n03804744,nail,keep,,n03804744,0,0.821,trilobite,0.241,0.179
 image_017474.JPEG,n03804744,nail,keep,,n03804744,0,0.143,nail,0.857,0.857
 image_017475.JPEG,n03804744,nail,keep,,n03804744,0,0.529,nail,0.471,0.471
-image_017476.JPEG,n03804744,nail,drop,model_confident,n03804744,2,1.459,syringe,0.936,0.041
+image_017476.JPEG,n03804744,nail,keep,,n03804744,2,1.459,syringe,0.936,0.041
 image_017477.JPEG,n03804744,nail,keep,,n03804744,0,0.579,nail,0.421,0.421
 image_017478.JPEG,n02124075,Egyptian cat,drop,model_confident,n02124075,2,1.5,nail,0.999,0.0
 image_017479.JPEG,n03804744,nail,keep,,n03804744,0,0.8,syringe,0.445,0.2
@@ -17562,7 +17562,7 @@ image_017560.JPEG,n03804744,nail,keep,,n03804744,0,0.47,nail,0.53,0.53
 image_017561.JPEG,n03804744,nail,keep,,n03804744,0,0.6,nail,0.4,0.4
 image_017562.JPEG,n03126707,crane,keep,,n03126707,1,0.997,mantis,0.708,0.003
 image_017563.JPEG,n01882714,koala,keep,,n01882714,1,1.0,nail,0.263,0.0
-image_017564.JPEG,n03804744,nail,drop,model_confident,n03804744,2,1.458,syringe,0.938,0.042
+image_017564.JPEG,n03804744,nail,keep,,n03804744,2,1.458,syringe,0.938,0.042
 image_017565.JPEG,n03804744,nail,drop,model_confident,n03804744,2,1.499,mantis,0.977,0.001
 image_017566.JPEG,n03804744,nail,keep,,n03804744,1,0.983,ladybug,0.265,0.017
 image_017567.JPEG,n03804744,nail,keep,,n03804744,0,0.696,broom,0.658,0.304
@@ -18437,7 +18437,7 @@ image_018435.JPEG,n02165456,ladybug,keep,,n02165456,0,0.002,ladybug,0.998,0.998
 image_018436.JPEG,n02165456,ladybug,keep,,n02165456,1,0.999,sulphur butterfly,0.519,0.001
 image_018437.JPEG,n02165456,ladybug,keep,,n02165456,0,0.346,ladybug,0.654,0.654
 image_018438.JPEG,n02165456,ladybug,keep,,n02165456,0,0.191,ladybug,0.809,0.809
-image_018439.JPEG,n02165456,ladybug,drop,model_confident,n02165456,2,1.431,fly,0.902,0.069
+image_018439.JPEG,n02165456,ladybug,keep,,n02165456,2,1.431,fly,0.902,0.069
 image_018440.JPEG,n02165456,ladybug,keep,,n02165456,0,0.882,orange,0.701,0.118
 image_018441.JPEG,n02165456,ladybug,keep,,n02165456,0,0.774,pomegranate,0.304,0.226
 image_018442.JPEG,n02165456,ladybug,drop,model_confident,n02165456,2,1.497,bee,0.983,0.003
@@ -18693,7 +18693,7 @@ image_018691.JPEG,n02165456,ladybug,keep,,n02165456,0,0.017,ladybug,0.983,0.983
 image_018692.JPEG,n02165456,ladybug,keep,,n02165456,0,0.204,ladybug,0.796,0.796
 image_018693.JPEG,n02165456,ladybug,keep,,n02165456,0,0.075,ladybug,0.925,0.925
 image_018694.JPEG,n02165456,ladybug,keep,,n02165456,0,0.17,ladybug,0.83,0.83
-image_018695.JPEG,n02165456,ladybug,drop,model_confident,n02165456,2,1.445,fly,0.94,0.055
+image_018695.JPEG,n02165456,ladybug,keep,,n02165456,2,1.445,fly,0.94,0.055
 image_018696.JPEG,n02165456,ladybug,keep,,n02165456,0,0.314,ladybug,0.686,0.686
 image_018697.JPEG,n02165456,ladybug,keep,,n02165456,0,0.23,ladybug,0.77,0.77
 image_018698.JPEG,n02165456,ladybug,keep,,n02165456,0,0.806,fly,0.196,0.194
@@ -18783,7 +18783,7 @@ image_018781.JPEG,n04285008,sports car,keep,,n04285008,1,0.999,alp,0.329,0.001
 image_018782.JPEG,n04285008,sports car,keep,,n04285008,0,0.098,sports car,0.902,0.902
 image_018783.JPEG,n04285008,sports car,keep,,n04285008,0,0.58,sports car,0.42,0.42
 image_018784.JPEG,n04285008,sports car,keep,,n04285008,0,0.764,police van,0.606,0.236
-image_018785.JPEG,n04285008,sports car,drop,model_confident,n04285008,2,1.48,school bus,0.919,0.02
+image_018785.JPEG,n04285008,sports car,keep,,n04285008,2,1.48,school bus,0.919,0.02
 image_018786.JPEG,n04285008,sports car,keep,,n04285008,0,0.013,sports car,0.987,0.987
 image_018787.JPEG,n04285008,sports car,keep,,n04285008,0,0.521,sports car,0.479,0.479
 image_018788.JPEG,n04285008,sports car,keep,,n04285008,0,0.297,sports car,0.703,0.703
@@ -18871,7 +18871,7 @@ image_018869.JPEG,n04285008,sports car,keep,,n04285008,1,0.995,scoreboard,0.192,
 image_018870.JPEG,n03937543,pill bottle,keep,,n03937543,1,0.992,sports car,0.73,0.008
 image_018871.JPEG,n04285008,sports car,keep,,n04285008,1,0.975,scoreboard,0.207,0.025
 image_018872.JPEG,n04285008,sports car,keep,,n04285008,0,0.017,sports car,0.983,0.983
-image_018873.JPEG,n04285008,sports car,drop,model_confident,n04285008,2,1.444,convertible,0.904,0.056
+image_018873.JPEG,n04285008,sports car,keep,,n04285008,2,1.444,convertible,0.904,0.056
 image_018874.JPEG,n04285008,sports car,keep,,n04285008,0,0.015,sports car,0.985,0.985
 image_018875.JPEG,n04285008,sports car,keep,,n04285008,1,0.954,police van,0.516,0.046
 image_018876.JPEG,n04285008,sports car,keep,,n04285008,0,0.204,sports car,0.796,0.796
@@ -19903,7 +19903,7 @@ image_019901.JPEG,n02699494,altar,keep,,n02699494,1,0.975,organ,0.268,0.025
 image_019902.JPEG,n02699494,altar,keep,,n02699494,0,0.737,organ,0.547,0.263
 image_019903.JPEG,n02699494,altar,keep,,n02699494,0,0.873,barn,0.212,0.127
 image_019904.JPEG,n02699494,altar,keep,,n02699494,0,0.1,altar,0.9,0.9
-image_019905.JPEG,n02699494,altar,drop,model_confident,n02699494,2,1.454,dining table,0.907,0.046
+image_019905.JPEG,n02699494,altar,keep,,n02699494,2,1.454,dining table,0.907,0.046
 image_019906.JPEG,n02699494,altar,keep,,n02699494,1,0.995,broom,0.396,0.005
 image_019907.JPEG,n02699494,altar,keep,,n02699494,1,1.0,moving van,0.674,0.0
 image_019908.JPEG,n02699494,altar,keep,,n02699494,1,0.985,teddy,0.183,0.015
@@ -20099,7 +20099,7 @@ image_020097.JPEG,n02699494,altar,keep,,n02699494,0,0.028,altar,0.972,0.972
 image_020098.JPEG,n02699494,altar,keep,,n02699494,0,0.624,altar,0.376,0.376
 image_020099.JPEG,n02699494,altar,keep,,n02699494,0,0.846,volleyball,0.343,0.154
 image_020100.JPEG,n02699494,altar,keep,,n02699494,0,0.48,altar,0.52,0.52
-image_020101.JPEG,n02699494,altar,drop,model_confident,n02699494,2,1.474,organ,0.932,0.026
+image_020101.JPEG,n02699494,altar,keep,,n02699494,2,1.474,organ,0.932,0.026
 image_020102.JPEG,n02699494,altar,keep,,n02699494,0,0.897,butcher shop,0.774,0.103
 image_020103.JPEG,n02699494,altar,keep,,n02699494,0,0.118,altar,0.882,0.882
 image_020104.JPEG,n02699494,altar,keep,,n02699494,1,0.996,barbershop,0.18,0.004
@@ -20169,7 +20169,7 @@ image_020167.JPEG,n02699494,altar,keep,,n02699494,0,0.707,altar,0.293,0.293
 image_020168.JPEG,n04540053,volleyball,drop,model_confident,n04540053,2,1.499,altar,0.935,0.001
 image_020169.JPEG,n02699494,altar,keep,,n02699494,0,0.058,altar,0.942,0.942
 image_020170.JPEG,n02999410,chain,keep,,n02999410,1,0.999,moving van,0.363,0.001
-image_020171.JPEG,n02699494,altar,drop,model_confident,n02699494,2,1.453,organ,0.941,0.047
+image_020171.JPEG,n02699494,altar,keep,,n02699494,2,1.453,organ,0.941,0.047
 image_020172.JPEG,n02699494,altar,keep,,n02699494,1,0.975,organ,0.197,0.025
 image_020173.JPEG,n02699494,altar,keep,,n02699494,0,0.005,altar,0.995,0.995
 image_020174.JPEG,n02699494,altar,keep,,n02699494,1,0.969,organ,0.333,0.031
@@ -20293,7 +20293,7 @@ image_020291.JPEG,n04067472,reel,keep,,n04067472,1,0.987,altar,0.754,0.013
 image_020292.JPEG,n02699494,altar,keep,,n02699494,1,0.942,turnstile,0.17,0.058
 image_020293.JPEG,n02699494,altar,keep,,n02699494,0,0.018,altar,0.982,0.982
 image_020294.JPEG,n02699494,altar,keep,,n02699494,0,0.169,altar,0.831,0.831
-image_020295.JPEG,n02699494,altar,drop,model_confident,n02699494,2,1.45,organ,0.9,0.05
+image_020295.JPEG,n02699494,altar,keep,,n02699494,2,1.45,organ,0.9,0.05
 image_020296.JPEG,n04067472,reel,keep,,n04067472,1,0.996,altar,0.635,0.004
 image_020297.JPEG,n02699494,altar,keep,,n02699494,0,0.132,altar,0.868,0.868
 image_020298.JPEG,n02699494,altar,keep,,n02699494,0,0.026,altar,0.974,0.974
@@ -20372,7 +20372,7 @@ image_020370.JPEG,n09246464,cliff,keep,,n09246464,1,0.997,espresso,0.078,0.003
 image_020371.JPEG,n09246464,cliff,keep,,n09246464,1,0.989,coral reef,0.624,0.011
 image_020372.JPEG,n09246464,cliff,keep,,n09246464,0,0.217,cliff,0.783,0.783
 image_020373.JPEG,n09246464,cliff,keep,,n09246464,1,0.999,viaduct,0.205,0.001
-image_020374.JPEG,n09246464,cliff,drop,model_confident,n09246464,2,1.463,alp,0.91,0.037
+image_020374.JPEG,n09246464,cliff,keep,,n09246464,2,1.463,alp,0.91,0.037
 image_020375.JPEG,n09246464,cliff,keep,,n09246464,0,0.81,thatch,0.21,0.19
 image_020376.JPEG,n09246464,cliff,keep,,n09246464,0,0.151,cliff,0.849,0.849
 image_020377.JPEG,n09246464,cliff,keep,,n09246464,0,0.06,cliff,0.94,0.94
@@ -20432,7 +20432,7 @@ image_020430.JPEG,n09246464,cliff,keep,,n09246464,0,0.373,cliff,0.627,0.627
 image_020431.JPEG,n09246464,cliff,keep,,n09246464,1,0.988,espresso,0.234,0.012
 image_020432.JPEG,n09246464,cliff,keep,,n09246464,1,0.974,cougar,0.173,0.026
 image_020433.JPEG,n09246464,cliff,keep,,n09246464,0,0.477,cliff,0.523,0.523
-image_020434.JPEG,n09246464,cliff,drop,model_confident,n09246464,2,1.466,alp,0.916,0.034
+image_020434.JPEG,n09246464,cliff,keep,,n09246464,2,1.466,alp,0.916,0.034
 image_020435.JPEG,n09246464,cliff,keep,,n09246464,0,0.862,barn,0.307,0.138
 image_020436.JPEG,n09246464,cliff,keep,,n09246464,1,0.904,lifeboat,0.47,0.096
 image_020437.JPEG,n09246464,cliff,keep,,n09246464,0,0.273,cliff,0.727,0.727
@@ -21019,7 +21019,7 @@ image_021017.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.977,refrigerator,0.
 image_021018.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.834,tabby,0.818,0.166
 image_021019.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.964,sock,0.09,0.036
 image_021020.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.298,Egyptian cat,0.702,0.702
-image_021021.JPEG,n02124075,Egyptian cat,drop,model_confident,n02124075,2,1.408,tabby,0.908,0.092
+image_021021.JPEG,n02124075,Egyptian cat,keep,,n02124075,2,1.408,tabby,0.908,0.092
 image_021022.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.93,tabby,0.079,0.07
 image_021023.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.969,tabby,0.441,0.031
 image_021024.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.117,Egyptian cat,0.883,0.883
@@ -21143,7 +21143,7 @@ image_021141.JPEG,n04179913,sewing machine,keep,,n04179913,1,1.0,Egyptian cat,0.
 image_021142.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.661,tabby,0.644,0.339
 image_021143.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.145,Egyptian cat,0.855,0.855
 image_021144.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.997,cardigan,0.226,0.003
-image_021145.JPEG,n02124075,Egyptian cat,drop,model_confident,n02124075,2,1.424,tabby,0.915,0.076
+image_021145.JPEG,n02124075,Egyptian cat,keep,,n02124075,2,1.424,tabby,0.915,0.076
 image_021146.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.999,potpie,0.309,0.001
 image_021147.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.026,Egyptian cat,0.974,0.974
 image_021148.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,1.0,sunglasses,0.655,0.0
@@ -21209,11 +21209,11 @@ image_021207.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.965,bathtub,0.1,0.0
 image_021208.JPEG,n03393912,freight car,keep,,n03393912,1,1.0,Egyptian cat,0.677,0.0
 image_021209.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.675,tabby,0.624,0.325
 image_021210.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.926,Persian cat,0.152,0.074
-image_021211.JPEG,n02124075,Egyptian cat,drop,model_confident,n02124075,2,1.431,tabby,0.912,0.069
+image_021211.JPEG,n02124075,Egyptian cat,keep,,n02124075,2,1.431,tabby,0.912,0.069
 image_021212.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.717,tabby,0.632,0.283
 image_021213.JPEG,n02124075,Egyptian cat,keep,,n02124075,1,0.989,Christmas stocking,0.071,0.011
 image_021214.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.865,cougar,0.629,0.135
-image_021215.JPEG,n02124075,Egyptian cat,drop,model_confident,n02124075,2,1.478,tabby,0.94,0.022
+image_021215.JPEG,n02124075,Egyptian cat,keep,,n02124075,2,1.478,tabby,0.94,0.022
 image_021216.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.795,Egyptian cat,0.205,0.205
 image_021217.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.062,Egyptian cat,0.938,0.938
 image_021218.JPEG,n02124075,Egyptian cat,keep,,n02124075,0,0.7,Egyptian cat,0.3,0.3
@@ -21948,14 +21948,14 @@ image_021946.JPEG,n04560804,water jug,keep,,n04560804,0,0.01,water jug,0.99,0.99
 image_021947.JPEG,n04560804,water jug,keep,,n04560804,1,0.95,pop bottle,0.211,0.05
 image_021948.JPEG,n03670208,limousine,keep,,n03670208,1,1.0,cliff,0.354,0.0
 image_021949.JPEG,n04560804,water jug,keep,,n04560804,0,0.463,water jug,0.537,0.537
-image_021950.JPEG,n04560804,water jug,drop,model_confident,n04560804,2,1.425,teapot,0.921,0.075
+image_021950.JPEG,n04560804,water jug,keep,,n04560804,2,1.425,teapot,0.921,0.075
 image_021951.JPEG,n04560804,water jug,keep,,n04560804,0,0.005,water jug,0.995,0.995
 image_021952.JPEG,n04560804,water jug,keep,,n04560804,0,0.531,water jug,0.469,0.469
 image_021953.JPEG,n04560804,water jug,keep,,n04560804,1,0.975,cougar,0.284,0.025
 image_021954.JPEG,n04560804,water jug,keep,,n04560804,1,0.975,bucket,0.297,0.025
 image_021955.JPEG,n04560804,water jug,keep,,n04560804,1,0.997,sandal,0.106,0.003
 image_021956.JPEG,n04560804,water jug,keep,,n04560804,1,0.987,hourglass,0.635,0.013
-image_021957.JPEG,n04560804,water jug,drop,model_confident,n04560804,2,1.464,jinrikisha,0.959,0.036
+image_021957.JPEG,n04560804,water jug,keep,,n04560804,2,1.464,jinrikisha,0.959,0.036
 image_021958.JPEG,n04560804,water jug,keep,,n04560804,0,0.014,water jug,0.986,0.986
 image_021959.JPEG,n04560804,water jug,keep,,n04560804,1,0.994,volleyball,0.245,0.006
 image_021960.JPEG,n04560804,water jug,keep,,n04560804,1,0.992,pill bottle,0.19,0.008
@@ -22120,7 +22120,7 @@ image_022118.JPEG,n04540053,volleyball,keep,,n04540053,0,0.046,volleyball,0.954,
 image_022119.JPEG,n04540053,volleyball,keep,,n04540053,0,0.312,volleyball,0.688,0.688
 image_022120.JPEG,n04540053,volleyball,keep,,n04540053,0,0.097,volleyball,0.903,0.903
 image_022121.JPEG,n04540053,volleyball,keep,,n04540053,1,0.967,tractor,0.463,0.033
-image_022122.JPEG,n04540053,volleyball,drop,model_confident,n04540053,2,1.473,crane,0.923,0.027
+image_022122.JPEG,n04540053,volleyball,keep,,n04540053,2,1.473,crane,0.923,0.027
 image_022123.JPEG,n04540053,volleyball,keep,,n04540053,0,0.009,volleyball,0.991,0.991
 image_022124.JPEG,n04540053,volleyball,keep,,n04540053,0,0.838,crane,0.228,0.162
 image_022125.JPEG,n03617480,kimono,keep,,n03617480,1,0.998,volleyball,0.706,0.002
@@ -22206,7 +22206,7 @@ image_022204.JPEG,n04540053,volleyball,keep,,n04540053,0,0.22,volleyball,0.78,0.
 image_022205.JPEG,n04540053,volleyball,keep,,n04540053,1,0.999,mantis,0.895,0.001
 image_022206.JPEG,n04540053,volleyball,keep,,n04540053,0,0.774,volleyball,0.226,0.226
 image_022207.JPEG,n04540053,volleyball,keep,,n04540053,0,0.888,basketball,0.141,0.112
-image_022208.JPEG,n04540053,volleyball,drop,model_confident,n04540053,2,1.464,oboe,0.937,0.036
+image_022208.JPEG,n04540053,volleyball,keep,,n04540053,2,1.464,oboe,0.937,0.036
 image_022209.JPEG,n04540053,volleyball,keep,,n04540053,0,0.007,volleyball,0.993,0.993
 image_022210.JPEG,n04540053,volleyball,keep,,n04540053,1,0.999,jellyfish,0.299,0.001
 image_022211.JPEG,n04540053,volleyball,keep,,n04540053,0,0.004,volleyball,0.996,0.996
@@ -22658,11 +22658,11 @@ image_022656.JPEG,n06596364,comic book,keep,,n06596364,1,1.0,academic gown,0.89,
 image_022657.JPEG,n02669723,academic gown,keep,,n02669723,1,0.998,rugby ball,0.599,0.002
 image_022658.JPEG,n02669723,academic gown,keep,,n02669723,0,0.266,academic gown,0.734,0.734
 image_022659.JPEG,n03355925,flagpole,drop,model_confident,n03355925,2,1.499,academic gown,0.997,0.001
-image_022660.JPEG,n02669723,academic gown,drop,model_confident,n02669723,2,1.475,backpack,0.934,0.025
+image_022660.JPEG,n02669723,academic gown,keep,,n02669723,2,1.475,backpack,0.934,0.025
 image_022661.JPEG,n02669723,academic gown,keep,,n02669723,0,0.89,fur coat,0.165,0.11
 image_022662.JPEG,n02669723,academic gown,keep,,n02669723,0,0.049,academic gown,0.951,0.951
 image_022663.JPEG,n02669723,academic gown,keep,,n02669723,1,0.993,freight car,0.601,0.007
-image_022664.JPEG,n02669723,academic gown,drop,model_confident,n02669723,2,1.475,iPod,0.927,0.025
+image_022664.JPEG,n02669723,academic gown,keep,,n02669723,2,1.475,iPod,0.927,0.025
 image_022665.JPEG,n02669723,academic gown,keep,,n02669723,0,0.796,neck brace,0.229,0.204
 image_022666.JPEG,n02669723,academic gown,keep,,n02669723,0,0.631,academic gown,0.369,0.369
 image_022667.JPEG,n02669723,academic gown,keep,,n02669723,0,0.036,academic gown,0.964,0.964
@@ -23339,7 +23339,7 @@ image_023337.JPEG,n01784675,centipede,keep,,n01784675,0,0.128,centipede,0.872,0.
 image_023338.JPEG,n01784675,centipede,keep,,n01784675,0,0.733,American lobster,0.382,0.267
 image_023339.JPEG,n01784675,centipede,keep,,n01784675,0,0.266,centipede,0.734,0.734
 image_023340.JPEG,n01784675,centipede,keep,,n01784675,0,0.038,centipede,0.962,0.962
-image_023341.JPEG,n01784675,centipede,drop,model_confident,n01784675,2,1.475,sea cucumber,0.91,0.025
+image_023341.JPEG,n01784675,centipede,keep,,n01784675,2,1.475,sea cucumber,0.91,0.025
 image_023342.JPEG,n01784675,centipede,keep,,n01784675,0,0.069,centipede,0.931,0.931
 image_023343.JPEG,n01784675,centipede,keep,,n01784675,0,0.767,fly,0.373,0.233
 image_023344.JPEG,n01784675,centipede,keep,,n01784675,0,0.108,centipede,0.892,0.892
@@ -23541,7 +23541,7 @@ image_023539.JPEG,n01784675,centipede,keep,,n01784675,0,0.821,centipede,0.179,0.
 image_023540.JPEG,n01784675,centipede,keep,,n01784675,0,0.627,centipede,0.373,0.373
 image_023541.JPEG,n01784675,centipede,keep,,n01784675,0,0.001,centipede,0.999,0.999
 image_023542.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.999,spiny lobster,0.146,0.001
-image_023543.JPEG,n01784675,centipede,drop,model_confident,n01784675,2,1.478,nail,0.947,0.022
+image_023543.JPEG,n01784675,centipede,keep,,n01784675,2,1.478,nail,0.947,0.022
 image_023544.JPEG,n01784675,centipede,keep,,n01784675,1,0.925,cliff,0.274,0.075
 image_023545.JPEG,n01784675,centipede,keep,,n01784675,1,0.996,ladybug,0.078,0.004
 image_023546.JPEG,n01784675,centipede,keep,,n01784675,1,0.966,fly,0.525,0.034
@@ -23656,7 +23656,7 @@ image_023654.JPEG,n04133789,sandal,keep,,n04133789,0,0.002,sandal,0.998,0.998
 image_023655.JPEG,n04133789,sandal,keep,,n04133789,0,0.094,sandal,0.906,0.906
 image_023656.JPEG,n04133789,sandal,keep,,n04133789,0,0.001,sandal,0.999,0.999
 image_023657.JPEG,n04133789,sandal,keep,,n04133789,0,0.833,swimming trunks,0.27,0.167
-image_023658.JPEG,n04133789,sandal,drop,model_confident,n04133789,2,1.474,bathtub,0.928,0.026
+image_023658.JPEG,n04133789,sandal,keep,,n04133789,2,1.474,bathtub,0.928,0.026
 image_023659.JPEG,n04133789,sandal,keep,,n04133789,0,0.375,sandal,0.625,0.625
 image_023660.JPEG,n04133789,sandal,keep,,n04133789,0,0.734,swimming trunks,0.416,0.266
 image_023661.JPEG,n04133789,sandal,keep,,n04133789,0,0.332,sandal,0.668,0.668
@@ -24746,7 +24746,7 @@ image_024744.JPEG,n04398044,teapot,keep,,n04398044,1,0.937,water jug,0.357,0.063
 image_024745.JPEG,n04398044,teapot,keep,,n04398044,0,0.128,teapot,0.872,0.872
 image_024746.JPEG,n04398044,teapot,keep,,n04398044,1,1.0,ice cream,0.326,0.0
 image_024747.JPEG,n04398044,teapot,keep,,n04398044,0,0.118,teapot,0.882,0.882
-image_024748.JPEG,n04398044,teapot,drop,model_confident,n04398044,2,1.478,bathtub,0.967,0.022
+image_024748.JPEG,n04398044,teapot,keep,,n04398044,2,1.478,bathtub,0.967,0.022
 image_024749.JPEG,n02279972,monarch,keep,,n02279972,1,1.0,orange,0.173,0.0
 image_024750.JPEG,n04398044,teapot,keep,,n04398044,0,0.298,teapot,0.702,0.702
 image_024751.JPEG,n02423022,gazelle,keep,,n02423022,0,0.0,gazelle,1.0,1.0
@@ -25042,7 +25042,7 @@ image_025040.JPEG,n02423022,gazelle,keep,,n02423022,0,0.02,gazelle,0.98,0.98
 image_025041.JPEG,n02423022,gazelle,keep,,n02423022,0,0.572,gazelle,0.428,0.428
 image_025042.JPEG,n02423022,gazelle,keep,,n02423022,0,0.012,gazelle,0.988,0.988
 image_025043.JPEG,n02423022,gazelle,keep,,n02423022,0,0.016,gazelle,0.984,0.984
-image_025044.JPEG,n02423022,gazelle,drop,model_confident,n02423022,2,1.463,cougar,0.909,0.037
+image_025044.JPEG,n02423022,gazelle,keep,,n02423022,2,1.463,cougar,0.909,0.037
 image_025045.JPEG,n02423022,gazelle,keep,,n02423022,0,0.34,gazelle,0.66,0.66
 image_025046.JPEG,n02423022,gazelle,keep,,n02423022,1,0.964,thatch,0.141,0.036
 image_025047.JPEG,n02423022,gazelle,keep,,n02423022,0,0.035,gazelle,0.965,0.965
@@ -25211,7 +25211,7 @@ image_025209.JPEG,n02423022,gazelle,keep,,n02423022,0,0.004,gazelle,0.996,0.996
 image_025210.JPEG,n02423022,gazelle,keep,,n02423022,0,0.022,gazelle,0.978,0.978
 image_025211.JPEG,n02423022,gazelle,keep,,n02423022,0,0.023,gazelle,0.977,0.977
 image_025212.JPEG,n02423022,gazelle,keep,,n02423022,1,0.921,bullfrog,0.09,0.079
-image_025213.JPEG,n02423022,gazelle,drop,model_confident,n02423022,2,1.48,bighorn,0.979,0.02
+image_025213.JPEG,n02423022,gazelle,keep,,n02423022,2,1.48,bighorn,0.979,0.02
 image_025214.JPEG,n02423022,gazelle,keep,,n02423022,0,0.876,sulphur butterfly,0.138,0.124
 image_025215.JPEG,n02423022,gazelle,keep,,n02423022,1,0.991,pole,0.369,0.009
 image_025216.JPEG,n02423022,gazelle,keep,,n02423022,0,0.889,snorkel,0.122,0.111
@@ -25292,7 +25292,7 @@ image_025290.JPEG,n02423022,gazelle,keep,,n02423022,0,0.895,bighorn,0.241,0.105
 image_025291.JPEG,n02423022,gazelle,keep,,n02423022,0,0.017,gazelle,0.983,0.983
 image_025292.JPEG,n02423022,gazelle,keep,,n02423022,0,0.679,gazelle,0.321,0.321
 image_025293.JPEG,n04456115,torch,keep,,n04456115,1,1.0,bighorn,0.371,0.0
-image_025294.JPEG,n02423022,gazelle,drop,model_confident,n02423022,2,1.46,hog,0.939,0.04
+image_025294.JPEG,n02423022,gazelle,keep,,n02423022,2,1.46,hog,0.939,0.04
 image_025295.JPEG,n02423022,gazelle,keep,,n02423022,0,0.879,viaduct,0.164,0.121
 image_025296.JPEG,n02423022,gazelle,keep,,n02423022,0,0.03,gazelle,0.97,0.97
 image_025297.JPEG,n02423022,gazelle,keep,,n02423022,0,0.245,gazelle,0.755,0.755
@@ -25340,7 +25340,7 @@ image_025338.JPEG,n03838899,oboe,keep,,n03838899,1,0.998,jinrikisha,0.205,0.002
 image_025339.JPEG,n03838899,oboe,keep,,n03838899,0,0.829,gazelle,0.212,0.171
 image_025340.JPEG,n03838899,oboe,keep,,n03838899,1,0.998,German shepherd,0.834,0.002
 image_025341.JPEG,n02988304,CD player,keep,,n02988304,1,1.0,basketball,0.202,0.0
-image_025342.JPEG,n03838899,oboe,drop,model_confident,n03838899,2,1.478,neck brace,0.905,0.022
+image_025342.JPEG,n03838899,oboe,keep,,n03838899,2,1.478,neck brace,0.905,0.022
 image_025343.JPEG,n03838899,oboe,keep,,n03838899,0,0.002,oboe,0.998,0.998
 image_025344.JPEG,n04356056,sunglasses,keep,,n04356056,1,1.0,refrigerator,0.867,0.0
 image_025345.JPEG,n03838899,oboe,keep,,n03838899,0,0.418,oboe,0.582,0.582
@@ -25468,7 +25468,7 @@ image_025466.JPEG,n03838899,oboe,keep,,n03838899,0,0.04,oboe,0.96,0.96
 image_025467.JPEG,n03838899,oboe,keep,,n03838899,0,0.702,academic gown,0.612,0.298
 image_025468.JPEG,n03838899,oboe,keep,,n03838899,1,0.987,bannister,0.071,0.013
 image_025469.JPEG,n03838899,oboe,keep,,n03838899,1,0.995,pay-phone,0.193,0.005
-image_025470.JPEG,n03838899,oboe,drop,model_confident,n03838899,2,1.463,sewing machine,0.953,0.037
+image_025470.JPEG,n03838899,oboe,keep,,n03838899,2,1.463,sewing machine,0.953,0.037
 image_025471.JPEG,n03838899,oboe,keep,,n03838899,0,0.35,oboe,0.65,0.65
 image_025472.JPEG,n03838899,oboe,keep,,n03838899,1,0.937,centipede,0.118,0.063
 image_025473.JPEG,n03838899,oboe,keep,,n03838899,1,0.913,Egyptian cat,0.362,0.087
@@ -25528,7 +25528,7 @@ image_025526.JPEG,n03838899,oboe,keep,,n03838899,0,0.009,oboe,0.991,0.991
 image_025527.JPEG,n03838899,oboe,keep,,n03838899,0,0.28,oboe,0.72,0.72
 image_025528.JPEG,n03444034,go-kart,keep,,n03444034,1,1.0,mantis,0.385,0.0
 image_025529.JPEG,n03838899,oboe,keep,,n03838899,0,0.745,wooden spoon,0.351,0.255
-image_025530.JPEG,n03838899,oboe,drop,model_confident,n03838899,2,1.465,academic gown,0.956,0.035
+image_025530.JPEG,n03838899,oboe,keep,,n03838899,2,1.465,academic gown,0.956,0.035
 image_025531.JPEG,n03838899,oboe,keep,,n03838899,1,0.984,candle,0.264,0.016
 image_025532.JPEG,n03838899,oboe,keep,,n03838899,1,0.98,tabby,0.056,0.02
 image_025533.JPEG,n03838899,oboe,keep,,n03838899,1,1.0,pay-phone,0.647,0.0
@@ -25846,7 +25846,7 @@ image_025844.JPEG,n03838899,oboe,keep,,n03838899,0,0.89,cardigan,0.349,0.11
 image_025845.JPEG,n03838899,oboe,keep,,n03838899,0,0.134,oboe,0.866,0.866
 image_025846.JPEG,n09256479,coral reef,drop,model_confident,n09256479,2,1.5,oboe,0.975,0.0
 image_025847.JPEG,n03838899,oboe,keep,,n03838899,0,0.21,oboe,0.79,0.79
-image_025848.JPEG,n03838899,oboe,drop,model_confident,n03838899,2,1.466,projectile,0.906,0.034
+image_025848.JPEG,n03838899,oboe,keep,,n03838899,2,1.466,projectile,0.906,0.034
 image_025849.JPEG,n03838899,oboe,keep,,n03838899,0,0.013,oboe,0.987,0.987
 image_025850.JPEG,n03838899,oboe,keep,,n03838899,0,0.837,binoculars,0.228,0.163
 image_025851.JPEG,n03424325,gasmask,keep,,n03424325,0,0.463,gasmask,0.537,0.537
@@ -27276,7 +27276,7 @@ image_027274.JPEG,n03637318,lampshade,keep,,n03637318,0,0.652,candle,0.588,0.348
 image_027275.JPEG,n03637318,lampshade,keep,,n03637318,1,1.0,cauliflower,0.198,0.0
 image_027276.JPEG,n03637318,lampshade,keep,,n03637318,0,0.232,lampshade,0.768,0.768
 image_027277.JPEG,n03637318,lampshade,keep,,n03637318,1,0.995,pay-phone,0.195,0.005
-image_027278.JPEG,n03637318,lampshade,drop,model_confident,n03637318,2,1.465,orange,0.934,0.035
+image_027278.JPEG,n03637318,lampshade,keep,,n03637318,2,1.465,orange,0.934,0.035
 image_027279.JPEG,n03637318,lampshade,keep,,n03637318,1,1.0,lemon,0.881,0.0
 image_027280.JPEG,n07734744,mushroom,keep,,n07734744,1,1.0,lampshade,0.474,0.0
 image_027281.JPEG,n03637318,lampshade,keep,,n03637318,0,0.221,lampshade,0.779,0.779
@@ -27478,7 +27478,7 @@ image_027476.JPEG,n03637318,lampshade,keep,,n03637318,0,0.174,lampshade,0.826,0.
 image_027477.JPEG,n02268443,dragonfly,keep,,n02268443,1,0.996,lampshade,0.638,0.004
 image_027478.JPEG,n03637318,lampshade,keep,,n03637318,1,0.98,brain coral,0.052,0.02
 image_027479.JPEG,n03637318,lampshade,keep,,n03637318,0,0.406,lampshade,0.594,0.594
-image_027480.JPEG,n03637318,lampshade,drop,model_confident,n03637318,2,1.464,organ,0.906,0.036
+image_027480.JPEG,n03637318,lampshade,keep,,n03637318,2,1.464,organ,0.906,0.036
 image_027481.JPEG,n03637318,lampshade,keep,,n03637318,0,0.359,lampshade,0.641,0.641
 image_027482.JPEG,n03637318,lampshade,keep,,n03637318,1,0.932,candle,0.814,0.068
 image_027483.JPEG,n03637318,lampshade,keep,,n03637318,0,0.218,lampshade,0.782,0.782
@@ -27849,7 +27849,7 @@ image_027847.JPEG,n03404251,fur coat,keep,,n03404251,0,0.006,fur coat,0.994,0.99
 image_027848.JPEG,n03404251,fur coat,keep,,n03404251,0,0.011,fur coat,0.989,0.989
 image_027849.JPEG,n04259630,sombrero,keep,,n04259630,1,1.0,nail,0.058,0.0
 image_027850.JPEG,n03404251,fur coat,keep,,n03404251,1,0.991,Labrador retriever,0.502,0.009
-image_027851.JPEG,n03126707,crane,drop,model_confident,n03126707,2,1.454,flagpole,0.906,0.046
+image_027851.JPEG,n03126707,crane,keep,,n03126707,2,1.454,flagpole,0.906,0.046
 image_027852.JPEG,n03126707,crane,keep,,n03126707,1,0.908,barn,0.316,0.092
 image_027853.JPEG,n03126707,crane,keep,,n03126707,0,0.009,crane,0.991,0.991
 image_027854.JPEG,n03126707,crane,keep,,n03126707,0,0.421,crane,0.579,0.579
@@ -27961,7 +27961,7 @@ image_027959.JPEG,n03126707,crane,keep,,n03126707,1,0.971,computer keyboard,0.19
 image_027960.JPEG,n03126707,crane,keep,,n03126707,0,0.259,crane,0.741,0.741
 image_027961.JPEG,n03126707,crane,keep,,n03126707,1,0.989,convertible,0.342,0.011
 image_027962.JPEG,n03126707,crane,keep,,n03126707,0,0.795,cannon,0.254,0.205
-image_027963.JPEG,n03126707,crane,drop,model_confident,n03126707,2,1.469,school bus,0.916,0.031
+image_027963.JPEG,n03126707,crane,keep,,n03126707,2,1.469,school bus,0.916,0.031
 image_027964.JPEG,n03126707,crane,keep,,n03126707,1,0.957,barn,0.325,0.043
 image_027965.JPEG,n03126707,crane,keep,,n03126707,0,0.273,crane,0.727,0.727
 image_027966.JPEG,n03126707,crane,keep,,n03126707,1,0.923,moving van,0.226,0.077
@@ -28375,7 +28375,7 @@ image_028373.JPEG,n03393912,freight car,keep,,n03393912,0,0.087,freight car,0.91
 image_028374.JPEG,n03393912,freight car,keep,,n03393912,0,0.003,freight car,0.997,0.997
 image_028375.JPEG,n03393912,freight car,keep,,n03393912,0,0.006,freight car,0.994,0.994
 image_028376.JPEG,n03814639,neck brace,keep,,n03814639,1,1.0,confectionery,0.788,0.0
-image_028377.JPEG,n03393912,freight car,drop,model_confident,n03393912,2,1.473,dam,0.908,0.027
+image_028377.JPEG,n03393912,freight car,keep,,n03393912,2,1.473,dam,0.908,0.027
 image_028378.JPEG,n03393912,freight car,keep,,n03393912,0,0.028,freight car,0.972,0.972
 image_028379.JPEG,n03393912,freight car,keep,,n03393912,0,0.43,freight car,0.57,0.57
 image_028380.JPEG,n03393912,freight car,keep,,n03393912,0,0.004,freight car,0.996,0.996
@@ -28424,7 +28424,7 @@ image_028422.JPEG,n03393912,freight car,keep,,n03393912,0,0.01,freight car,0.99,
 image_028423.JPEG,n03393912,freight car,keep,,n03393912,1,0.984,beaker,0.201,0.016
 image_028424.JPEG,n03393912,freight car,keep,,n03393912,0,0.027,freight car,0.973,0.973
 image_028425.JPEG,n03393912,freight car,keep,,n03393912,1,0.913,cliff,0.108,0.087
-image_028426.JPEG,n03393912,freight car,drop,model_confident,n03393912,2,1.477,moving van,0.941,0.023
+image_028426.JPEG,n03393912,freight car,keep,,n03393912,2,1.477,moving van,0.941,0.023
 image_028427.JPEG,n03393912,freight car,keep,,n03393912,0,0.167,freight car,0.833,0.833
 image_028428.JPEG,n03393912,freight car,keep,,n03393912,0,0.001,freight car,0.999,0.999
 image_028429.JPEG,n03042490,cliff dwelling,keep,,n03042490,1,1.0,freight car,0.726,0.0
@@ -29102,7 +29102,7 @@ image_029100.JPEG,n02268443,dragonfly,keep,,n02268443,0,0.662,dragonfly,0.338,0.
 image_029101.JPEG,n02268443,dragonfly,keep,,n02268443,0,0.843,bee,0.794,0.157
 image_029102.JPEG,n02268443,dragonfly,keep,,n02268443,0,0.06,dragonfly,0.94,0.94
 image_029103.JPEG,n02268443,dragonfly,keep,,n02268443,1,0.963,barn,0.178,0.037
-image_029104.JPEG,n02268443,dragonfly,drop,model_confident,n02268443,2,1.466,tarantula,0.915,0.034
+image_029104.JPEG,n02268443,dragonfly,keep,,n02268443,2,1.466,tarantula,0.915,0.034
 image_029105.JPEG,n02268443,dragonfly,keep,,n02268443,0,0.831,dragonfly,0.169,0.169
 image_029106.JPEG,n02963159,cardigan,drop,model_confident,n02963159,2,1.5,dragonfly,0.981,0.0
 image_029107.JPEG,n02268443,dragonfly,keep,,n02268443,0,0.898,black stork,0.129,0.102
@@ -30199,7 +30199,7 @@ image_030197.JPEG,n07875152,potpie,keep,,n07875152,1,0.935,plate,0.478,0.065
 image_030198.JPEG,n07875152,potpie,keep,,n07875152,0,0.087,potpie,0.913,0.913
 image_030199.JPEG,n07579787,plate,drop,model_confident,n07579787,2,1.5,potpie,0.992,0.0
 image_030200.JPEG,n07875152,potpie,keep,,n07875152,0,0.582,potpie,0.418,0.418
-image_030201.JPEG,n07875152,potpie,drop,model_confident,n07875152,2,1.437,ice cream,0.919,0.063
+image_030201.JPEG,n07875152,potpie,keep,,n07875152,2,1.437,ice cream,0.919,0.063
 image_030202.JPEG,n07875152,potpie,keep,,n07875152,0,0.162,potpie,0.838,0.838
 image_030203.JPEG,n07734744,mushroom,keep,,n07734744,1,1.0,wok,0.345,0.0
 image_030204.JPEG,n07875152,potpie,keep,,n07875152,0,0.79,pretzel,0.636,0.21
@@ -30447,7 +30447,7 @@ image_030445.JPEG,n01945685,slug,keep,,n01945685,1,0.984,fountain,0.367,0.016
 image_030446.JPEG,n01945685,slug,keep,,n01945685,0,0.558,slug,0.442,0.442
 image_030447.JPEG,n01945685,slug,keep,,n01945685,1,1.0,goldfish,0.834,0.0
 image_030448.JPEG,n01945685,slug,keep,,n01945685,0,0.816,snail,0.571,0.184
-image_030449.JPEG,n01945685,slug,drop,model_confident,n01945685,2,1.454,snail,0.945,0.046
+image_030449.JPEG,n01945685,slug,keep,,n01945685,2,1.454,snail,0.945,0.046
 image_030450.JPEG,n01945685,slug,keep,,n01945685,1,0.985,ox,0.275,0.015
 image_030451.JPEG,n01945685,slug,keep,,n01945685,0,0.207,slug,0.793,0.793
 image_030452.JPEG,n01945685,slug,keep,,n01945685,1,0.995,sandal,0.155,0.005
@@ -30468,7 +30468,7 @@ image_030466.JPEG,n01945685,slug,keep,,n01945685,0,0.52,slug,0.48,0.48
 image_030467.JPEG,n01945685,slug,keep,,n01945685,0,0.111,slug,0.889,0.889
 image_030468.JPEG,n04074963,remote control,keep,,n04074963,1,1.0,centipede,0.691,0.0
 image_030469.JPEG,n01644900,tailed frog,keep,,n01644900,1,0.997,fly,0.23,0.003
-image_030470.JPEG,n01945685,slug,drop,model_confident,n01945685,2,1.476,broom,0.948,0.024
+image_030470.JPEG,n01945685,slug,keep,,n01945685,2,1.476,broom,0.948,0.024
 image_030471.JPEG,n01945685,slug,keep,,n01945685,1,0.942,sea cucumber,0.819,0.058
 image_030472.JPEG,n01945685,slug,keep,,n01945685,1,0.998,lesser panda,0.79,0.002
 image_030473.JPEG,n01945685,slug,keep,,n01945685,0,0.876,bullfrog,0.377,0.124
@@ -30573,7 +30573,7 @@ image_030571.JPEG,n01945685,slug,keep,,n01945685,0,0.132,slug,0.868,0.868
 image_030572.JPEG,n01945685,slug,keep,,n01945685,0,0.478,slug,0.522,0.522
 image_030573.JPEG,n01945685,slug,keep,,n01945685,0,0.654,slug,0.346,0.346
 image_030574.JPEG,n01945685,slug,keep,,n01945685,0,0.241,slug,0.759,0.759
-image_030575.JPEG,n01945685,slug,drop,model_confident,n01945685,2,1.469,centipede,0.916,0.031
+image_030575.JPEG,n01945685,slug,keep,,n01945685,2,1.469,centipede,0.916,0.031
 image_030576.JPEG,n01945685,slug,keep,,n01945685,0,0.05,slug,0.95,0.95
 image_030577.JPEG,n01945685,slug,keep,,n01945685,0,0.001,slug,0.999,0.999
 image_030578.JPEG,n01945685,slug,keep,,n01945685,0,0.774,cliff,0.522,0.226
@@ -30585,7 +30585,7 @@ image_030583.JPEG,n01945685,slug,keep,,n01945685,0,0.863,boa constrictor,0.155,0
 image_030584.JPEG,n01945685,slug,keep,,n01945685,0,0.001,slug,0.999,0.999
 image_030585.JPEG,n01945685,slug,keep,,n01945685,1,0.993,boa constrictor,0.771,0.007
 image_030586.JPEG,n01945685,slug,keep,,n01945685,0,0.27,slug,0.73,0.73
-image_030587.JPEG,n01945685,slug,drop,model_confident,n01945685,2,1.477,cockroach,0.925,0.023
+image_030587.JPEG,n01945685,slug,keep,,n01945685,2,1.477,cockroach,0.925,0.023
 image_030588.JPEG,n07614500,ice cream,drop,model_confident,n07614500,2,1.5,swimming trunks,0.927,0.0
 image_030589.JPEG,n01945685,slug,keep,,n01945685,1,0.98,dragonfly,0.179,0.02
 image_030590.JPEG,n01945685,slug,keep,,n01945685,0,0.015,slug,0.985,0.985
@@ -30853,7 +30853,7 @@ image_030851.JPEG,n02909870,bucket,keep,,n02909870,0,0.32,bucket,0.68,0.68
 image_030852.JPEG,n02909870,bucket,keep,,n02909870,1,0.96,nail,0.157,0.04
 image_030853.JPEG,n02909870,bucket,keep,,n02909870,0,0.002,bucket,0.998,0.998
 image_030854.JPEG,n02909870,bucket,keep,,n02909870,0,0.03,bucket,0.97,0.97
-image_030855.JPEG,n02909870,bucket,drop,model_confident,n02909870,2,1.478,potter's wheel,0.94,0.022
+image_030855.JPEG,n02909870,bucket,keep,,n02909870,2,1.478,potter's wheel,0.94,0.022
 image_030856.JPEG,n02909870,bucket,keep,,n02909870,1,0.949,broom,0.24,0.051
 image_030857.JPEG,n02909870,bucket,keep,,n02909870,1,0.996,birdhouse,0.18,0.004
 image_030858.JPEG,n02909870,bucket,keep,,n02909870,0,0.379,bucket,0.621,0.621
@@ -31126,7 +31126,7 @@ image_031124.JPEG,n03388043,fountain,keep,,n03388043,1,0.99,dam,0.342,0.01
 image_031125.JPEG,n03388043,fountain,keep,,n03388043,1,0.999,spiny lobster,0.308,0.001
 image_031126.JPEG,n03388043,fountain,keep,,n03388043,1,0.998,bullfrog,0.55,0.002
 image_031127.JPEG,n03388043,fountain,keep,,n03388043,1,0.954,sports car,0.222,0.046
-image_031128.JPEG,n03388043,fountain,drop,model_confident,n03388043,2,1.478,bathtub,0.974,0.022
+image_031128.JPEG,n03388043,fountain,keep,,n03388043,2,1.478,bathtub,0.974,0.022
 image_031129.JPEG,n03388043,fountain,keep,,n03388043,1,0.978,koala,0.284,0.022
 image_031130.JPEG,n03388043,fountain,keep,,n03388043,1,0.998,lampshade,0.722,0.002
 image_031131.JPEG,n03388043,fountain,keep,,n03388043,1,0.974,organ,0.709,0.026
@@ -31183,7 +31183,7 @@ image_031181.JPEG,n03388043,fountain,keep,,n03388043,1,0.998,barn,0.805,0.002
 image_031182.JPEG,n03388043,fountain,keep,,n03388043,0,0.807,bannister,0.229,0.193
 image_031183.JPEG,n03388043,fountain,keep,,n03388043,0,0.582,fountain,0.418,0.418
 image_031184.JPEG,n03388043,fountain,keep,,n03388043,0,0.438,fountain,0.562,0.562
-image_031185.JPEG,n03388043,fountain,drop,model_confident,n03388043,2,1.466,altar,0.923,0.034
+image_031185.JPEG,n03388043,fountain,keep,,n03388043,2,1.466,altar,0.923,0.034
 image_031186.JPEG,n03388043,fountain,keep,,n03388043,1,0.989,orangutan,0.232,0.011
 image_031187.JPEG,n03388043,fountain,keep,,n03388043,1,0.998,koala,0.148,0.002
 image_031188.JPEG,n03388043,fountain,keep,,n03388043,1,0.995,birdhouse,0.224,0.005
@@ -31295,7 +31295,7 @@ image_031293.JPEG,n03388043,fountain,keep,,n03388043,1,1.0,lion,0.316,0.0
 image_031294.JPEG,n03388043,fountain,keep,,n03388043,1,0.936,spider web,0.211,0.064
 image_031295.JPEG,n03388043,fountain,keep,,n03388043,1,0.946,water tower,0.48,0.054
 image_031296.JPEG,n03617480,kimono,keep,,n03617480,1,1.0,thatch,0.1,0.0
-image_031297.JPEG,n03388043,fountain,drop,model_confident,n03388043,2,1.459,barn,0.922,0.041
+image_031297.JPEG,n03388043,fountain,keep,,n03388043,2,1.459,barn,0.922,0.041
 image_031298.JPEG,n03388043,fountain,keep,,n03388043,0,0.897,organ,0.314,0.103
 image_031299.JPEG,n03388043,fountain,keep,,n03388043,0,0.681,jellyfish,0.401,0.319
 image_031300.JPEG,n03388043,fountain,keep,,n03388043,1,0.996,syringe,0.722,0.004
@@ -31307,7 +31307,7 @@ image_031305.JPEG,n03388043,fountain,keep,,n03388043,0,0.716,altar,0.367,0.284
 image_031306.JPEG,n03388043,fountain,keep,,n03388043,0,0.733,fountain,0.267,0.267
 image_031307.JPEG,n03388043,fountain,keep,,n03388043,1,0.999,beacon,0.543,0.001
 image_031308.JPEG,n03388043,fountain,keep,,n03388043,1,0.992,organ,0.297,0.008
-image_031309.JPEG,n03388043,fountain,drop,model_confident,n03388043,2,1.439,cliff,0.921,0.061
+image_031309.JPEG,n03388043,fountain,keep,,n03388043,2,1.439,cliff,0.921,0.061
 image_031310.JPEG,n03388043,fountain,keep,,n03388043,1,0.959,beacon,0.496,0.041
 image_031311.JPEG,n03388043,fountain,keep,,n03388043,0,0.022,fountain,0.978,0.978
 image_031312.JPEG,n03388043,fountain,keep,,n03388043,1,0.999,ladybug,0.247,0.001
@@ -31338,7 +31338,7 @@ image_031336.JPEG,n03388043,fountain,keep,,n03388043,0,0.044,fountain,0.956,0.95
 image_031337.JPEG,n03388043,fountain,keep,,n03388043,1,0.997,birdhouse,0.72,0.003
 image_031338.JPEG,n03388043,fountain,keep,,n03388043,0,0.85,organ,0.432,0.15
 image_031339.JPEG,n03388043,fountain,keep,,n03388043,1,0.997,bighorn,0.262,0.003
-image_031340.JPEG,n03388043,fountain,drop,model_confident,n03388043,2,1.48,altar,0.919,0.02
+image_031340.JPEG,n03388043,fountain,keep,,n03388043,2,1.48,altar,0.919,0.02
 image_031341.JPEG,n03388043,fountain,keep,,n03388043,0,0.286,fountain,0.714,0.714
 image_031342.JPEG,n03388043,fountain,keep,,n03388043,1,1.0,centipede,0.378,0.0
 image_031343.JPEG,n03388043,fountain,keep,,n03388043,0,0.095,fountain,0.905,0.905
@@ -31404,12 +31404,12 @@ image_031402.JPEG,n02206856,bee,keep,,n02206856,0,0.008,bee,0.992,0.992
 image_031403.JPEG,n02206856,bee,keep,,n02206856,1,0.978,fly,0.169,0.022
 image_031404.JPEG,n01917289,brain coral,keep,,n01917289,1,1.0,bee,0.21,0.0
 image_031405.JPEG,n02206856,bee,keep,,n02206856,1,0.987,barbershop,0.142,0.013
-image_031406.JPEG,n02206856,bee,drop,model_confident,n02206856,2,1.474,dragonfly,0.92,0.026
+image_031406.JPEG,n02206856,bee,keep,,n02206856,2,1.474,dragonfly,0.92,0.026
 image_031407.JPEG,n02206856,bee,keep,,n02206856,0,0.089,bee,0.911,0.911
 image_031408.JPEG,n02206856,bee,keep,,n02206856,1,0.975,fly,0.637,0.025
 image_031409.JPEG,n02206856,bee,keep,,n02206856,1,0.994,cougar,0.201,0.006
 image_031410.JPEG,n04399382,teddy,keep,,n04399382,1,1.0,cockroach,0.281,0.0
-image_031411.JPEG,n02206856,bee,drop,model_confident,n02206856,2,1.468,sulphur butterfly,0.911,0.032
+image_031411.JPEG,n02206856,bee,keep,,n02206856,2,1.468,sulphur butterfly,0.911,0.032
 image_031412.JPEG,n02206856,bee,keep,,n02206856,1,0.97,sulphur butterfly,0.304,0.03
 image_031413.JPEG,n02206856,bee,keep,,n02206856,0,0.899,bell pepper,0.711,0.101
 image_031414.JPEG,n02206856,bee,keep,,n02206856,0,0.293,bee,0.707,0.707
@@ -31440,7 +31440,7 @@ image_031438.JPEG,n02206856,bee,keep,,n02206856,1,0.992,fly,0.163,0.008
 image_031439.JPEG,n02206856,bee,keep,,n02206856,0,0.788,bee,0.212,0.212
 image_031440.JPEG,n02206856,bee,keep,,n02206856,0,0.653,bee,0.347,0.347
 image_031441.JPEG,n03902125,pay-phone,keep,,n03902125,1,1.0,bee,0.371,0.0
-image_031442.JPEG,n02206856,bee,drop,model_confident,n02206856,2,1.451,fly,0.946,0.049
+image_031442.JPEG,n02206856,bee,keep,,n02206856,2,1.451,fly,0.946,0.049
 image_031443.JPEG,n02206856,bee,keep,,n02206856,1,0.916,fly,0.794,0.084
 image_031444.JPEG,n02206856,bee,drop,model_confident,n02206856,2,1.498,bell pepper,0.93,0.002
 image_031445.JPEG,n02206856,bee,keep,,n02206856,0,0.295,bee,0.705,0.705
@@ -31764,7 +31764,7 @@ image_031762.JPEG,n04356056,sunglasses,keep,,n04356056,0,0.231,sunglasses,0.769,
 image_031763.JPEG,n04356056,sunglasses,keep,,n04356056,0,0.645,gasmask,0.548,0.355
 image_031764.JPEG,n04356056,sunglasses,keep,,n04356056,1,0.948,syringe,0.775,0.052
 image_031765.JPEG,n04356056,sunglasses,keep,,n04356056,0,0.035,sunglasses,0.965,0.965
-image_031766.JPEG,n04356056,sunglasses,drop,model_confident,n04356056,2,1.44,binoculars,0.904,0.06
+image_031766.JPEG,n04356056,sunglasses,keep,,n04356056,2,1.44,binoculars,0.904,0.06
 image_031767.JPEG,n04356056,sunglasses,keep,,n04356056,1,1.0,boa constrictor,0.656,0.0
 image_031768.JPEG,n04356056,sunglasses,keep,,n04356056,0,0.413,sunglasses,0.587,0.587
 image_031769.JPEG,n04356056,sunglasses,keep,,n04356056,1,0.997,Labrador retriever,0.287,0.003
@@ -31929,7 +31929,7 @@ image_031927.JPEG,n04356056,sunglasses,keep,,n04356056,1,0.995,Labrador retrieve
 image_031928.JPEG,n04356056,sunglasses,keep,,n04356056,0,0.004,sunglasses,0.996,0.996
 image_031929.JPEG,n04356056,sunglasses,keep,,n04356056,0,0.125,sunglasses,0.875,0.875
 image_031930.JPEG,n04356056,sunglasses,keep,,n04356056,0,0.51,sunglasses,0.49,0.49
-image_031931.JPEG,n04356056,sunglasses,drop,model_confident,n04356056,2,1.465,binoculars,0.921,0.035
+image_031931.JPEG,n04356056,sunglasses,keep,,n04356056,2,1.465,binoculars,0.921,0.035
 image_031932.JPEG,n04356056,sunglasses,keep,,n04356056,1,0.998,gasmask,0.387,0.002
 image_031933.JPEG,n04356056,sunglasses,drop,model_confident,n04356056,2,1.499,koala,0.91,0.001
 image_031934.JPEG,n04356056,sunglasses,keep,,n04356056,1,0.999,drumstick,0.264,0.001
@@ -32449,7 +32449,7 @@ image_032447.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.908,broom,0.344,0.092
 image_032448.JPEG,n03983396,pop bottle,drop,model_confident,n03983396,2,1.494,beer bottle,0.989,0.006
 image_032449.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.387,pop bottle,0.613,0.613
 image_032450.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.716,beaker,0.432,0.284
-image_032451.JPEG,n03983396,pop bottle,drop,model_confident,n03983396,2,1.466,beer bottle,0.911,0.034
+image_032451.JPEG,n03983396,pop bottle,keep,,n03983396,2,1.466,beer bottle,0.911,0.034
 image_032452.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.954,drumstick,0.482,0.046
 image_032453.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.941,altar,0.134,0.059
 image_032454.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.913,convertible,0.242,0.087
@@ -32499,7 +32499,7 @@ image_032497.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.912,beer bottle,0.867
 image_032498.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.999,pill bottle,0.44,0.001
 image_032499.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.298,pop bottle,0.702,0.702
 image_032500.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.973,freight car,0.33,0.027
-image_032501.JPEG,n03983396,pop bottle,drop,model_confident,n03983396,2,1.415,beer bottle,0.915,0.085
+image_032501.JPEG,n03983396,pop bottle,keep,,n03983396,2,1.415,beer bottle,0.915,0.085
 image_032502.JPEG,n03983396,pop bottle,keep,,n03983396,1,1.0,binoculars,0.209,0.0
 image_032503.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.99,bow tie,0.29,0.01
 image_032504.JPEG,n03983396,pop bottle,keep,,n03983396,1,1.0,iPod,0.365,0.0
@@ -32524,8 +32524,8 @@ image_032522.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.999,candle,0.237,0.00
 image_032523.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.991,ice lolly,0.332,0.009
 image_032524.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.99,kimono,0.118,0.01
 image_032525.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.999,lampshade,0.313,0.001
-image_032526.JPEG,n03983396,pop bottle,drop,model_confident,n03983396,2,1.474,beer bottle,0.966,0.026
-image_032527.JPEG,n03983396,pop bottle,drop,model_confident,n03983396,2,1.433,beer bottle,0.932,0.067
+image_032526.JPEG,n03983396,pop bottle,keep,,n03983396,2,1.474,beer bottle,0.966,0.026
+image_032527.JPEG,n03983396,pop bottle,keep,,n03983396,2,1.433,beer bottle,0.932,0.067
 image_032528.JPEG,n03983396,pop bottle,keep,,n03983396,1,1.0,cannon,0.471,0.0
 image_032529.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.81,beer bottle,0.522,0.19
 image_032530.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.177,pop bottle,0.823,0.823
@@ -32706,14 +32706,14 @@ image_032704.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.901,beaker,0.512,0.09
 image_032705.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.134,pop bottle,0.866,0.866
 image_032706.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.872,flagpole,0.158,0.128
 image_032707.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.992,kimono,0.106,0.008
-image_032708.JPEG,n03983396,pop bottle,drop,model_confident,n03983396,2,1.425,beer bottle,0.923,0.075
+image_032708.JPEG,n03983396,pop bottle,keep,,n03983396,2,1.425,beer bottle,0.923,0.075
 image_032709.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.996,plunger,0.205,0.004
 image_032710.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.996,jinrikisha,0.17,0.004
 image_032711.JPEG,n02950826,cannon,keep,,n02950826,1,1.0,pop bottle,0.82,0.0
 image_032712.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.98,iPod,0.176,0.02
 image_032713.JPEG,n03983396,pop bottle,keep,,n03983396,0,0.724,pill bottle,0.401,0.276
 image_032714.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.998,turnstile,0.108,0.002
-image_032715.JPEG,n03983396,pop bottle,drop,model_confident,n03983396,2,1.432,beer bottle,0.906,0.068
+image_032715.JPEG,n03983396,pop bottle,keep,,n03983396,2,1.432,beer bottle,0.906,0.068
 image_032716.JPEG,n03983396,pop bottle,keep,,n03983396,1,1.0,neck brace,0.222,0.0
 image_032717.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.989,lifeboat,0.565,0.011
 image_032718.JPEG,n03983396,pop bottle,keep,,n03983396,1,0.999,computer keyboard,0.267,0.001
@@ -32886,7 +32886,7 @@ image_032884.JPEG,n02892201,brass,keep,,n02892201,1,0.967,viaduct,0.158,0.033
 image_032885.JPEG,n02892201,brass,keep,,n02892201,1,0.983,iPod,0.2,0.017
 image_032886.JPEG,n02892201,brass,keep,,n02892201,0,0.695,brass,0.305,0.305
 image_032887.JPEG,n02892201,brass,keep,,n02892201,0,0.053,brass,0.947,0.947
-image_032888.JPEG,n02892201,brass,drop,model_confident,n02892201,2,1.412,computer keyboard,0.9,0.088
+image_032888.JPEG,n02892201,brass,keep,,n02892201,2,1.412,computer keyboard,0.9,0.088
 image_032889.JPEG,n02892201,brass,keep,,n02892201,1,1.0,goldfish,0.209,0.0
 image_032890.JPEG,n02892201,brass,keep,,n02892201,1,0.983,alp,0.312,0.017
 image_032891.JPEG,n02892201,brass,keep,,n02892201,1,0.939,thatch,0.237,0.061
@@ -33878,7 +33878,7 @@ image_033876.JPEG,n03085013,computer keyboard,keep,,n03085013,1,1.0,American lob
 image_033877.JPEG,n01917289,brain coral,keep,,n01917289,0,0.608,brain coral,0.392,0.392
 image_033878.JPEG,n01917289,brain coral,keep,,n01917289,0,0.821,coral reef,0.197,0.179
 image_033879.JPEG,n01917289,brain coral,keep,,n01917289,0,0.021,brain coral,0.979,0.979
-image_033880.JPEG,n01917289,brain coral,drop,model_confident,n01917289,2,1.48,coral reef,0.953,0.02
+image_033880.JPEG,n01917289,brain coral,keep,,n01917289,2,1.48,coral reef,0.953,0.02
 image_033881.JPEG,n01917289,brain coral,keep,,n01917289,1,0.983,alp,0.17,0.017
 image_033882.JPEG,n01917289,brain coral,keep,,n01917289,0,0.024,brain coral,0.976,0.976
 image_033883.JPEG,n01917289,brain coral,keep,,n01917289,0,0.075,brain coral,0.925,0.925
@@ -34206,7 +34206,7 @@ image_034204.JPEG,n07579787,plate,keep,,n07579787,0,0.242,plate,0.758,0.758
 image_034205.JPEG,n07579787,plate,keep,,n07579787,1,0.934,ice cream,0.742,0.066
 image_034206.JPEG,n07579787,plate,keep,,n07579787,1,0.992,pill bottle,0.218,0.008
 image_034207.JPEG,n07579787,plate,keep,,n07579787,1,1.0,potpie,0.559,0.0
-image_034208.JPEG,n07579787,plate,drop,model_confident,n07579787,2,1.47,ice cream,0.917,0.03
+image_034208.JPEG,n07579787,plate,keep,,n07579787,2,1.47,ice cream,0.917,0.03
 image_034209.JPEG,n07579787,plate,keep,,n07579787,1,0.909,frying pan,0.361,0.091
 image_034210.JPEG,n07579787,plate,keep,,n07579787,1,0.901,pill bottle,0.38,0.099
 image_034211.JPEG,n07579787,plate,keep,,n07579787,1,0.945,espresso,0.237,0.055
@@ -34418,7 +34418,7 @@ image_034416.JPEG,n07579787,plate,keep,,n07579787,1,0.96,American lobster,0.289,
 image_034417.JPEG,n02125311,cougar,drop,model_confident,n02125311,2,1.5,plate,0.931,0.0
 image_034418.JPEG,n07579787,plate,keep,,n07579787,0,0.374,plate,0.626,0.626
 image_034419.JPEG,n02795169,barrel,keep,,n02795169,1,0.993,organ,0.111,0.007
-image_034420.JPEG,n07579787,plate,drop,model_confident,n07579787,2,1.479,ice cream,0.95,0.021
+image_034420.JPEG,n07579787,plate,keep,,n07579787,2,1.479,ice cream,0.95,0.021
 image_034421.JPEG,n07579787,plate,keep,,n07579787,0,0.607,plate,0.393,0.393
 image_034422.JPEG,n07579787,plate,keep,,n07579787,1,0.999,water jug,0.263,0.001
 image_034423.JPEG,n02823428,beer bottle,drop,model_confident,n02823428,2,1.5,ice cream,0.993,0.0
@@ -34886,7 +34886,7 @@ image_034884.JPEG,n07614500,ice cream,keep,,n07614500,1,0.981,ladybug,0.881,0.01
 image_034885.JPEG,n07614500,ice cream,keep,,n07614500,0,0.659,ice cream,0.341,0.341
 image_034886.JPEG,n07614500,ice cream,keep,,n07614500,0,0.722,ice cream,0.278,0.278
 image_034887.JPEG,n07614500,ice cream,keep,,n07614500,1,0.963,guacamole,0.261,0.037
-image_034888.JPEG,n07614500,ice cream,drop,model_confident,n07614500,2,1.474,plate,0.945,0.026
+image_034888.JPEG,n07614500,ice cream,keep,,n07614500,2,1.474,plate,0.945,0.026
 image_034889.JPEG,n07614500,ice cream,keep,,n07614500,1,0.946,scorpion,0.256,0.054
 image_034890.JPEG,n07614500,ice cream,keep,,n07614500,1,0.997,alp,0.329,0.003
 image_034891.JPEG,n07614500,ice cream,keep,,n07614500,0,0.891,plate,0.638,0.109
@@ -34957,7 +34957,7 @@ image_034955.JPEG,n07614500,ice cream,keep,,n07614500,0,0.064,ice cream,0.936,0.
 image_034956.JPEG,n07614500,ice cream,keep,,n07614500,0,0.034,ice cream,0.966,0.966
 image_034957.JPEG,n03444034,go-kart,keep,,n03444034,1,1.0,teddy,0.665,0.0
 image_034958.JPEG,n07614500,ice cream,keep,,n07614500,0,0.078,ice cream,0.922,0.922
-image_034959.JPEG,n07614500,ice cream,drop,model_confident,n07614500,2,1.429,plate,0.914,0.071
+image_034959.JPEG,n07614500,ice cream,keep,,n07614500,2,1.429,plate,0.914,0.071
 image_034960.JPEG,n07614500,ice cream,keep,,n07614500,0,0.602,potpie,0.442,0.398
 image_034961.JPEG,n07614500,ice cream,keep,,n07614500,0,0.413,ice cream,0.587,0.587
 image_034962.JPEG,n07614500,ice cream,keep,,n07614500,1,1.0,plate,0.738,0.0
@@ -35117,7 +35117,7 @@ image_035115.JPEG,n07614500,ice cream,keep,,n07614500,1,0.979,plate,0.746,0.021
 image_035116.JPEG,n07614500,ice cream,keep,,n07614500,0,0.744,plate,0.707,0.256
 image_035117.JPEG,n06596364,comic book,keep,,n06596364,1,1.0,bucket,0.828,0.0
 image_035118.JPEG,n07614500,ice cream,keep,,n07614500,0,0.377,ice cream,0.623,0.623
-image_035119.JPEG,n07614500,ice cream,drop,model_confident,n07614500,2,1.473,plate,0.934,0.027
+image_035119.JPEG,n07614500,ice cream,keep,,n07614500,2,1.473,plate,0.934,0.027
 image_035120.JPEG,n07614500,ice cream,keep,,n07614500,1,1.0,koala,0.276,0.0
 image_035121.JPEG,n07614500,ice cream,keep,,n07614500,0,0.014,ice cream,0.986,0.986
 image_035122.JPEG,n07614500,ice cream,keep,,n07614500,1,1.0,remote control,0.133,0.0
@@ -35230,7 +35230,7 @@ image_035228.JPEG,n02791270,barbershop,keep,,n02791270,0,0.494,barbershop,0.506,
 image_035229.JPEG,n02791270,barbershop,keep,,n02791270,1,0.995,bullfrog,0.128,0.005
 image_035230.JPEG,n02791270,barbershop,keep,,n02791270,1,0.968,koala,0.14,0.032
 image_035231.JPEG,n02791270,barbershop,keep,,n02791270,0,0.832,jinrikisha,0.314,0.168
-image_035232.JPEG,n02791270,barbershop,drop,model_confident,n02791270,2,1.479,scoreboard,0.956,0.021
+image_035232.JPEG,n02791270,barbershop,keep,,n02791270,2,1.479,scoreboard,0.956,0.021
 image_035233.JPEG,n02791270,barbershop,keep,,n02791270,0,0.799,scoreboard,0.625,0.201
 image_035234.JPEG,n02791270,barbershop,keep,,n02791270,1,0.989,volleyball,0.286,0.011
 image_035235.JPEG,n02791270,barbershop,keep,,n02791270,0,0.417,barbershop,0.583,0.583
@@ -36311,7 +36311,7 @@ image_036309.JPEG,n02094433,Yorkshire terrier,keep,,n02094433,1,1.0,albatross,0.
 image_036310.JPEG,n02321529,sea cucumber,keep,,n02321529,1,0.997,hog,0.212,0.003
 image_036311.JPEG,n02321529,sea cucumber,keep,,n02321529,0,0.007,sea cucumber,0.993,0.993
 image_036312.JPEG,n02321529,sea cucumber,keep,,n02321529,0,0.152,sea cucumber,0.848,0.848
-image_036313.JPEG,n02321529,sea cucumber,drop,model_confident,n02321529,2,1.465,sea slug,0.911,0.035
+image_036313.JPEG,n02321529,sea cucumber,keep,,n02321529,2,1.465,sea slug,0.911,0.035
 image_036314.JPEG,n02321529,sea cucumber,keep,,n02321529,0,0.223,sea cucumber,0.777,0.777
 image_036315.JPEG,n02321529,sea cucumber,keep,,n02321529,1,0.996,centipede,0.275,0.004
 image_036316.JPEG,n04067472,reel,keep,,n04067472,1,1.0,slug,0.54,0.0
@@ -36719,7 +36719,7 @@ image_036717.JPEG,n03400231,frying pan,keep,,n03400231,0,0.881,potpie,0.793,0.11
 image_036718.JPEG,n03400231,frying pan,keep,,n03400231,0,0.026,frying pan,0.974,0.974
 image_036719.JPEG,n03400231,frying pan,keep,,n03400231,0,0.738,potpie,0.345,0.262
 image_036720.JPEG,n03400231,frying pan,keep,,n03400231,1,0.998,wok,0.16,0.002
-image_036721.JPEG,n03400231,frying pan,drop,model_confident,n03400231,2,1.478,lemon,0.902,0.022
+image_036721.JPEG,n03400231,frying pan,keep,,n03400231,2,1.478,lemon,0.902,0.022
 image_036722.JPEG,n03400231,frying pan,keep,,n03400231,1,1.0,American alligator,0.347,0.0
 image_036723.JPEG,n03400231,frying pan,keep,,n03400231,0,0.042,frying pan,0.958,0.958
 image_036724.JPEG,n03400231,frying pan,keep,,n03400231,0,0.467,frying pan,0.533,0.533
@@ -36738,7 +36738,7 @@ image_036736.JPEG,n03400231,frying pan,keep,,n03400231,0,0.303,frying pan,0.697,
 image_036737.JPEG,n03400231,frying pan,keep,,n03400231,1,0.927,banana,0.097,0.073
 image_036738.JPEG,n03400231,frying pan,keep,,n03400231,0,0.001,frying pan,0.999,0.999
 image_036739.JPEG,n03400231,frying pan,keep,,n03400231,0,0.612,mashed potato,0.52,0.388
-image_036740.JPEG,n03400231,frying pan,drop,model_confident,n03400231,2,1.423,wok,0.904,0.077
+image_036740.JPEG,n03400231,frying pan,keep,,n03400231,2,1.423,wok,0.904,0.077
 image_036741.JPEG,n03400231,frying pan,keep,,n03400231,1,0.958,wok,0.423,0.042
 image_036742.JPEG,n03400231,frying pan,keep,,n03400231,0,0.322,frying pan,0.678,0.678
 image_036743.JPEG,n03400231,frying pan,keep,,n03400231,1,0.984,potpie,0.72,0.016
@@ -36901,7 +36901,7 @@ image_036899.JPEG,n03400231,frying pan,keep,,n03400231,1,0.974,lampshade,0.204,0
 image_036900.JPEG,n03400231,frying pan,keep,,n03400231,0,0.442,frying pan,0.558,0.558
 image_036901.JPEG,n03400231,frying pan,keep,,n03400231,1,0.992,ice cream,0.215,0.008
 image_036902.JPEG,n03400231,frying pan,keep,,n03400231,1,0.99,wok,0.274,0.01
-image_036903.JPEG,n03400231,frying pan,drop,model_confident,n03400231,2,1.458,wok,0.935,0.042
+image_036903.JPEG,n03400231,frying pan,keep,,n03400231,2,1.458,wok,0.935,0.042
 image_036904.JPEG,n03400231,frying pan,keep,,n03400231,0,0.032,frying pan,0.968,0.968
 image_036905.JPEG,n03400231,frying pan,keep,,n03400231,0,0.244,frying pan,0.756,0.756
 image_036906.JPEG,n03400231,frying pan,keep,,n03400231,0,0.191,frying pan,0.809,0.809
@@ -36930,7 +36930,7 @@ image_036928.JPEG,n03400231,frying pan,keep,,n03400231,0,0.009,frying pan,0.991,
 image_036929.JPEG,n03400231,frying pan,keep,,n03400231,1,0.956,pill bottle,0.108,0.044
 image_036930.JPEG,n03400231,frying pan,keep,,n03400231,1,0.998,orange,0.885,0.002
 image_036931.JPEG,n03400231,frying pan,keep,,n03400231,0,0.037,frying pan,0.963,0.963
-image_036932.JPEG,n03400231,frying pan,drop,model_confident,n03400231,2,1.433,wok,0.914,0.067
+image_036932.JPEG,n03400231,frying pan,keep,,n03400231,2,1.433,wok,0.914,0.067
 image_036933.JPEG,n03400231,frying pan,keep,,n03400231,1,0.999,police van,0.235,0.001
 image_036934.JPEG,n03400231,frying pan,keep,,n03400231,0,0.135,frying pan,0.865,0.865
 image_036935.JPEG,n03400231,frying pan,keep,,n03400231,1,0.957,teddy,0.104,0.043
@@ -37036,7 +37036,7 @@ image_037034.JPEG,n02906734,broom,keep,,n02906734,1,0.991,dam,0.14,0.009
 image_037035.JPEG,n02906734,broom,keep,,n02906734,0,0.324,broom,0.676,0.676
 image_037036.JPEG,n02906734,broom,keep,,n02906734,0,0.424,broom,0.576,0.576
 image_037037.JPEG,n02074367,dugong,keep,,n02074367,1,0.998,punching bag,0.179,0.002
-image_037038.JPEG,n02906734,broom,drop,model_confident,n02906734,2,1.457,plunger,0.946,0.043
+image_037038.JPEG,n02906734,broom,keep,,n02906734,2,1.457,plunger,0.946,0.043
 image_037039.JPEG,n02906734,broom,keep,,n02906734,0,0.016,broom,0.984,0.984
 image_037040.JPEG,n02906734,broom,drop,model_confident,n02906734,2,1.5,swimming trunks,0.938,0.0
 image_037041.JPEG,n02906734,broom,keep,,n02906734,0,0.854,wooden spoon,0.475,0.146
@@ -37233,7 +37233,7 @@ image_037231.JPEG,n02906734,broom,keep,,n02906734,1,0.981,European fire salamand
 image_037232.JPEG,n02906734,broom,keep,,n02906734,1,0.989,crane,0.693,0.011
 image_037233.JPEG,n02906734,broom,keep,,n02906734,0,0.001,broom,0.999,0.999
 image_037234.JPEG,n02906734,broom,keep,,n02906734,0,0.009,broom,0.991,0.991
-image_037235.JPEG,n02906734,broom,drop,model_confident,n02906734,2,1.453,mantis,0.903,0.047
+image_037235.JPEG,n02906734,broom,keep,,n02906734,2,1.453,mantis,0.903,0.047
 image_037236.JPEG,n02906734,broom,keep,,n02906734,0,0.05,broom,0.95,0.95
 image_037237.JPEG,n02906734,broom,keep,,n02906734,1,0.993,gazelle,0.13,0.007
 image_037238.JPEG,n02906734,broom,keep,,n02906734,0,0.804,broom,0.196,0.196
@@ -37344,7 +37344,7 @@ image_037342.JPEG,n02480495,orangutan,keep,,n02480495,0,0.266,orangutan,0.734,0.
 image_037343.JPEG,n02480495,orangutan,keep,,n02480495,0,0.415,orangutan,0.585,0.585
 image_037344.JPEG,n02480495,orangutan,keep,,n02480495,0,0.007,orangutan,0.993,0.993
 image_037345.JPEG,n02480495,orangutan,keep,,n02480495,1,1.0,pay-phone,0.204,0.0
-image_037346.JPEG,n02480495,orangutan,drop,model_confident,n02480495,2,1.426,koala,0.919,0.074
+image_037346.JPEG,n02480495,orangutan,keep,,n02480495,2,1.426,koala,0.919,0.074
 image_037347.JPEG,n02480495,orangutan,keep,,n02480495,0,0.013,orangutan,0.987,0.987
 image_037348.JPEG,n02480495,orangutan,keep,,n02480495,0,0.008,orangutan,0.992,0.992
 image_037349.JPEG,n02480495,orangutan,keep,,n02480495,1,0.999,bullfrog,0.603,0.001
@@ -37690,7 +37690,7 @@ image_037688.JPEG,n09256479,coral reef,keep,,n09256479,1,1.0,cougar,0.437,0.0
 image_037689.JPEG,n04179913,sewing machine,drop,model_confident,n04179913,2,1.5,coral reef,0.945,0.0
 image_037690.JPEG,n09256479,coral reef,keep,,n09256479,0,0.757,coral reef,0.243,0.243
 image_037691.JPEG,n09256479,coral reef,keep,,n09256479,0,0.811,jellyfish,0.428,0.189
-image_037692.JPEG,n09256479,coral reef,drop,model_confident,n09256479,2,1.474,brain coral,0.956,0.026
+image_037692.JPEG,n09256479,coral reef,keep,,n09256479,2,1.474,brain coral,0.956,0.026
 image_037693.JPEG,n09256479,coral reef,keep,,n09256479,0,0.341,coral reef,0.659,0.659
 image_037694.JPEG,n01774384,black widow,keep,,n01774384,1,1.0,coral reef,0.854,0.0
 image_037695.JPEG,n09256479,coral reef,keep,,n09256479,0,0.451,coral reef,0.549,0.549
@@ -37895,7 +37895,7 @@ image_037893.JPEG,n09256479,coral reef,keep,,n09256479,0,0.257,coral reef,0.743,
 image_037894.JPEG,n09256479,coral reef,keep,,n09256479,1,0.976,sulphur butterfly,0.375,0.024
 image_037895.JPEG,n09256479,coral reef,keep,,n09256479,0,0.833,snorkel,0.187,0.167
 image_037896.JPEG,n09256479,coral reef,keep,,n09256479,0,0.618,coral reef,0.382,0.382
-image_037897.JPEG,n09256479,coral reef,drop,model_confident,n09256479,2,1.466,jellyfish,0.902,0.034
+image_037897.JPEG,n09256479,coral reef,keep,,n09256479,2,1.466,jellyfish,0.902,0.034
 image_037898.JPEG,n09256479,coral reef,keep,,n09256479,0,0.576,snorkel,0.536,0.424
 image_037899.JPEG,n09256479,coral reef,keep,,n09256479,0,0.774,sea cucumber,0.366,0.226
 image_037900.JPEG,n09256479,coral reef,keep,,n09256479,0,0.2,coral reef,0.8,0.8
@@ -38154,7 +38154,7 @@ image_038152.JPEG,n02085620,Chihuahua,keep,,n02085620,1,1.0,cardigan,0.744,0.0
 image_038153.JPEG,n02963159,cardigan,keep,,n02963159,0,0.853,organ,0.388,0.147
 image_038154.JPEG,n02963159,cardigan,keep,,n02963159,0,0.414,cardigan,0.586,0.586
 image_038155.JPEG,n02963159,cardigan,keep,,n02963159,1,0.987,fur coat,0.833,0.013
-image_038156.JPEG,n02963159,cardigan,drop,model_confident,n02963159,2,1.451,brain coral,0.915,0.049
+image_038156.JPEG,n02963159,cardigan,keep,,n02963159,2,1.451,brain coral,0.915,0.049
 image_038157.JPEG,n02963159,cardigan,keep,,n02963159,0,0.057,cardigan,0.943,0.943
 image_038158.JPEG,n02963159,cardigan,keep,,n02963159,0,0.48,cardigan,0.52,0.52
 image_038159.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.999,sock,0.471,0.001
@@ -38191,7 +38191,7 @@ image_038189.JPEG,n02085620,Chihuahua,keep,,n02085620,1,0.992,broom,0.159,0.008
 image_038190.JPEG,n02963159,cardigan,keep,,n02963159,0,0.247,cardigan,0.753,0.753
 image_038191.JPEG,n02963159,cardigan,keep,,n02963159,1,0.96,gasmask,0.17,0.04
 image_038192.JPEG,n02963159,cardigan,keep,,n02963159,0,0.284,cardigan,0.716,0.716
-image_038193.JPEG,n02963159,cardigan,drop,model_confident,n02963159,2,1.477,poncho,0.91,0.023
+image_038193.JPEG,n02963159,cardigan,keep,,n02963159,2,1.477,poncho,0.91,0.023
 image_038194.JPEG,n02963159,cardigan,keep,,n02963159,1,0.985,chimpanzee,0.602,0.015
 image_038195.JPEG,n02963159,cardigan,keep,,n02963159,1,0.998,fur coat,0.197,0.002
 image_038196.JPEG,n02963159,cardigan,keep,,n02963159,0,0.003,cardigan,0.997,0.997
@@ -38621,7 +38621,7 @@ image_038619.JPEG,n03733131,maypole,keep,,n03733131,1,0.938,jinrikisha,0.722,0.0
 image_038620.JPEG,n03733131,maypole,keep,,n03733131,0,0.241,maypole,0.759,0.759
 image_038621.JPEG,n03733131,maypole,keep,,n03733131,1,0.991,fountain,0.086,0.009
 image_038622.JPEG,n02927161,butcher shop,keep,,n02927161,1,0.971,maypole,0.173,0.029
-image_038623.JPEG,n03733131,maypole,drop,model_confident,n03733131,2,1.445,academic gown,0.938,0.055
+image_038623.JPEG,n03733131,maypole,keep,,n03733131,2,1.445,academic gown,0.938,0.055
 image_038624.JPEG,n03733131,maypole,keep,,n03733131,1,0.994,dumbbell,0.234,0.006
 image_038625.JPEG,n03733131,maypole,keep,,n03733131,1,1.0,barn,0.186,0.0
 image_038626.JPEG,n03976657,pole,drop,model_confident,n03976657,2,1.5,maypole,0.992,0.0
@@ -39256,7 +39256,7 @@ image_039254.JPEG,n03977966,police van,keep,,n03977966,0,0.037,police van,0.963,
 image_039255.JPEG,n03977966,police van,keep,,n03977966,1,0.906,moving van,0.141,0.094
 image_039256.JPEG,n03977966,police van,keep,,n03977966,0,0.02,police van,0.98,0.98
 image_039257.JPEG,n03977966,police van,keep,,n03977966,0,0.464,police van,0.536,0.536
-image_039258.JPEG,n03977966,police van,drop,model_confident,n03977966,2,1.479,convertible,0.952,0.021
+image_039258.JPEG,n03977966,police van,keep,,n03977966,2,1.479,convertible,0.952,0.021
 image_039259.JPEG,n03977966,police van,keep,,n03977966,0,0.645,moving van,0.567,0.355
 image_039260.JPEG,n03977966,police van,keep,,n03977966,1,0.945,Arabian camel,0.077,0.055
 image_039261.JPEG,n03977966,police van,keep,,n03977966,0,0.009,police van,0.991,0.991
@@ -39287,7 +39287,7 @@ image_039285.JPEG,n03977966,police van,keep,,n03977966,0,0.408,police van,0.592,
 image_039286.JPEG,n03977966,police van,keep,,n03977966,0,0.071,police van,0.929,0.929
 image_039287.JPEG,n03977966,police van,keep,,n03977966,0,0.058,police van,0.942,0.942
 image_039288.JPEG,n03977966,police van,keep,,n03977966,0,0.001,police van,0.999,0.999
-image_039289.JPEG,n03977966,police van,drop,model_confident,n03977966,2,1.475,limousine,0.949,0.025
+image_039289.JPEG,n03977966,police van,keep,,n03977966,2,1.475,limousine,0.949,0.025
 image_039290.JPEG,n03977966,police van,keep,,n03977966,0,0.888,limousine,0.581,0.112
 image_039291.JPEG,n03977966,police van,keep,,n03977966,0,0.699,police van,0.301,0.301
 image_039292.JPEG,n03977966,police van,keep,,n03977966,0,0.033,police van,0.967,0.967
@@ -39387,7 +39387,7 @@ image_039385.JPEG,n03977966,police van,keep,,n03977966,0,0.002,police van,0.998,
 image_039386.JPEG,n03977966,police van,keep,,n03977966,0,0.039,police van,0.961,0.961
 image_039387.JPEG,n03977966,police van,keep,,n03977966,0,0.118,police van,0.882,0.882
 image_039388.JPEG,n03977966,police van,keep,,n03977966,0,0.07,police van,0.93,0.93
-image_039389.JPEG,n03977966,police van,drop,model_confident,n03977966,2,1.463,moving van,0.943,0.037
+image_039389.JPEG,n03977966,police van,keep,,n03977966,2,1.463,moving van,0.943,0.037
 image_039390.JPEG,n03977966,police van,keep,,n03977966,1,0.967,sports car,0.555,0.033
 image_039391.JPEG,n02841315,binoculars,drop,model_confident,n02841315,2,1.5,police van,0.975,0.0
 image_039392.JPEG,n03977966,police van,keep,,n03977966,0,0.312,police van,0.688,0.688
@@ -40060,7 +40060,7 @@ image_040058.JPEG,n02125311,cougar,keep,,n02125311,1,0.925,rocking chair,0.203,0
 image_040059.JPEG,n02125311,cougar,keep,,n02125311,0,0.097,cougar,0.903,0.903
 image_040060.JPEG,n02125311,cougar,keep,,n02125311,0,0.777,cougar,0.223,0.223
 image_040061.JPEG,n02125311,cougar,keep,,n02125311,1,0.92,sea cucumber,0.579,0.08
-image_040062.JPEG,n02125311,cougar,drop,model_confident,n02125311,2,1.405,koala,0.903,0.095
+image_040062.JPEG,n02125311,cougar,keep,,n02125311,2,1.405,koala,0.903,0.095
 image_040063.JPEG,n02125311,cougar,keep,,n02125311,1,0.973,mantis,0.62,0.027
 image_040064.JPEG,n02125311,cougar,keep,,n02125311,1,0.997,tailed frog,0.104,0.003
 image_040065.JPEG,n02125311,cougar,keep,,n02125311,0,0.07,cougar,0.93,0.93
@@ -40482,7 +40482,7 @@ image_040480.JPEG,n04070727,refrigerator,keep,,n04070727,1,0.94,turnstile,0.166,
 image_040481.JPEG,n04070727,refrigerator,keep,,n04070727,0,0.612,refrigerator,0.388,0.388
 image_040482.JPEG,n04070727,refrigerator,keep,,n04070727,0,0.125,refrigerator,0.875,0.875
 image_040483.JPEG,n04070727,refrigerator,keep,,n04070727,0,0.079,refrigerator,0.921,0.921
-image_040484.JPEG,n04070727,refrigerator,drop,model_confident,n04070727,2,1.448,tabby,0.93,0.052
+image_040484.JPEG,n04070727,refrigerator,keep,,n04070727,2,1.448,tabby,0.93,0.052
 image_040485.JPEG,n04070727,refrigerator,keep,,n04070727,0,0.424,refrigerator,0.576,0.576
 image_040486.JPEG,n04070727,refrigerator,keep,,n04070727,0,0.872,barbershop,0.506,0.128
 image_040487.JPEG,n04070727,refrigerator,keep,,n04070727,1,0.982,altar,0.166,0.018
@@ -42045,7 +42045,7 @@ image_042043.JPEG,n02948072,candle,keep,,n02948072,1,0.966,beer bottle,0.368,0.0
 image_042044.JPEG,n02948072,candle,keep,,n02948072,0,0.694,water jug,0.592,0.306
 image_042045.JPEG,n02948072,candle,keep,,n02948072,0,0.808,candle,0.192,0.192
 image_042046.JPEG,n02948072,candle,keep,,n02948072,0,0.09,candle,0.91,0.91
-image_042047.JPEG,n04366367,suspension bridge,drop,model_confident,n04366367,2,1.471,lampshade,0.935,0.029
+image_042047.JPEG,n04366367,suspension bridge,keep,,n04366367,2,1.471,lampshade,0.935,0.029
 image_042048.JPEG,n02948072,candle,keep,,n02948072,1,0.995,pill bottle,0.223,0.005
 image_042049.JPEG,n02948072,candle,keep,,n02948072,1,0.997,space heater,0.379,0.003
 image_042050.JPEG,n02948072,candle,keep,,n02948072,1,0.999,guacamole,0.051,0.001
@@ -42218,7 +42218,7 @@ image_042216.JPEG,n04251144,snorkel,keep,,n04251144,1,0.995,gasmask,0.117,0.005
 image_042217.JPEG,n04251144,snorkel,keep,,n04251144,0,0.542,snorkel,0.458,0.458
 image_042218.JPEG,n02950826,cannon,keep,,n02950826,1,1.0,gasmask,0.817,0.0
 image_042219.JPEG,n04251144,snorkel,keep,,n04251144,0,0.885,seashore,0.158,0.115
-image_042220.JPEG,n04251144,snorkel,drop,model_confident,n04251144,2,1.468,neck brace,0.953,0.032
+image_042220.JPEG,n04251144,snorkel,keep,,n04251144,2,1.468,neck brace,0.953,0.032
 image_042221.JPEG,n04251144,snorkel,keep,,n04251144,1,0.977,military uniform,0.181,0.023
 image_042222.JPEG,n04251144,snorkel,keep,,n04251144,0,0.012,snorkel,0.988,0.988
 image_042223.JPEG,n04251144,snorkel,keep,,n04251144,0,0.039,snorkel,0.961,0.961
@@ -42318,7 +42318,7 @@ image_042316.JPEG,n02206856,bee,keep,,n02206856,1,1.0,snorkel,0.837,0.0
 image_042317.JPEG,n04251144,snorkel,keep,,n04251144,1,0.994,sea slug,0.096,0.006
 image_042318.JPEG,n04251144,snorkel,keep,,n04251144,0,0.02,snorkel,0.98,0.98
 image_042319.JPEG,n04251144,snorkel,keep,,n04251144,0,0.018,snorkel,0.982,0.982
-image_042320.JPEG,n04251144,snorkel,drop,model_confident,n04251144,2,1.455,swimming trunks,0.954,0.045
+image_042320.JPEG,n04251144,snorkel,keep,,n04251144,2,1.455,swimming trunks,0.954,0.045
 image_042321.JPEG,n04562935,water tower,keep,,n04562935,1,1.0,swimming trunks,0.79,0.0
 image_042322.JPEG,n04251144,snorkel,drop,model_confident,n04251144,2,1.49,German shepherd,0.959,0.01
 image_042323.JPEG,n04251144,snorkel,keep,,n04251144,0,0.85,snorkel,0.15,0.15
@@ -42556,7 +42556,7 @@ image_042554.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.985,sandal,0.14,0.015
 image_042555.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.992,nail,0.096,0.008
 image_042556.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.966,basketball,0.181,0.034
 image_042557.JPEG,n03255030,dumbbell,keep,,n03255030,0,0.861,miniskirt,0.272,0.139
-image_042558.JPEG,n03255030,dumbbell,drop,model_confident,n03255030,2,1.463,comic book,0.943,0.037
+image_042558.JPEG,n03255030,dumbbell,keep,,n03255030,2,1.463,comic book,0.943,0.037
 image_042559.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.955,cannon,0.713,0.045
 image_042560.JPEG,n03255030,dumbbell,keep,,n03255030,1,1.0,gasmask,0.453,0.0
 image_042561.JPEG,n03255030,dumbbell,keep,,n03255030,0,0.258,dumbbell,0.742,0.742
@@ -42653,7 +42653,7 @@ image_042651.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.949,projectile,0.326,0.
 image_042652.JPEG,n03255030,dumbbell,keep,,n03255030,0,0.83,volleyball,0.281,0.17
 image_042653.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.913,nail,0.243,0.087
 image_042654.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.999,ice lolly,0.669,0.001
-image_042655.JPEG,n03255030,dumbbell,drop,model_confident,n03255030,2,1.473,swimming trunks,0.933,0.027
+image_042655.JPEG,n03255030,dumbbell,keep,,n03255030,2,1.473,swimming trunks,0.933,0.027
 image_042656.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.975,gasmask,0.697,0.025
 image_042657.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.971,basketball,0.703,0.029
 image_042658.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.994,organ,0.671,0.006
@@ -42876,7 +42876,7 @@ image_042874.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.997,boa constrictor,0.3
 image_042875.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.995,snorkel,0.185,0.005
 image_042876.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.986,nail,0.1,0.014
 image_042877.JPEG,n03255030,dumbbell,keep,,n03255030,0,0.026,dumbbell,0.974,0.974
-image_042878.JPEG,n03255030,dumbbell,drop,model_confident,n03255030,2,1.435,nail,0.918,0.065
+image_042878.JPEG,n03255030,dumbbell,keep,,n03255030,2,1.435,nail,0.918,0.065
 image_042879.JPEG,n03255030,dumbbell,keep,,n03255030,1,0.996,boa constrictor,0.196,0.004
 image_042880.JPEG,n03255030,dumbbell,keep,,n03255030,1,1.0,jellyfish,0.127,0.0
 image_042881.JPEG,n03255030,dumbbell,keep,,n03255030,0,0.186,dumbbell,0.814,0.814
@@ -42987,7 +42987,7 @@ image_042985.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.974,birdhouse,0.332,0.
 image_042986.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.317,stopwatch,0.683,0.683
 image_042987.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.117,stopwatch,0.883,0.883
 image_042988.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.002,stopwatch,0.998,0.998
-image_042989.JPEG,n04328186,stopwatch,drop,model_confident,n04328186,2,1.449,iPod,0.922,0.051
+image_042989.JPEG,n04328186,stopwatch,keep,,n04328186,2,1.449,iPod,0.922,0.051
 image_042990.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.906,magnetic compass,0.814,0.094
 image_042991.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.035,stopwatch,0.965,0.965
 image_042992.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.576,stopwatch,0.424,0.424
@@ -43015,7 +43015,7 @@ image_043013.JPEG,n04259630,sombrero,keep,,n04259630,1,1.0,stopwatch,0.282,0.0
 image_043014.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.597,stopwatch,0.403,0.403
 image_043015.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.999,magnetic compass,0.898,0.001
 image_043016.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.908,magnetic compass,0.535,0.092
-image_043017.JPEG,n04328186,stopwatch,drop,model_confident,n04328186,2,1.431,iPod,0.914,0.069
+image_043017.JPEG,n04328186,stopwatch,keep,,n04328186,2,1.431,iPod,0.914,0.069
 image_043018.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.157,stopwatch,0.843,0.843
 image_043019.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.05,stopwatch,0.95,0.95
 image_043020.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.03,stopwatch,0.97,0.97
@@ -43053,7 +43053,7 @@ image_043051.JPEG,n04328186,stopwatch,drop,model_confident,n04328186,2,1.499,bee
 image_043052.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.998,remote control,0.369,0.002
 image_043053.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.034,stopwatch,0.966,0.966
 image_043054.JPEG,n02106662,German shepherd,keep,,n02106662,1,0.996,jellyfish,0.829,0.004
-image_043055.JPEG,n04328186,stopwatch,drop,model_confident,n04328186,2,1.479,frying pan,0.969,0.021
+image_043055.JPEG,n04328186,stopwatch,keep,,n04328186,2,1.479,frying pan,0.969,0.021
 image_043056.JPEG,n03388043,fountain,drop,model_confident,n03388043,2,1.5,stopwatch,0.962,0.0
 image_043057.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.943,gasmask,0.299,0.057
 image_043058.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.595,stopwatch,0.405,0.405
@@ -43191,7 +43191,7 @@ image_043189.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.004,stopwatch,0.996,0.
 image_043190.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.967,bullfrog,0.178,0.033
 image_043191.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.692,stopwatch,0.308,0.308
 image_043192.JPEG,n04328186,stopwatch,keep,,n04328186,1,0.997,nail,0.848,0.003
-image_043193.JPEG,n04328186,stopwatch,drop,model_confident,n04328186,2,1.448,magnetic compass,0.901,0.052
+image_043193.JPEG,n04328186,stopwatch,keep,,n04328186,2,1.448,magnetic compass,0.901,0.052
 image_043194.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.413,stopwatch,0.587,0.587
 image_043195.JPEG,n07579787,plate,keep,,n07579787,1,1.0,stopwatch,0.824,0.0
 image_043196.JPEG,n04328186,stopwatch,keep,,n04328186,0,0.003,stopwatch,0.997,0.997
@@ -43402,7 +43402,7 @@ image_043400.JPEG,n02815834,beaker,keep,,n02815834,0,0.081,beaker,0.919,0.919
 image_043401.JPEG,n02815834,beaker,keep,,n02815834,0,0.267,beaker,0.733,0.733
 image_043402.JPEG,n02815834,beaker,keep,,n02815834,0,0.031,beaker,0.969,0.969
 image_043403.JPEG,n02815834,beaker,keep,,n02815834,0,0.412,beaker,0.588,0.588
-image_043404.JPEG,n02815834,beaker,drop,model_confident,n02815834,2,1.463,water jug,0.958,0.037
+image_043404.JPEG,n02815834,beaker,keep,,n02815834,2,1.463,water jug,0.958,0.037
 image_043405.JPEG,n02815834,beaker,keep,,n02815834,0,0.006,beaker,0.994,0.994
 image_043406.JPEG,n02815834,beaker,keep,,n02815834,0,0.68,beaker,0.32,0.32
 image_043407.JPEG,n04532106,vestment,drop,model_confident,n04532106,2,1.5,beaker,0.981,0.0
@@ -44827,7 +44827,7 @@ image_044825.JPEG,n02415577,bighorn,keep,,n02415577,0,0.099,bighorn,0.901,0.901
 image_044826.JPEG,n02415577,bighorn,keep,,n02415577,1,0.978,cougar,0.079,0.022
 image_044827.JPEG,n02415577,bighorn,keep,,n02415577,0,0.002,bighorn,0.998,0.998
 image_044828.JPEG,n02415577,bighorn,keep,,n02415577,1,0.985,chimpanzee,0.093,0.015
-image_044829.JPEG,n02415577,bighorn,drop,model_confident,n02415577,2,1.468,cliff,0.925,0.032
+image_044829.JPEG,n02415577,bighorn,keep,,n02415577,2,1.468,cliff,0.925,0.032
 image_044830.JPEG,n02415577,bighorn,keep,,n02415577,0,0.843,bighorn,0.157,0.157
 image_044831.JPEG,n09332890,lakeside,keep,,n09332890,1,1.0,bighorn,0.28,0.0
 image_044832.JPEG,n02415577,bighorn,keep,,n02415577,1,0.98,gazelle,0.477,0.02
@@ -44841,7 +44841,7 @@ image_044839.JPEG,n02415577,bighorn,keep,,n02415577,0,0.104,bighorn,0.896,0.896
 image_044840.JPEG,n02415577,bighorn,keep,,n02415577,1,0.997,viaduct,0.542,0.003
 image_044841.JPEG,n02415577,bighorn,keep,,n02415577,0,0.11,bighorn,0.89,0.89
 image_044842.JPEG,n02415577,bighorn,keep,,n02415577,1,0.993,gazelle,0.856,0.007
-image_044843.JPEG,n02415577,bighorn,drop,model_confident,n02415577,2,1.453,gazelle,0.94,0.047
+image_044843.JPEG,n02415577,bighorn,keep,,n02415577,2,1.453,gazelle,0.94,0.047
 image_044844.JPEG,n02415577,bighorn,keep,,n02415577,1,0.909,Labrador retriever,0.321,0.091
 image_044845.JPEG,n02415577,bighorn,keep,,n02415577,1,0.987,centipede,0.247,0.013
 image_044846.JPEG,n02415577,bighorn,keep,,n02415577,1,0.991,cliff,0.092,0.009
@@ -44885,7 +44885,7 @@ image_044883.JPEG,n02415577,bighorn,keep,,n02415577,0,0.819,teddy,0.185,0.181
 image_044884.JPEG,n02415577,bighorn,keep,,n02415577,0,0.011,bighorn,0.989,0.989
 image_044885.JPEG,n02415577,bighorn,keep,,n02415577,0,0.361,bighorn,0.639,0.639
 image_044886.JPEG,n02415577,bighorn,keep,,n02415577,0,0.727,bighorn,0.273,0.273
-image_044887.JPEG,n02415577,bighorn,drop,model_confident,n02415577,2,1.438,Labrador retriever,0.916,0.062
+image_044887.JPEG,n02415577,bighorn,keep,,n02415577,2,1.438,Labrador retriever,0.916,0.062
 image_044888.JPEG,n02415577,bighorn,keep,,n02415577,0,0.047,bighorn,0.953,0.953
 image_044889.JPEG,n02415577,bighorn,keep,,n02415577,0,0.812,bighorn,0.188,0.188
 image_044890.JPEG,n02415577,bighorn,keep,,n02415577,1,0.952,brown bear,0.284,0.048
@@ -45976,7 +45976,7 @@ image_045974.JPEG,n02504458,African elephant,keep,,n02504458,1,1.0,sandal,0.497,
 image_045975.JPEG,n03250847,drumstick,keep,,n03250847,1,0.997,acorn,0.068,0.003
 image_045976.JPEG,n03250847,drumstick,keep,,n03250847,0,0.801,wooden spoon,0.338,0.199
 image_045977.JPEG,n03250847,drumstick,keep,,n03250847,0,0.343,drumstick,0.657,0.657
-image_045978.JPEG,n03250847,drumstick,drop,model_confident,n03250847,2,1.44,wooden spoon,0.901,0.06
+image_045978.JPEG,n03250847,drumstick,keep,,n03250847,2,1.44,wooden spoon,0.901,0.06
 image_045979.JPEG,n03250847,drumstick,keep,,n03250847,1,0.996,rocking chair,0.069,0.004
 image_045980.JPEG,n03250847,drumstick,keep,,n03250847,1,1.0,American lobster,0.174,0.0
 image_045981.JPEG,n04254777,sock,keep,,n04254777,1,0.993,sandal,0.809,0.007
@@ -46952,7 +46952,7 @@ image_046950.JPEG,n03980874,poncho,keep,,n03980874,1,0.998,acorn,0.113,0.002
 image_046951.JPEG,n03980874,poncho,keep,,n03980874,1,0.995,mantis,0.412,0.005
 image_046952.JPEG,n03980874,poncho,keep,,n03980874,1,0.997,hog,0.212,0.003
 image_046953.JPEG,n03980874,poncho,keep,,n03980874,0,0.897,cardigan,0.286,0.103
-image_046954.JPEG,n03980874,poncho,drop,model_confident,n03980874,2,1.475,fur coat,0.91,0.025
+image_046954.JPEG,n03980874,poncho,keep,,n03980874,2,1.475,fur coat,0.91,0.025
 image_046955.JPEG,n03980874,poncho,keep,,n03980874,1,0.998,teapot,0.149,0.002
 image_046956.JPEG,n03980874,poncho,keep,,n03980874,0,0.24,poncho,0.76,0.76
 image_046957.JPEG,n03980874,poncho,keep,,n03980874,0,0.326,poncho,0.674,0.674
@@ -47669,7 +47669,7 @@ image_047667.JPEG,n02395406,hog,keep,,n02395406,1,0.955,ox,0.582,0.045
 image_047668.JPEG,n02395406,hog,keep,,n02395406,1,0.986,ox,0.233,0.014
 image_047669.JPEG,n02395406,hog,keep,,n02395406,0,0.9,orangutan,0.216,0.1
 image_047670.JPEG,n02395406,hog,keep,,n02395406,0,0.784,hog,0.216,0.216
-image_047671.JPEG,n02395406,hog,drop,model_confident,n02395406,2,1.471,Labrador retriever,0.949,0.029
+image_047671.JPEG,n02395406,hog,keep,,n02395406,2,1.471,Labrador retriever,0.949,0.029
 image_047672.JPEG,n02395406,hog,keep,,n02395406,0,0.897,Egyptian cat,0.293,0.103
 image_047673.JPEG,n02395406,hog,keep,,n02395406,0,0.89,Labrador retriever,0.182,0.11
 image_047674.JPEG,n02395406,hog,keep,,n02395406,1,0.969,guinea pig,0.27,0.031
@@ -47865,7 +47865,7 @@ image_047863.JPEG,n04532106,vestment,keep,,n04532106,0,0.277,vestment,0.723,0.72
 image_047864.JPEG,n04532106,vestment,keep,,n04532106,1,0.995,fur coat,0.858,0.005
 image_047865.JPEG,n04532106,vestment,keep,,n04532106,1,0.92,broom,0.298,0.08
 image_047866.JPEG,n04532106,vestment,keep,,n04532106,0,0.35,vestment,0.65,0.65
-image_047867.JPEG,n04532106,vestment,drop,model_confident,n04532106,2,1.462,kimono,0.912,0.038
+image_047867.JPEG,n04532106,vestment,keep,,n04532106,2,1.462,kimono,0.912,0.038
 image_047868.JPEG,n04532106,vestment,keep,,n04532106,1,0.942,cardigan,0.272,0.058
 image_047869.JPEG,n04532106,vestment,keep,,n04532106,1,0.992,oboe,0.41,0.008
 image_047870.JPEG,n04532106,vestment,keep,,n04532106,0,0.204,vestment,0.796,0.796
@@ -49053,7 +49053,7 @@ image_049051.JPEG,n02917067,bullet train,keep,,n02917067,1,0.979,viaduct,0.389,0
 image_049052.JPEG,n02917067,bullet train,keep,,n02917067,0,0.068,bullet train,0.932,0.932
 image_049053.JPEG,n02917067,bullet train,keep,,n02917067,0,0.453,bullet train,0.547,0.547
 image_049054.JPEG,n03424325,gasmask,drop,model_confident,n03424325,2,1.5,bullet train,0.992,0.0
-image_049055.JPEG,n02917067,bullet train,drop,model_confident,n02917067,2,1.476,king penguin,0.926,0.024
+image_049055.JPEG,n02917067,bullet train,keep,,n02917067,2,1.476,king penguin,0.926,0.024
 image_049056.JPEG,n02917067,bullet train,keep,,n02917067,1,0.935,bathtub,0.077,0.065
 image_049057.JPEG,n02917067,bullet train,keep,,n02917067,0,0.002,bullet train,0.998,0.998
 image_049058.JPEG,n02917067,bullet train,keep,,n02917067,1,0.998,thatch,0.462,0.002
@@ -49615,7 +49615,7 @@ image_049613.JPEG,n02927161,butcher shop,keep,,n02927161,1,0.98,dining table,0.2
 image_049614.JPEG,n02927161,butcher shop,keep,,n02927161,1,0.999,military uniform,0.094,0.001
 image_049615.JPEG,n02927161,butcher shop,keep,,n02927161,0,0.436,butcher shop,0.564,0.564
 image_049616.JPEG,n02927161,butcher shop,keep,,n02927161,1,0.992,spiny lobster,0.236,0.008
-image_049617.JPEG,n02927161,butcher shop,drop,model_confident,n02927161,2,1.48,confectionery,0.967,0.02
+image_049617.JPEG,n02927161,butcher shop,keep,,n02927161,2,1.48,confectionery,0.967,0.02
 image_049618.JPEG,n04074963,remote control,keep,,n04074963,1,1.0,butcher shop,0.738,0.0
 image_049619.JPEG,n02927161,butcher shop,keep,,n02927161,1,0.942,jinrikisha,0.473,0.058
 image_049620.JPEG,n02927161,butcher shop,keep,,n02927161,1,0.965,thatch,0.421,0.035
@@ -50428,7 +50428,7 @@ image_050426.JPEG,n02802426,basketball,keep,,n02802426,1,0.971,snail,0.573,0.029
 image_050427.JPEG,n02802426,basketball,keep,,n02802426,1,0.908,volleyball,0.625,0.092
 image_050428.JPEG,n02802426,basketball,keep,,n02802426,0,0.257,basketball,0.743,0.743
 image_050429.JPEG,n02802426,basketball,keep,,n02802426,1,0.992,dragonfly,0.19,0.008
-image_050430.JPEG,n02802426,basketball,drop,model_confident,n02802426,2,1.438,volleyball,0.933,0.062
+image_050430.JPEG,n02802426,basketball,keep,,n02802426,2,1.438,volleyball,0.933,0.062
 image_050431.JPEG,n02802426,basketball,keep,,n02802426,1,0.96,volleyball,0.614,0.04
 image_050432.JPEG,n02802426,basketball,keep,,n02802426,0,0.007,basketball,0.993,0.993
 image_050433.JPEG,n02802426,basketball,keep,,n02802426,1,0.999,police van,0.354,0.001
@@ -50475,7 +50475,7 @@ image_050473.JPEG,n02802426,basketball,keep,,n02802426,0,0.141,basketball,0.859,
 image_050474.JPEG,n02802426,basketball,keep,,n02802426,0,0.201,basketball,0.799,0.799
 image_050475.JPEG,n02802426,basketball,keep,,n02802426,1,1.0,beer bottle,0.632,0.0
 image_050476.JPEG,n02802426,basketball,keep,,n02802426,1,0.994,standard poodle,0.179,0.006
-image_050477.JPEG,n02802426,basketball,drop,model_confident,n02802426,2,1.46,volleyball,0.914,0.04
+image_050477.JPEG,n02802426,basketball,keep,,n02802426,2,1.46,volleyball,0.914,0.04
 image_050478.JPEG,n02802426,basketball,keep,,n02802426,1,0.997,kimono,0.191,0.003
 image_050479.JPEG,n02802426,basketball,keep,,n02802426,1,0.993,jinrikisha,0.323,0.007
 image_050480.JPEG,n02802426,basketball,keep,,n02802426,0,0.762,basketball,0.238,0.238
@@ -50582,7 +50582,7 @@ image_050580.JPEG,n02802426,basketball,keep,,n02802426,1,0.989,volleyball,0.891,
 image_050581.JPEG,n02132136,brown bear,keep,,n02132136,1,1.0,volleyball,0.087,0.0
 image_050582.JPEG,n02802426,basketball,keep,,n02802426,0,0.147,basketball,0.853,0.853
 image_050583.JPEG,n02802426,basketball,keep,,n02802426,1,0.997,cannon,0.477,0.003
-image_050584.JPEG,n02802426,basketball,drop,model_confident,n02802426,2,1.462,volleyball,0.959,0.038
+image_050584.JPEG,n02802426,basketball,keep,,n02802426,2,1.462,volleyball,0.959,0.038
 image_050585.JPEG,n02802426,basketball,keep,,n02802426,0,0.855,swimming trunks,0.242,0.145
 image_050586.JPEG,n02802426,basketball,keep,,n02802426,1,0.999,koala,0.387,0.001
 image_050587.JPEG,n02802426,basketball,keep,,n02802426,1,0.961,plunger,0.438,0.039
@@ -50793,7 +50793,7 @@ image_050791.JPEG,n02437312,Arabian camel,keep,,n02437312,0,0.029,Arabian camel,
 image_050792.JPEG,n02437312,Arabian camel,keep,,n02437312,0,0.149,Arabian camel,0.851,0.851
 image_050793.JPEG,n02099712,Labrador retriever,drop,model_confident,n02099712,2,1.5,Arabian camel,0.967,0.0
 image_050794.JPEG,n04179913,sewing machine,keep,,n04179913,1,1.0,rocking chair,0.542,0.0
-image_050795.JPEG,n02437312,Arabian camel,drop,model_confident,n02437312,2,1.475,ox,0.954,0.025
+image_050795.JPEG,n02437312,Arabian camel,keep,,n02437312,2,1.475,ox,0.954,0.025
 image_050796.JPEG,n02437312,Arabian camel,keep,,n02437312,0,0.024,Arabian camel,0.976,0.976
 image_050797.JPEG,n02437312,Arabian camel,keep,,n02437312,1,0.999,barn,0.274,0.001
 image_050798.JPEG,n02437312,Arabian camel,keep,,n02437312,1,0.984,trolleybus,0.106,0.016
@@ -50966,7 +50966,7 @@ image_050964.JPEG,n03026506,Christmas stocking,keep,,n03026506,1,0.915,sock,0.39
 image_050965.JPEG,n03026506,Christmas stocking,keep,,n03026506,1,1.0,barbershop,0.686,0.0
 image_050966.JPEG,n03026506,Christmas stocking,keep,,n03026506,1,0.999,sock,0.665,0.001
 image_050967.JPEG,n03026506,Christmas stocking,keep,,n03026506,0,0.005,Christmas stocking,0.995,0.995
-image_050968.JPEG,n03026506,Christmas stocking,drop,model_confident,n03026506,2,1.462,poncho,0.957,0.038
+image_050968.JPEG,n03026506,Christmas stocking,keep,,n03026506,2,1.462,poncho,0.957,0.038
 image_050969.JPEG,n03026506,Christmas stocking,keep,,n03026506,1,0.999,bell pepper,0.7,0.001
 image_050970.JPEG,n02963159,cardigan,keep,,n02963159,1,1.0,candle,0.798,0.0
 image_050971.JPEG,n03026506,Christmas stocking,keep,,n03026506,0,0.334,Christmas stocking,0.666,0.666
@@ -51002,7 +51002,7 @@ image_051000.JPEG,n03026506,Christmas stocking,keep,,n03026506,0,0.331,Christmas
 image_051001.JPEG,n03100240,convertible,keep,,n03100240,1,0.929,sports car,0.802,0.071
 image_051002.JPEG,n03100240,convertible,keep,,n03100240,1,0.981,police van,0.164,0.019
 image_051003.JPEG,n03100240,convertible,keep,,n03100240,1,0.964,police van,0.141,0.036
-image_051004.JPEG,n03100240,convertible,drop,model_confident,n03100240,2,1.453,sports car,0.944,0.047
+image_051004.JPEG,n03100240,convertible,keep,,n03100240,2,1.453,sports car,0.944,0.047
 image_051005.JPEG,n04501370,turnstile,keep,,n04501370,1,1.0,alp,0.275,0.0
 image_051006.JPEG,n03100240,convertible,keep,,n03100240,1,0.992,sports car,0.453,0.008
 image_051007.JPEG,n03544143,hourglass,keep,,n03544143,1,1.0,sports car,0.466,0.0
@@ -51058,7 +51058,7 @@ image_051056.JPEG,n03100240,convertible,keep,,n03100240,0,0.355,convertible,0.64
 image_051057.JPEG,n03100240,convertible,keep,,n03100240,1,0.923,boa constrictor,0.221,0.077
 image_051058.JPEG,n03100240,convertible,keep,,n03100240,0,0.34,convertible,0.66,0.66
 image_051059.JPEG,n03100240,convertible,keep,,n03100240,0,0.016,convertible,0.984,0.984
-image_051060.JPEG,n03100240,convertible,drop,model_confident,n03100240,2,1.408,sports car,0.903,0.092
+image_051060.JPEG,n03100240,convertible,keep,,n03100240,2,1.408,sports car,0.903,0.092
 image_051061.JPEG,n03100240,convertible,keep,,n03100240,1,0.907,sports car,0.796,0.093
 image_051062.JPEG,n03100240,convertible,keep,,n03100240,1,0.997,lifeboat,0.241,0.003
 image_051063.JPEG,n03100240,convertible,keep,,n03100240,0,0.506,convertible,0.494,0.494
@@ -51067,7 +51067,7 @@ image_051065.JPEG,n03100240,convertible,keep,,n03100240,1,0.983,barn,0.43,0.017
 image_051066.JPEG,n03100240,convertible,keep,,n03100240,0,0.885,limousine,0.817,0.115
 image_051067.JPEG,n03100240,convertible,drop,model_confident,n03100240,2,1.497,sports car,0.96,0.003
 image_051068.JPEG,n03100240,convertible,keep,,n03100240,0,0.107,convertible,0.893,0.893
-image_051069.JPEG,n03100240,convertible,drop,model_confident,n03100240,2,1.423,sports car,0.908,0.077
+image_051069.JPEG,n03100240,convertible,keep,,n03100240,2,1.423,sports car,0.908,0.077
 image_051070.JPEG,n07747607,orange,keep,,n07747607,1,1.0,sports car,0.185,0.0
 image_051071.JPEG,n03100240,convertible,keep,,n03100240,1,0.995,police van,0.338,0.005
 image_051072.JPEG,n03100240,convertible,keep,,n03100240,0,0.83,limousine,0.383,0.17
@@ -51109,7 +51109,7 @@ image_051107.JPEG,n04596742,wok,keep,,n04596742,1,1.0,police van,0.555,0.0
 image_051108.JPEG,n03100240,convertible,keep,,n03100240,1,0.953,sports car,0.679,0.047
 image_051109.JPEG,n03100240,convertible,keep,,n03100240,0,0.851,sports car,0.778,0.149
 image_051110.JPEG,n03355925,flagpole,drop,model_confident,n03355925,2,1.5,convertible,0.961,0.0
-image_051111.JPEG,n03100240,convertible,drop,model_confident,n03100240,2,1.472,sports car,0.969,0.028
+image_051111.JPEG,n03100240,convertible,keep,,n03100240,2,1.472,sports car,0.969,0.028
 image_051112.JPEG,n03100240,convertible,keep,,n03100240,1,0.989,bathtub,0.432,0.011
 image_051113.JPEG,n03100240,convertible,keep,,n03100240,1,0.968,moving van,0.128,0.032
 image_051114.JPEG,n03100240,convertible,keep,,n03100240,1,0.999,birdhouse,0.206,0.001
@@ -51191,7 +51191,7 @@ image_051189.JPEG,n03100240,convertible,drop,model_confident,n03100240,2,1.497,s
 image_051190.JPEG,n03100240,convertible,keep,,n03100240,0,0.679,sports car,0.646,0.321
 image_051191.JPEG,n03100240,convertible,keep,,n03100240,0,0.363,convertible,0.637,0.637
 image_051192.JPEG,n03100240,convertible,keep,,n03100240,0,0.72,sports car,0.706,0.28
-image_051193.JPEG,n03100240,convertible,drop,model_confident,n03100240,2,1.464,beach wagon,0.95,0.036
+image_051193.JPEG,n03100240,convertible,keep,,n03100240,2,1.464,beach wagon,0.95,0.036
 image_051194.JPEG,n03100240,convertible,keep,,n03100240,0,0.716,limousine,0.32,0.284
 image_051195.JPEG,n03100240,convertible,keep,,n03100240,1,0.92,limousine,0.735,0.08
 image_051196.JPEG,n03977966,police van,keep,,n03977966,1,0.964,sports car,0.523,0.036
@@ -51352,7 +51352,7 @@ image_051350.JPEG,n02233338,cockroach,keep,,n02233338,0,0.297,cockroach,0.703,0.
 image_051351.JPEG,n02233338,cockroach,keep,,n02233338,0,0.103,cockroach,0.897,0.897
 image_051352.JPEG,n02233338,cockroach,keep,,n02233338,0,0.668,cockroach,0.332,0.332
 image_051353.JPEG,n02233338,cockroach,keep,,n02233338,0,0.778,fly,0.612,0.222
-image_051354.JPEG,n02233338,cockroach,drop,model_confident,n02233338,2,1.475,fly,0.945,0.025
+image_051354.JPEG,n02233338,cockroach,keep,,n02233338,2,1.475,fly,0.945,0.025
 image_051355.JPEG,n02233338,cockroach,keep,,n02233338,1,0.982,tailed frog,0.445,0.018
 image_051356.JPEG,n02233338,cockroach,keep,,n02233338,1,0.995,Persian cat,0.074,0.005
 image_051357.JPEG,n02233338,cockroach,keep,,n02233338,0,0.357,cockroach,0.643,0.643
@@ -51914,7 +51914,7 @@ image_051912.JPEG,n12267677,acorn,keep,,n12267677,1,0.943,orangutan,0.281,0.057
 image_051913.JPEG,n12267677,acorn,keep,,n12267677,1,0.954,ladybug,0.228,0.046
 image_051914.JPEG,n12267677,acorn,keep,,n12267677,0,0.784,acorn,0.216,0.216
 image_051915.JPEG,n12267677,acorn,keep,,n12267677,1,0.902,coral reef,0.155,0.098
-image_051916.JPEG,n12267677,acorn,drop,model_confident,n12267677,2,1.472,lemon,0.908,0.028
+image_051916.JPEG,n12267677,acorn,keep,,n12267677,2,1.472,lemon,0.908,0.028
 image_051917.JPEG,n12267677,acorn,keep,,n12267677,1,0.998,mantis,0.109,0.002
 image_051918.JPEG,n12267677,acorn,keep,,n12267677,1,0.998,maypole,0.321,0.002
 image_051919.JPEG,n12267677,acorn,keep,,n12267677,0,0.32,acorn,0.68,0.68
@@ -51984,7 +51984,7 @@ image_051982.JPEG,n12267677,acorn,keep,,n12267677,1,0.931,sulphur butterfly,0.64
 image_051983.JPEG,n12267677,acorn,keep,,n12267677,1,0.982,bullfrog,0.246,0.018
 image_051984.JPEG,n12267677,acorn,keep,,n12267677,0,0.851,coral reef,0.234,0.149
 image_051985.JPEG,n12267677,acorn,keep,,n12267677,0,0.233,acorn,0.767,0.767
-image_051986.JPEG,n12267677,acorn,drop,model_confident,n12267677,2,1.462,bullfrog,0.926,0.038
+image_051986.JPEG,n12267677,acorn,keep,,n12267677,2,1.462,bullfrog,0.926,0.038
 image_051987.JPEG,n12267677,acorn,keep,,n12267677,0,0.437,acorn,0.563,0.563
 image_051988.JPEG,n12267677,acorn,keep,,n12267677,1,0.966,lemon,0.806,0.034
 image_051989.JPEG,n12267677,acorn,keep,,n12267677,0,0.223,acorn,0.777,0.777
@@ -52924,7 +52924,7 @@ image_052922.JPEG,n02837789,bikini,keep,,n02837789,0,0.747,bikini,0.253,0.253
 image_052923.JPEG,n02837789,bikini,keep,,n02837789,0,0.064,bikini,0.936,0.936
 image_052924.JPEG,n02837789,bikini,keep,,n02837789,0,0.3,bikini,0.7,0.7
 image_052925.JPEG,n02837789,bikini,keep,,n02837789,1,0.997,swimming trunks,0.046,0.003
-image_052926.JPEG,n02837789,bikini,drop,model_confident,n02837789,2,1.48,swimming trunks,0.927,0.02
+image_052926.JPEG,n02837789,bikini,keep,,n02837789,2,1.48,swimming trunks,0.927,0.02
 image_052927.JPEG,n02837789,bikini,keep,,n02837789,1,1.0,potter's wheel,0.342,0.0
 image_052928.JPEG,n02837789,bikini,keep,,n02837789,0,0.009,bikini,0.991,0.991
 image_052929.JPEG,n02837789,bikini,keep,,n02837789,0,0.023,bikini,0.977,0.977
@@ -53082,7 +53082,7 @@ image_053080.JPEG,n02509815,lesser panda,keep,,n02509815,0,0.0,lesser panda,1.0,
 image_053081.JPEG,n09256479,coral reef,drop,model_confident,n09256479,2,1.5,lesser panda,0.964,0.0
 image_053082.JPEG,n02509815,lesser panda,keep,,n02509815,0,0.002,lesser panda,0.998,0.998
 image_053083.JPEG,n02509815,lesser panda,keep,,n02509815,0,0.002,lesser panda,0.998,0.998
-image_053084.JPEG,n02509815,lesser panda,drop,model_confident,n02509815,2,1.449,guinea pig,0.903,0.051
+image_053084.JPEG,n02509815,lesser panda,keep,,n02509815,2,1.449,guinea pig,0.903,0.051
 image_053085.JPEG,n02509815,lesser panda,keep,,n02509815,0,0.419,lesser panda,0.581,0.581
 image_053086.JPEG,n02509815,lesser panda,keep,,n02509815,1,0.995,German shepherd,0.165,0.005
 image_053087.JPEG,n02509815,lesser panda,keep,,n02509815,1,0.946,baboon,0.191,0.054
@@ -53427,7 +53427,7 @@ image_053425.JPEG,n02206856,bee,keep,,n02206856,1,0.987,goldfish,0.572,0.013
 image_053426.JPEG,n04597913,wooden spoon,keep,,n04597913,1,0.994,goldfish,0.093,0.006
 image_053427.JPEG,n01950731,sea slug,keep,,n01950731,1,0.928,tarantula,0.499,0.072
 image_053428.JPEG,n01950731,sea slug,keep,,n01950731,1,0.991,bee,0.107,0.009
-image_053429.JPEG,n01950731,sea slug,drop,model_confident,n01950731,2,1.464,sea cucumber,0.921,0.036
+image_053429.JPEG,n01950731,sea slug,keep,,n01950731,2,1.464,sea cucumber,0.921,0.036
 image_053430.JPEG,n01950731,sea slug,keep,,n01950731,1,0.957,flagpole,0.564,0.043
 image_053431.JPEG,n01950731,sea slug,keep,,n01950731,1,1.0,sea cucumber,0.693,0.0
 image_053432.JPEG,n01950731,sea slug,keep,,n01950731,1,1.0,convertible,0.453,0.0
@@ -53467,7 +53467,7 @@ image_053465.JPEG,n01950731,sea slug,keep,,n01950731,1,0.989,confectionery,0.289
 image_053466.JPEG,n01950731,sea slug,keep,,n01950731,1,0.996,lemon,0.514,0.004
 image_053467.JPEG,n01950731,sea slug,keep,,n01950731,0,0.016,sea slug,0.984,0.984
 image_053468.JPEG,n01950731,sea slug,keep,,n01950731,1,0.994,slug,0.737,0.006
-image_053469.JPEG,n01950731,sea slug,drop,model_confident,n01950731,2,1.461,sea cucumber,0.941,0.039
+image_053469.JPEG,n01950731,sea slug,keep,,n01950731,2,1.461,sea cucumber,0.941,0.039
 image_053470.JPEG,n01950731,sea slug,keep,,n01950731,1,0.942,sea cucumber,0.156,0.058
 image_053471.JPEG,n01950731,sea slug,keep,,n01950731,1,0.947,coral reef,0.608,0.053
 image_053472.JPEG,n01950731,sea slug,keep,,n01950731,1,0.974,volleyball,0.083,0.026
@@ -53816,7 +53816,7 @@ image_053814.JPEG,n03085013,computer keyboard,keep,,n03085013,1,1.0,standard poo
 image_053815.JPEG,n03085013,computer keyboard,keep,,n03085013,1,0.974,brass,0.713,0.026
 image_053816.JPEG,n03085013,computer keyboard,keep,,n03085013,1,0.978,refrigerator,0.154,0.022
 image_053817.JPEG,n03085013,computer keyboard,keep,,n03085013,0,0.055,computer keyboard,0.945,0.945
-image_053818.JPEG,n03085013,computer keyboard,drop,model_confident,n03085013,2,1.443,bannister,0.934,0.057
+image_053818.JPEG,n03085013,computer keyboard,keep,,n03085013,2,1.443,bannister,0.934,0.057
 image_053819.JPEG,n03085013,computer keyboard,keep,,n03085013,1,0.969,wok,0.29,0.031
 image_053820.JPEG,n03085013,computer keyboard,keep,,n03085013,1,1.0,centipede,0.389,0.0
 image_053821.JPEG,n03085013,computer keyboard,keep,,n03085013,0,0.006,computer keyboard,0.994,0.994
@@ -53973,7 +53973,7 @@ image_053971.JPEG,n02963159,cardigan,keep,,n02963159,1,0.999,albatross,0.205,0.0
 image_053972.JPEG,n03085013,computer keyboard,keep,,n03085013,1,0.994,dragonfly,0.27,0.006
 image_053973.JPEG,n03085013,computer keyboard,keep,,n03085013,1,0.969,abacus,0.272,0.031
 image_053974.JPEG,n03085013,computer keyboard,keep,,n03085013,1,0.999,volleyball,0.371,0.001
-image_053975.JPEG,n03085013,computer keyboard,drop,model_confident,n03085013,2,1.434,bannister,0.905,0.066
+image_053975.JPEG,n03085013,computer keyboard,keep,,n03085013,2,1.434,bannister,0.905,0.066
 image_053976.JPEG,n03085013,computer keyboard,keep,,n03085013,0,0.015,computer keyboard,0.985,0.985
 image_053977.JPEG,n03085013,computer keyboard,keep,,n03085013,0,0.056,computer keyboard,0.944,0.944
 image_053978.JPEG,n03085013,computer keyboard,keep,,n03085013,0,0.878,computer keyboard,0.122,0.122
@@ -54254,7 +54254,7 @@ image_054252.JPEG,n04074963,remote control,keep,,n04074963,1,0.996,cliff,0.067,0
 image_054253.JPEG,n04465501,tractor,drop,model_confident,n04465501,2,1.5,remote control,0.956,0.0
 image_054254.JPEG,n04074963,remote control,keep,,n04074963,1,0.999,sandal,0.488,0.001
 image_054255.JPEG,n02056570,king penguin,keep,,n02056570,1,0.999,umbrella,0.206,0.001
-image_054256.JPEG,n04074963,remote control,drop,model_confident,n04074963,2,1.458,iPod,0.935,0.042
+image_054256.JPEG,n04074963,remote control,keep,,n04074963,2,1.458,iPod,0.935,0.042
 image_054257.JPEG,n04074963,remote control,keep,,n04074963,0,0.437,remote control,0.563,0.563
 image_054258.JPEG,n04074963,remote control,keep,,n04074963,0,0.684,remote control,0.316,0.316
 image_054259.JPEG,n04074963,remote control,keep,,n04074963,1,1.0,hourglass,0.247,0.0
@@ -54415,7 +54415,7 @@ image_054413.JPEG,n02002724,black stork,keep,,n02002724,1,0.992,computer keyboar
 image_054414.JPEG,n04371430,swimming trunks,keep,,n04371430,1,0.998,tailed frog,0.137,0.002
 image_054415.JPEG,n02841315,binoculars,keep,,n02841315,1,1.0,nail,0.08,0.0
 image_054416.JPEG,n02002724,black stork,keep,,n02002724,1,0.991,ladybug,0.301,0.009
-image_054417.JPEG,n02002724,black stork,drop,model_confident,n02002724,2,1.476,albatross,0.911,0.024
+image_054417.JPEG,n02002724,black stork,keep,,n02002724,2,1.476,albatross,0.911,0.024
 image_054418.JPEG,n02002724,black stork,keep,,n02002724,0,0.285,black stork,0.715,0.715
 image_054419.JPEG,n02002724,black stork,keep,,n02002724,0,0.143,black stork,0.857,0.857
 image_054420.JPEG,n02002724,black stork,keep,,n02002724,0,0.319,black stork,0.681,0.681
@@ -55011,7 +55011,7 @@ image_055009.JPEG,n04008634,projectile,keep,,n04008634,0,0.857,flagpole,0.383,0.
 image_055010.JPEG,n04008634,projectile,keep,,n04008634,1,0.999,rocking chair,0.705,0.001
 image_055011.JPEG,n04008634,projectile,keep,,n04008634,1,0.997,cannon,0.515,0.003
 image_055012.JPEG,n04008634,projectile,keep,,n04008634,1,0.999,bullfrog,0.107,0.001
-image_055013.JPEG,n04008634,projectile,drop,model_confident,n04008634,2,1.479,cannon,0.909,0.021
+image_055013.JPEG,n04008634,projectile,keep,,n04008634,2,1.479,cannon,0.909,0.021
 image_055014.JPEG,n04008634,projectile,keep,,n04008634,0,0.825,candle,0.225,0.175
 image_055015.JPEG,n04008634,projectile,keep,,n04008634,0,0.821,pole,0.362,0.179
 image_055016.JPEG,n02504458,African elephant,keep,,n02504458,1,0.999,alp,0.166,0.001
@@ -55108,7 +55108,7 @@ image_055106.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.999,plunger,0.2
 image_055107.JPEG,n03706229,magnetic compass,keep,,n03706229,0,0.143,magnetic compass,0.857,0.857
 image_055108.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.998,stopwatch,0.474,0.002
 image_055109.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.982,potter's wheel,0.498,0.018
-image_055110.JPEG,n03706229,magnetic compass,drop,model_confident,n03706229,2,1.467,stopwatch,0.917,0.033
+image_055110.JPEG,n03706229,magnetic compass,keep,,n03706229,2,1.467,stopwatch,0.917,0.033
 image_055111.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.971,lampshade,0.672,0.029
 image_055112.JPEG,n03706229,magnetic compass,keep,,n03706229,0,0.468,magnetic compass,0.532,0.532
 image_055113.JPEG,n03706229,magnetic compass,keep,,n03706229,0,0.062,magnetic compass,0.938,0.938
@@ -55118,7 +55118,7 @@ image_055116.JPEG,n03706229,magnetic compass,keep,,n03706229,0,0.064,magnetic co
 image_055117.JPEG,n04376876,syringe,keep,,n04376876,1,1.0,potpie,0.378,0.0
 image_055118.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.986,stopwatch,0.295,0.014
 image_055119.JPEG,n03706229,magnetic compass,keep,,n03706229,0,0.405,magnetic compass,0.595,0.595
-image_055120.JPEG,n03706229,magnetic compass,drop,model_confident,n03706229,2,1.453,stopwatch,0.909,0.047
+image_055120.JPEG,n03706229,magnetic compass,keep,,n03706229,2,1.453,stopwatch,0.909,0.047
 image_055121.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.907,iPod,0.397,0.093
 image_055122.JPEG,n03706229,magnetic compass,keep,,n03706229,0,0.849,stopwatch,0.334,0.151
 image_055123.JPEG,n03706229,magnetic compass,keep,,n03706229,1,0.996,stopwatch,0.556,0.004
@@ -55790,7 +55790,7 @@ image_055788.JPEG,n03179701,desk,keep,,n03179701,1,0.998,rocking chair,0.327,0.0
 image_055789.JPEG,n03179701,desk,keep,,n03179701,1,1.0,bannister,0.413,0.0
 image_055790.JPEG,n03179701,desk,keep,,n03179701,0,0.594,desk,0.406,0.406
 image_055791.JPEG,n03179701,desk,keep,,n03179701,0,0.064,desk,0.936,0.936
-image_055792.JPEG,n03179701,desk,drop,model_confident,n03179701,2,1.445,dining table,0.928,0.055
+image_055792.JPEG,n03179701,desk,keep,,n03179701,2,1.445,dining table,0.928,0.055
 image_055793.JPEG,n02281406,sulphur butterfly,keep,,n02281406,1,0.999,lampshade,0.141,0.001
 image_055794.JPEG,n03179701,desk,keep,,n03179701,0,0.542,desk,0.458,0.458
 image_055795.JPEG,n03179701,desk,keep,,n03179701,1,0.999,refrigerator,0.5,0.001
@@ -55805,7 +55805,7 @@ image_055803.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.999,swimming trunk
 image_055804.JPEG,n07711569,mashed potato,keep,,n07711569,1,1.0,bikini,0.079,0.0
 image_055805.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.919,teapot,0.487,0.081
 image_055806.JPEG,n07711569,mashed potato,keep,,n07711569,0,0.701,ice cream,0.414,0.299
-image_055807.JPEG,n07711569,mashed potato,drop,model_confident,n07711569,2,1.466,plate,0.919,0.034
+image_055807.JPEG,n07711569,mashed potato,keep,,n07711569,2,1.466,plate,0.919,0.034
 image_055808.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.991,meat loaf,0.819,0.009
 image_055809.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.983,plate,0.601,0.017
 image_055810.JPEG,n07711569,mashed potato,keep,,n07711569,0,0.794,potpie,0.77,0.206
@@ -55846,7 +55846,7 @@ image_055844.JPEG,n07711569,mashed potato,keep,,n07711569,0,0.693,mashed potato,
 image_055845.JPEG,n07711569,mashed potato,keep,,n07711569,1,1.0,lemon,0.753,0.0
 image_055846.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.975,meat loaf,0.384,0.025
 image_055847.JPEG,n07711569,mashed potato,keep,,n07711569,0,0.865,frying pan,0.371,0.135
-image_055848.JPEG,n07711569,mashed potato,drop,model_confident,n07711569,2,1.476,potpie,0.966,0.024
+image_055848.JPEG,n07711569,mashed potato,keep,,n07711569,2,1.476,potpie,0.966,0.024
 image_055849.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.985,guacamole,0.191,0.015
 image_055850.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.951,bee,0.115,0.049
 image_055851.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.971,wok,0.122,0.029
@@ -55866,7 +55866,7 @@ image_055864.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.996,plate,0.346,0.
 image_055865.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.949,volleyball,0.098,0.051
 image_055866.JPEG,n07711569,mashed potato,keep,,n07711569,0,0.376,mashed potato,0.624,0.624
 image_055867.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.999,potpie,0.462,0.001
-image_055868.JPEG,n07711569,mashed potato,drop,model_confident,n07711569,2,1.464,ice cream,0.903,0.036
+image_055868.JPEG,n07711569,mashed potato,keep,,n07711569,2,1.464,ice cream,0.903,0.036
 image_055869.JPEG,n04507155,umbrella,keep,,n04507155,1,1.0,sea slug,0.514,0.0
 image_055870.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.983,ice cream,0.566,0.017
 image_055871.JPEG,n07711569,mashed potato,keep,,n07711569,1,0.999,guinea pig,0.115,0.001
@@ -56270,7 +56270,7 @@ image_056268.JPEG,n02226429,grasshopper,keep,,n02226429,0,0.5,grasshopper,0.5,0.
 image_056269.JPEG,n02226429,grasshopper,keep,,n02226429,1,1.0,nail,0.855,0.0
 image_056270.JPEG,n02226429,grasshopper,keep,,n02226429,1,0.974,mantis,0.878,0.026
 image_056271.JPEG,n02226429,grasshopper,keep,,n02226429,1,1.0,tarantula,0.47,0.0
-image_056272.JPEG,n02226429,grasshopper,drop,model_confident,n02226429,2,1.475,mantis,0.931,0.025
+image_056272.JPEG,n02226429,grasshopper,keep,,n02226429,2,1.475,mantis,0.931,0.025
 image_056273.JPEG,n02226429,grasshopper,keep,,n02226429,1,1.0,turnstile,0.254,0.0
 image_056274.JPEG,n02226429,grasshopper,keep,,n02226429,1,0.999,bullfrog,0.525,0.001
 image_056275.JPEG,n02226429,grasshopper,keep,,n02226429,0,0.811,mantis,0.308,0.189
@@ -56606,7 +56606,7 @@ image_056604.JPEG,n02231487,walking stick,keep,,n02231487,1,1.0,sulphur butterfl
 image_056605.JPEG,n02231487,walking stick,keep,,n02231487,1,0.999,mantis,0.168,0.001
 image_056606.JPEG,n02231487,walking stick,keep,,n02231487,1,0.992,backpack,0.287,0.008
 image_056607.JPEG,n02268443,dragonfly,keep,,n02268443,1,0.998,cardigan,0.227,0.002
-image_056608.JPEG,n02231487,walking stick,drop,model_confident,n02231487,2,1.436,mantis,0.918,0.064
+image_056608.JPEG,n02231487,walking stick,keep,,n02231487,2,1.436,mantis,0.918,0.064
 image_056609.JPEG,n02231487,walking stick,keep,,n02231487,1,0.999,jellyfish,0.22,0.001
 image_056610.JPEG,n02231487,walking stick,keep,,n02231487,1,0.996,nail,0.363,0.004
 image_056611.JPEG,n02231487,walking stick,keep,,n02231487,1,0.999,mantis,0.782,0.001
@@ -56659,7 +56659,7 @@ image_056657.JPEG,n02231487,walking stick,keep,,n02231487,1,0.987,broom,0.16,0.0
 image_056658.JPEG,n02231487,walking stick,keep,,n02231487,1,0.978,sandal,0.112,0.022
 image_056659.JPEG,n04251144,snorkel,drop,model_confident,n04251144,2,1.5,bannister,0.973,0.0
 image_056660.JPEG,n02231487,walking stick,keep,,n02231487,1,0.942,bannister,0.211,0.058
-image_056661.JPEG,n02231487,walking stick,drop,model_confident,n02231487,2,1.461,mantis,0.933,0.039
+image_056661.JPEG,n02231487,walking stick,keep,,n02231487,2,1.461,mantis,0.933,0.039
 image_056662.JPEG,n02231487,walking stick,keep,,n02231487,1,0.993,boa constrictor,0.152,0.007
 image_056663.JPEG,n02231487,walking stick,keep,,n02231487,0,0.849,walking stick,0.151,0.151
 image_056664.JPEG,n02883205,bow tie,keep,,n02883205,1,0.999,dragonfly,0.298,0.001
@@ -56906,7 +56906,7 @@ image_056904.JPEG,n04259630,sombrero,keep,,n04259630,0,0.396,sombrero,0.604,0.60
 image_056905.JPEG,n04259630,sombrero,keep,,n04259630,1,1.0,gasmask,0.494,0.0
 image_056906.JPEG,n04259630,sombrero,keep,,n04259630,1,0.945,academic gown,0.257,0.055
 image_056907.JPEG,n04259630,sombrero,keep,,n04259630,1,1.0,altar,0.216,0.0
-image_056908.JPEG,n04259630,sombrero,drop,model_confident,n04259630,2,1.451,bow tie,0.927,0.049
+image_056908.JPEG,n04259630,sombrero,keep,,n04259630,2,1.451,bow tie,0.927,0.049
 image_056909.JPEG,n04259630,sombrero,keep,,n04259630,0,0.262,sombrero,0.738,0.738
 image_056910.JPEG,n04259630,sombrero,keep,,n04259630,1,0.998,organ,0.069,0.002
 image_056911.JPEG,n09193705,alp,keep,,n09193705,1,1.0,swimming trunks,0.282,0.0
@@ -57262,7 +57262,7 @@ image_057260.JPEG,n04597913,wooden spoon,keep,,n04597913,1,1.0,go-kart,0.891,0.0
 image_057261.JPEG,n03444034,go-kart,keep,,n03444034,1,0.906,lakeside,0.14,0.094
 image_057262.JPEG,n03444034,go-kart,keep,,n03444034,1,0.969,grasshopper,0.115,0.031
 image_057263.JPEG,n03444034,go-kart,keep,,n03444034,1,0.999,convertible,0.818,0.001
-image_057264.JPEG,n03444034,go-kart,drop,model_confident,n03444034,2,1.441,sports car,0.909,0.059
+image_057264.JPEG,n03444034,go-kart,keep,,n03444034,2,1.441,sports car,0.909,0.059
 image_057265.JPEG,n04008634,projectile,keep,,n04008634,1,0.997,gazelle,0.403,0.003
 image_057266.JPEG,n03444034,go-kart,keep,,n03444034,0,0.275,go-kart,0.725,0.725
 image_057267.JPEG,n03444034,go-kart,keep,,n03444034,0,0.425,go-kart,0.575,0.575
@@ -57542,7 +57542,7 @@ image_057540.JPEG,n02410509,bison,keep,,n02410509,0,0.0,bison,1.0,1.0
 image_057541.JPEG,n02892201,brass,keep,,n02892201,1,0.995,sea cucumber,0.233,0.005
 image_057542.JPEG,n02410509,bison,keep,,n02410509,1,0.981,black stork,0.494,0.019
 image_057543.JPEG,n03393912,freight car,keep,,n03393912,1,1.0,bison,0.611,0.0
-image_057544.JPEG,n02410509,bison,drop,model_confident,n02410509,2,1.478,ox,0.962,0.022
+image_057544.JPEG,n02410509,bison,keep,,n02410509,2,1.478,ox,0.962,0.022
 image_057545.JPEG,n02410509,bison,keep,,n02410509,1,0.973,rugby ball,0.189,0.027
 image_057546.JPEG,n02410509,bison,keep,,n02410509,1,0.976,thatch,0.524,0.024
 image_057547.JPEG,n02410509,bison,keep,,n02410509,0,0.52,bison,0.48,0.48
