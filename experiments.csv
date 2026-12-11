@@ -1,26 +1,35 @@
 run_id,change,motivation,accuracy,top5_accuracy,macro_f1,weighted_f1,params,best_epoch,train_accuracy,train_val_gap,train_loss,val_loss
-E1,baseline CNN,reference point,0.1636,0.3559,0.1009,0.1369,2242056.0,3.0,0.1942,0.0306,,
-E2a,BatchNorm after each Conv (batchnorm=True),"stabilise activations, faster and smoother optimisation than E1",0.099,0.2669,0.036,0.0578,2242952.0,8.0,0.1021,0.0031,4.3022,4.3914
-E2b,Dropout 0.5 on the Dense(256) layer (dropout=0.5),reduce overfitting in the largest layer of the baseline,0.1691,0.3642,0.1012,0.1394,2242056.0,7.0,0.1863,0.0172,3.7847,4.1087
-E2c,"depth=2 (32, 64 filters)",less capacity: does the baseline need 3 blocks?,0.1419,0.3276,0.0883,0.1199,4265352.0,3.0,0.2187,0.0768,3.6843,4.3389
-E2d,"depth=4 (32, 64, 128, 256 filters)",more hierarchical features and a smaller Flatten->Dense head,0.177,0.3785,0.1124,0.1489,1488648.0,4.0,0.1985,0.0215,3.7996,4.0362
 E3,BatchNorm + Dropout 0.5 + depth=4,combine regularisation (dropout) and optimisation (BN) with the best depth (E2d); effects target different problems,0.0093,0.0456,0.0001,0.0002,1490568.0,20.0,0.0093,0.0,5.1614,5.1581
-E3b,depth=4 + Dropout 0.5 (no BatchNorm),BatchNorm hurt in E2a and collapsed in E3,0.1752,0.3716,0.1093,0.1492,1488648.0,10.0,0.2156,0.0404,3.5791,4.0889
-E6,baseline MN,reference point,0.4351,0.6338,0.3889,0.4339,2514184.0,2.0,0.4497,0.0146,,
-E7a,Unfreeze last 10 layers of MN,increase performance,0.4646,0.656,0.4113,0.4556,2514184.0,12.0,0.5962,0.1316,1.8014,2.6622
-E7b,Unfreeze last 20 layers of MN,increase performance,0.4709,0.6627,0.4183,0.4624,2514184.0,12.0,0.6186,0.1476,1.6856,2.6519
-E7c,Unfreeze last 40 layers of MN,increase performance,0.4688,0.6646,0.4135,0.4603,2514184.0,3.0,0.5696,0.1008,1.9511,2.6153
-E7d,Unfreeze last 60 layers of MN,increase performance,0.487,0.6852,0.4334,0.4791,2514184.0,6.0,0.6271,0.1402,1.6732,2.5593
-E8a,Change lr to 1e-6 (with 60 unfrozen layers),decrease overfitting,0.4753,0.6693,0.4194,0.4652,2514184.0,15.0,0.5843,0.109,1.8955,2.6097
-E8b,Change lr to 5e-7 (with 60 unfrozen layers),decrease overfitting,0.4694,0.663,0.4137,0.4593,2514184.0,15.0,0.5667,0.0973,1.9776,2.638
-E9a,Change dropout to 0.5 (60 frozen layers and lr 1e-5),decrease overfitting,0.4904,0.6891,0.4353,0.481,2514184.0,8.0,0.5997,0.1093,1.7867,2.5128
-E9b,Change dropout to 0.4 (60 frozen layers and lr 1e-5),decrease overfitting,0.4877,0.6815,0.4349,0.4787,2514184.0,5.0,0.6062,0.1185,1.7633,2.5626
-E10_combo1,"lr_scheduling = None,weight_decay = 0.0001",hyperparameter tuning,0.4945,0.6895,0.437,0.484,2514184.0,9.0,0.6076,0.1131,1.7385,2.5156
-E10_combo2,"lr_scheduling = None,weight_decay = 1e-05",hyperparameter tuning,0.494,0.6925,0.4377,0.4845,2514184.0,9.0,0.6085,0.1146,1.7327,2.5015
-E10_combo3,"lr_scheduling = 0.2,weight_decay = 0.0",hyperparameter tuning,0.4973,0.6913,0.4407,0.4879,2514184.0,11.0,0.6299,0.1326,1.629,2.5044
-E10_combo4,"lr_scheduling = 0.2,weight_decay = 0.0001",hyperparameter tuning,0.498,0.6968,0.4417,0.4878,2514184.0,12.0,0.6501,0.1521,1.5385,2.5047
-E10_combo5,"lr_scheduling = 0.2,weight_decay = 1e-05",hyperparameter tuning,0.4988,0.697,0.4441,0.4895,2514184.0,13.0,0.6507,0.1519,1.5192,2.5073
-E11a,label_smoothing = 0.05,improve generalization,0.5029,0.6999,0.4472,0.4928,2514184.0,14.0,0.6659,0.163,1.872,2.7353
-E11b,label_smoothing = 0.1,improve generalization,0.5007,0.6981,0.4452,0.4908,2514184.0,14.0,0.6644,0.1636,2.2265,2.963
-E12a,batch_size = 32,test optimization behaviour,0.4955,0.6965,0.4394,0.4856,2514184.0,8.0,0.6245,0.1289,2.0534,2.7332
-E12b,batch_size = 128,test optimization behaviour,0.4972,0.6952,0.4417,0.4873,2514184.0,14.0,0.641,0.1438,1.9887,2.7537
+E1,baseline CNN,reference point,0.164,0.3654,0.1059,0.142,2242056.0,3.0,0.1972,0.0331,,
+E2a,BatchNorm after each Conv (batchnorm=True),"stabilise activations, faster and smoother optimisation than E1",0.0218,0.0991,0.0014,0.0026,2242952.0,12.0,0.0215,-0.0004,4.8954,4.9388
+E2b,Dropout 0.5 on the Dense(256) layer (dropout=0.5),reduce overfitting in the largest layer of the baseline,0.162,0.3657,0.0999,0.1336,2242056.0,7.0,0.1882,0.0263,3.7727,4.0904
+E2c,"depth=2 (32, 64 filters)",less capacity: does the baseline need 3 blocks?,0.1348,0.3213,0.0744,0.1022,4265352.0,2.0,0.1366,0.0018,4.2338,4.2893
+E2d,"depth=4 (32, 64, 128, 256 filters)",more hierarchical features and a smaller Flatten->Dense head,0.1838,0.3941,0.1222,0.1611,1488648.0,5.0,0.2565,0.0727,3.4388,4.0175
+E3a,BatchNorm + Dropout 0.5 + depth=4,combine regularisation (dropout) and optimisation (BN) with the best depth (E2d); effects target different problems,0.0093,0.0457,0.0001,0.0002,1490568.0,20.0,0.0084,-0.0009,5.1611,5.1583
+E3b,depth=4 + Dropout 0.5 (no BatchNorm),BatchNorm hurt in E2a and collapsed in E3a,0.1772,0.3885,0.1069,0.1454,1488648.0,8.0,0.1958,0.0186,3.7435,4.0142
+E6,baseline MN,reference point,0.4427,0.6393,0.3963,0.4371,2514184.0,2.0,0.5034,0.0607,,
+E7a,Unfreeze last 10 layers of MN,increase performance,0.4688,0.6652,0.4224,0.4608,2514184.0,2.0,0.6329,0.1641,1.6739,2.6902
+E7b,Unfreeze last 20 layers of MN,increase performance,0.4687,0.6642,0.4227,0.4605,2514184.0,2.0,0.6359,0.1672,1.6542,2.6974
+E7c,Unfreeze last 40 layers of MN,increase performance,0.477,0.6743,0.4312,0.4713,2514184.0,3.0,0.6603,0.1833,1.5356,2.6737
+E7d,Unfreeze last 60 layers of MN,increase performance,0.4802,0.6754,0.4331,0.4728,2514184.0,2.0,0.6468,0.1666,1.6043,2.6427
+E8a,Change lr to 1e-6 (with 60 unfrozen layers),decrease overfitting,0.4808,0.6765,0.4333,0.4727,2514184.0,13.0,0.6676,0.1868,1.5114,2.6574
+E8b,Change lr to 5e-7 (with 60 unfrozen layers),decrease overfitting,0.4779,0.6717,0.4279,0.4691,2514184.0,15.0,0.6522,0.1743,1.5787,2.6627
+E9a,Change dropout to 0.5 (60 frozen layers and lr 1e-5),decrease overfitting,0.4755,0.6732,0.4291,0.4704,2514184.0,2.0,0.6468,0.1713,1.6049,2.64
+E9b,Change dropout to 0.4 (60 frozen layers and lr 1e-5),decrease overfitting,0.478,0.6716,0.4306,0.4709,2514184.0,2.0,0.647,0.169,1.6014,2.6567
+E10_combo1,"lr_scheduling = None,weight_decay = 0.0001",hyperparameter tuning,0.479,0.6746,0.4307,0.474,2514184.0,2.0,0.6472,0.1682,1.6011,2.6536
+E10_combo2,"lr_scheduling = None,weight_decay = 1e-05",hyperparameter tuning,0.4769,0.6735,0.4284,0.4701,2514184.0,2.0,0.6463,0.1694,1.6017,2.6465
+E10_combo3,"lr_scheduling = 0.2,weight_decay = 0.0",hyperparameter tuning,0.4794,0.6725,0.4341,0.4749,2514184.0,2.0,0.6449,0.1655,1.6014,2.6418
+E10_combo4,"lr_scheduling = 0.2,weight_decay = 0.0001",hyperparameter tuning,0.4801,0.6767,0.4327,0.4732,2514184.0,2.0,0.6459,0.1658,1.6024,2.6446
+E10_combo5,"lr_scheduling = 0.2,weight_decay = 1e-05",hyperparameter tuning,0.4841,0.678,0.4373,0.4796,2514184.0,3.0,0.6684,0.1844,1.4939,2.6346
+E11a,label_smoothing = 0.05,improve generalization,0.4837,0.6762,0.435,0.4763,2514184.0,3.0,0.6722,0.1884,1.8811,2.8846
+E11b,label_smoothing = 0.1,improve generalization,0.4856,0.6791,0.4361,0.4782,2514184.0,4.0,0.7067,0.221,2.1056,3.1101
+E12a,batch_size = 32,test optimization behaviour,0.4848,0.6761,0.4353,0.4794,2514184.0,3.0,0.6828,0.198,1.8429,2.9012
+E12b,batch_size = 128,test optimization behaviour,0.4823,0.6745,0.4339,0.4759,2514184.0,4.0,0.6806,0.1983,1.8468,2.8919
+E13a,E11a + balanced class weights,penalise errors on tail classes more heavily,0.4715,0.6649,0.4216,0.4744,2514184.0,5.0,0.6946,0.2231,1.7569,2.9515
+E13b,E11a + balanced oversampling (train only),give every class equal representation during training,0.4611,0.6582,0.4159,0.4675,2514184.0,1.0,0.6209,0.1598,2.094,2.9814
+E13c,E11a + focal loss (gamma=2.0),down-weight easy examples and focus on harder/tail classes,0.4827,0.6784,0.4344,0.4763,2514184.0,6.0,0.7566,0.2739,1.314,2.6248
+E14a,E11b + flip,reduce the train/val gap of the best model,0.4919,0.6847,0.4431,0.4845,2514184.0,7.0,0.6945,0.2025,2.1299,3.0758
+E14b,E11b + flip + shift,reduce the train/val gap of the best model,0.4975,0.6879,0.4469,0.4894,2514184.0,13.0,0.705,0.2074,2.067,3.0683
+E14c,E11b + flip + shift + rot/zoom,reduce the train/val gap of the best model,0.4768,0.6713,0.427,0.4694,2514184.0,8.0,0.621,0.1442,2.3705,3.1188
+E15,ensemble,increase performance,0.497,0.6899,0.4475,0.4893,,,,,,
+E16,TTA to E14b,increase performance,0.5186,0.7066,0.4695,0.5104,,,,,,
