@@ -3,9 +3,9 @@ Label error,class_id vs description mismatch,0,0.0
 Label error,malformed class_id,0,0.0
 Label error,missing / blank description,0,0.0
 Label error,duplicate cluster with conflicting labels,16,0.03
-Label error,model confidently disagrees (p_pred >= 0.9),2303,3.84
-Label error,given label very unlikely (p_given < 0.1),29165,48.61
+Label error,model confidently disagrees (p_pred >= 0.9),2299,3.83
+Label error,given label very unlikely (p_given < 0.1),29151,48.58
 Redundancy,exact duplicates (redundancy),12,0.02
 Redundancy,exact or near duplicates (redundancy),16,0.03
-Combined,any label-error signal (union),29170,48.62
-Combined,two or more independent signals,2313,3.86
+Combined,any label-error signal (union),29154,48.59
+Combined,two or more independent signals,2309,3.85
